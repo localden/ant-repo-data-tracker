@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T05:29:33.818Z",
+  "timestamp": "2026-11-28T14:46:50.505Z",
   "repository": {
     "stars": 378,
     "forks": 81
@@ -10,13 +10,13 @@
     "closed_30d": 1,
     "closed_90d": 11,
     "opened_7d": 1,
-    "opened_30d": 2,
+    "opened_30d": 1,
     "opened_90d": 17,
     "assigned_count": 0,
     "unassigned_count": 8,
     "unassigned_24h": 8,
     "unassigned_7d": 7,
-    "unassigned_30d": 6,
+    "unassigned_30d": 7,
     "assigned_issues": [],
     "unassigned_issues": [
       {
@@ -24,7 +24,7 @@
         "title": "Can't access response HTTP headers",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/110",
         "createdAt": "2025-07-25T14:36:49Z",
-        "daysOpen": 490,
+        "daysOpen": 491,
         "labels": [],
         "commentCount": 13,
         "assignees": []
@@ -84,7 +84,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/271",
         "createdAt": "2026-10-29T07:37:29Z",
-        "daysOpen": 29,
+        "daysOpen": 30,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -154,7 +154,7 @@
         "title": "fix(files): infer document upload content types",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/198",
         "createdAt": "2026-05-30T09:20:46Z",
-        "daysOpen": 181,
+        "daysOpen": 182,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -168,7 +168,7 @@
         "title": "fix(packaging): add gem changelog URI",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/239",
         "createdAt": "2026-09-23T12:28:44Z",
-        "daysOpen": 65,
+        "daysOpen": 66,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -220,25 +220,11 @@
         "assignees": []
       },
       {
-        "number": 272,
-        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
-        "createdAt": "2026-11-05T17:46:28Z",
-        "daysOpen": 22,
-        "labels": [],
-        "isDraft": false,
-        "additions": 120,
-        "deletions": 37,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
         "number": 275,
         "title": "perf(client): share one frozen Hash for fields without meta (10k fewer Hashes kept after require)",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/275",
         "createdAt": "2026-11-06T06:22:27Z",
-        "daysOpen": 21,
+        "daysOpen": 22,
         "labels": [],
         "isDraft": false,
         "additions": 47,
@@ -252,11 +238,25 @@
         "title": "perf(client): share one CA certificate store across clients (Client.new 3.2 ms → 0.02 ms)",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/274",
         "createdAt": "2026-11-06T06:13:59Z",
-        "daysOpen": 21,
+        "daysOpen": 22,
         "labels": [],
         "isDraft": false,
         "additions": 73,
         "deletions": 1,
+        "reviewCount": 0,
+        "author": "czj",
+        "assignees": []
+      },
+      {
+        "number": 272,
+        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
+        "createdAt": "2026-11-05T17:46:28Z",
+        "daysOpen": 22,
+        "labels": [],
+        "isDraft": false,
+        "additions": 120,
+        "deletions": 37,
         "reviewCount": 0,
         "author": "czj",
         "assignees": []
@@ -317,14 +317,14 @@
   },
   "contributors": {
     "total_known": 47,
-    "active_30d": 10,
-    "first_time_30d": 4,
-    "retention_rate_pct": 55.6,
-    "churned_30d": 4,
+    "active_30d": 9,
+    "first_time_30d": 3,
+    "retention_rate_pct": 50,
+    "churned_30d": 5,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
-      15,
-      40,
+      20,
+      35,
       30,
       46,
       36,
@@ -387,7 +387,6 @@
     ],
     "previousPeriodContributors": [
       "Linxiushen",
-      "achandmsft",
       "apoorv-ant",
       "craigie-ant",
       "czj",
@@ -556,9 +555,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 2925,
-    "total": 5100325,
-    "last_week": 153332,
-    "last_month": 756257
+    "daily": 6573,
+    "total": 5103973,
+    "last_week": 156980,
+    "last_month": 759905
   }
 }
