@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T14:46:11.015Z",
+  "timestamp": "2026-11-28T22:20:58.434Z",
   "repository": {
     "stars": 348,
     "forks": 122
@@ -37,7 +37,7 @@
         "title": "Path parameters are interpolated into request URLs without percent-encoding or dot-segment rejection",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/248",
         "createdAt": "2026-08-22T15:27:57Z",
-        "daysOpen": 97,
+        "daysOpen": 98,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -107,7 +107,7 @@
         "title": "IChatClient silently ignores JSON schema response format when the schema has no required properties",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/302",
         "createdAt": "2026-10-07T16:03:57Z",
-        "daysOpen": 51,
+        "daysOpen": 52,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -117,6 +117,16 @@
         "title": "Concurrent 401s can surface Unauthorized after the token is refreshed",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/305",
         "createdAt": "2026-10-09T08:42:45Z",
+        "daysOpen": 50,
+        "labels": [],
+        "commentCount": 1,
+        "assignees": []
+      },
+      {
+        "number": 308,
+        "title": "Disposing WithOptions or WithRawResponse also disposes the parent HttpClient",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/308",
+        "createdAt": "2026-10-09T15:51:20Z",
         "daysOpen": 50,
         "labels": [],
         "commentCount": 1,
@@ -133,21 +143,11 @@
         "assignees": []
       },
       {
-        "number": 308,
-        "title": "Disposing WithOptions or WithRawResponse also disposes the parent HttpClient",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/308",
-        "createdAt": "2026-10-09T15:51:20Z",
-        "daysOpen": 49,
-        "labels": [],
-        "commentCount": 1,
-        "assignees": []
-      },
-      {
         "number": 313,
         "title": "Feature Request: Full API Coverage",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/313",
         "createdAt": "2026-10-23T15:20:46Z",
-        "daysOpen": 35,
+        "daysOpen": 36,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -167,7 +167,7 @@
         "title": "BetaServerToolUsage throws when Amazon Bedrock omits web_fetch_requests",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/322",
         "createdAt": "2026-10-30T15:25:34Z",
-        "daysOpen": 28,
+        "daysOpen": 29,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -216,7 +216,7 @@
         "title": "Handle [DONE] terminal event in SSE streams from Azure APIM hosted Anthropic models",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/202",
         "createdAt": "2026-05-22T15:52:17Z",
-        "daysOpen": 189,
+        "daysOpen": 190,
         "labels": [],
         "isDraft": false,
         "additions": 53,
@@ -286,7 +286,7 @@
         "title": "fix(meai): fold mcp_tool_use input deltas in beta streaming",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/270",
         "createdAt": "2026-09-18T15:54:54Z",
-        "daysOpen": 70,
+        "daysOpen": 71,
         "labels": [],
         "isDraft": false,
         "additions": 132,
@@ -492,6 +492,20 @@
         "assignees": []
       },
       {
+        "number": 323,
+        "title": "fix(meai): map HostedCodeInterpreterTool to code_execution_20260521",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/323",
+        "createdAt": "2026-11-04T20:58:09Z",
+        "daysOpen": 24,
+        "labels": [],
+        "isDraft": false,
+        "additions": 197,
+        "deletions": 27,
+        "reviewCount": 0,
+        "author": "PederHP",
+        "assignees": []
+      },
+      {
         "number": 324,
         "title": "fix(meai): report cache writes per TTL in usage details",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/324",
@@ -501,20 +515,6 @@
         "isDraft": false,
         "additions": 193,
         "deletions": 0,
-        "reviewCount": 0,
-        "author": "PederHP",
-        "assignees": []
-      },
-      {
-        "number": 323,
-        "title": "fix(meai): map HostedCodeInterpreterTool to code_execution_20260521",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/323",
-        "createdAt": "2026-11-04T20:58:09Z",
-        "daysOpen": 23,
-        "labels": [],
-        "isDraft": false,
-        "additions": 197,
-        "deletions": 27,
         "reviewCount": 0,
         "author": "PederHP",
         "assignees": []
@@ -538,7 +538,7 @@
         "title": "Keep the container ID and fields when adding skill tools through IChatClient",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/327",
         "createdAt": "2026-11-24T15:39:43Z",
-        "daysOpen": 3,
+        "daysOpen": 4,
         "labels": [],
         "isDraft": false,
         "additions": 163,
@@ -552,7 +552,7 @@
         "title": "Forward the WithCancellation token through CollectAsync",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/326",
         "createdAt": "2026-11-24T15:33:26Z",
-        "daysOpen": 3,
+        "daysOpen": 4,
         "labels": [],
         "isDraft": false,
         "additions": 94,
@@ -599,9 +599,9 @@
       30,
       31,
       47,
-      35,
+      36,
       37,
-      84,
+      83,
       33,
       73,
       48,
