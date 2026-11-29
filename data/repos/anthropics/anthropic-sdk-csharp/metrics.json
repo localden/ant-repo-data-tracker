@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T14:46:18.471Z",
+  "timestamp": "2026-11-29T22:24:10.137Z",
   "repository": {
     "stars": 348,
     "forks": 122
@@ -10,13 +10,13 @@
     "closed_30d": 1,
     "closed_90d": 15,
     "opened_7d": 0,
-    "opened_30d": 1,
+    "opened_30d": 0,
     "opened_90d": 25,
     "assigned_count": 0,
     "unassigned_count": 15,
     "unassigned_24h": 15,
     "unassigned_7d": 15,
-    "unassigned_30d": 14,
+    "unassigned_30d": 15,
     "assigned_issues": [],
     "unassigned_issues": [
       {
@@ -37,7 +37,7 @@
         "title": "Path parameters are interpolated into request URLs without percent-encoding or dot-segment rejection",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/248",
         "createdAt": "2026-08-22T15:27:57Z",
-        "daysOpen": 98,
+        "daysOpen": 99,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -107,7 +107,7 @@
         "title": "IChatClient silently ignores JSON schema response format when the schema has no required properties",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/302",
         "createdAt": "2026-10-07T16:03:57Z",
-        "daysOpen": 52,
+        "daysOpen": 53,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -117,6 +117,16 @@
         "title": "Concurrent 401s can surface Unauthorized after the token is refreshed",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/305",
         "createdAt": "2026-10-09T08:42:45Z",
+        "daysOpen": 51,
+        "labels": [],
+        "commentCount": 1,
+        "assignees": []
+      },
+      {
+        "number": 308,
+        "title": "Disposing WithOptions or WithRawResponse also disposes the parent HttpClient",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/308",
+        "createdAt": "2026-10-09T15:51:20Z",
         "daysOpen": 51,
         "labels": [],
         "commentCount": 1,
@@ -133,21 +143,11 @@
         "assignees": []
       },
       {
-        "number": 308,
-        "title": "Disposing WithOptions or WithRawResponse also disposes the parent HttpClient",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/308",
-        "createdAt": "2026-10-09T15:51:20Z",
-        "daysOpen": 50,
-        "labels": [],
-        "commentCount": 1,
-        "assignees": []
-      },
-      {
         "number": 313,
         "title": "Feature Request: Full API Coverage",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/313",
         "createdAt": "2026-10-23T15:20:46Z",
-        "daysOpen": 36,
+        "daysOpen": 37,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -167,7 +167,7 @@
         "title": "BetaServerToolUsage throws when Amazon Bedrock omits web_fetch_requests",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/322",
         "createdAt": "2026-10-30T15:25:34Z",
-        "daysOpen": 29,
+        "daysOpen": 30,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -199,10 +199,10 @@
     "open_count": 25,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 14,
+    "merged_90d": 13,
     "opened_7d": 2,
     "opened_30d": 5,
-    "opened_90d": 49,
+    "opened_90d": 48,
     "closed_not_merged_90d": 15,
     "draft_count": 0,
     "assigned_count": 0,
@@ -216,7 +216,7 @@
         "title": "Handle [DONE] terminal event in SSE streams from Azure APIM hosted Anthropic models",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/202",
         "createdAt": "2026-05-22T15:52:17Z",
-        "daysOpen": 190,
+        "daysOpen": 191,
         "labels": [],
         "isDraft": false,
         "additions": 53,
@@ -286,7 +286,7 @@
         "title": "fix(meai): fold mcp_tool_use input deltas in beta streaming",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/270",
         "createdAt": "2026-09-18T15:54:54Z",
-        "daysOpen": 71,
+        "daysOpen": 72,
         "labels": [],
         "isDraft": false,
         "additions": 132,
@@ -492,6 +492,20 @@
         "assignees": []
       },
       {
+        "number": 323,
+        "title": "fix(meai): map HostedCodeInterpreterTool to code_execution_20260521",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/323",
+        "createdAt": "2026-11-04T20:58:09Z",
+        "daysOpen": 25,
+        "labels": [],
+        "isDraft": false,
+        "additions": 197,
+        "deletions": 27,
+        "reviewCount": 0,
+        "author": "PederHP",
+        "assignees": []
+      },
+      {
         "number": 324,
         "title": "fix(meai): report cache writes per TTL in usage details",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/324",
@@ -501,20 +515,6 @@
         "isDraft": false,
         "additions": 193,
         "deletions": 0,
-        "reviewCount": 0,
-        "author": "PederHP",
-        "assignees": []
-      },
-      {
-        "number": 323,
-        "title": "fix(meai): map HostedCodeInterpreterTool to code_execution_20260521",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/323",
-        "createdAt": "2026-11-04T20:58:09Z",
-        "daysOpen": 24,
-        "labels": [],
-        "isDraft": false,
-        "additions": 197,
-        "deletions": 27,
         "reviewCount": 0,
         "author": "PederHP",
         "assignees": []
@@ -534,25 +534,11 @@
         "assignees": []
       },
       {
-        "number": 326,
-        "title": "Forward the WithCancellation token through CollectAsync",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/326",
-        "createdAt": "2026-11-24T15:33:26Z",
-        "daysOpen": 4,
-        "labels": [],
-        "isDraft": false,
-        "additions": 94,
-        "deletions": 6,
-        "reviewCount": 0,
-        "author": "MaxonT",
-        "assignees": []
-      },
-      {
         "number": 327,
         "title": "Keep the container ID and fields when adding skill tools through IChatClient",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/327",
         "createdAt": "2026-11-24T15:39:43Z",
-        "daysOpen": 4,
+        "daysOpen": 5,
         "labels": [],
         "isDraft": false,
         "additions": 163,
@@ -560,13 +546,27 @@
         "reviewCount": 0,
         "author": "MaxonT",
         "assignees": []
+      },
+      {
+        "number": 326,
+        "title": "Forward the WithCancellation token through CollectAsync",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/326",
+        "createdAt": "2026-11-24T15:33:26Z",
+        "daysOpen": 5,
+        "labels": [],
+        "isDraft": false,
+        "additions": 94,
+        "deletions": 6,
+        "reviewCount": 0,
+        "author": "MaxonT",
+        "assignees": []
       }
     ],
     "review_time": {
-      "avg_hours": 216.2,
-      "median_hours": 4.5,
-      "p90_hours": 397,
-      "p95_hours": 778.5
+      "avg_hours": 228.1,
+      "median_hours": 6.7,
+      "p90_hours": 415.8,
+      "p95_hours": 894.2
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -575,12 +575,12 @@
       "p95_hours": 0
     },
     "merge_time": {
-      "avg_hours": 10.3,
-      "median_hours": 0.3
+      "avg_hours": 10.9,
+      "median_hours": 0.2
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 51.7,
-    "avg_reviews_per_pr": 1.4,
+    "rejection_rate_pct": 53.6,
+    "avg_reviews_per_pr": 1.5,
     "by_size": {
       "small": 7,
       "medium": 16,
@@ -589,10 +589,10 @@
   },
   "contributors": {
     "total_known": 102,
-    "active_30d": 10,
-    "first_time_30d": 4,
-    "retention_rate_pct": 29.4,
-    "churned_30d": 12,
+    "active_30d": 8,
+    "first_time_30d": 2,
+    "retention_rate_pct": 26.3,
+    "churned_30d": 14,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
       0,
@@ -715,9 +715,7 @@
     "previousPeriodContributors": [
       "MaxonT",
       "PederHP",
-      "Yosif-Smint",
       "apoorv-ant",
-      "cj-ant",
       "craigie-ant",
       "dtmeadows-ant",
       "iamAdarshh",
@@ -727,11 +725,6 @@
   },
   "hotspots": {
     "by_file": [
-      {
-        "path": "src/Anthropic/CHANGELOG.md",
-        "pr_count": 11,
-        "total_changes": 311
-      },
       {
         "path": ".release-please-manifest.json",
         "pr_count": 10,
@@ -746,6 +739,11 @@
         "path": "src/Anthropic/Anthropic.csproj",
         "pr_count": 10,
         "total_changes": 20
+      },
+      {
+        "path": "src/Anthropic/CHANGELOG.md",
+        "pr_count": 10,
+        "total_changes": 302
       },
       {
         "path": "src/Anthropic/Core/ModelBase.cs",
@@ -831,7 +829,7 @@
     "by_directory": [
       {
         "path": "src/Anthropic/",
-        "pr_count": 14,
+        "pr_count": 13,
         "file_count": 7
       },
       {

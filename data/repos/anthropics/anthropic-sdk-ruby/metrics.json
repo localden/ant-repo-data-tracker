@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T14:46:56.219Z",
+  "timestamp": "2026-11-29T22:24:52.582Z",
   "repository": {
     "stars": 378,
     "forks": 82
@@ -34,7 +34,7 @@
         "title": "Unsupported document file format",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/128",
         "createdAt": "2025-09-08T15:45:16Z",
-        "daysOpen": 446,
+        "daysOpen": 447,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -44,7 +44,7 @@
         "title": "Add changelog uri to gemspec",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/237",
         "createdAt": "2026-09-19T17:31:39Z",
-        "daysOpen": 70,
+        "daysOpen": 71,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -54,7 +54,7 @@
         "title": "Nested reused input schemas emit unresolved JSON Pointer references",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/243",
         "createdAt": "2026-10-03T19:45:06Z",
-        "daysOpen": 56,
+        "daysOpen": 57,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -64,7 +64,7 @@
         "title": "Nested field descriptions are overwritten by type defaults and leak between uses",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/251",
         "createdAt": "2026-10-04T21:19:08Z",
-        "daysOpen": 55,
+        "daysOpen": 56,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -74,7 +74,7 @@
         "title": "require \"anthropic\" adds 53 MB per process; 43% of its allocations are Sorbet bookkeeping that runs without sorbet-runtime",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/270",
         "createdAt": "2026-10-22T16:30:48Z",
-        "daysOpen": 37,
+        "daysOpen": 38,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -94,7 +94,7 @@
         "title": "Sorbet: tool_runner's tools type rejects Anthropic::BaseTool instances",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/277",
         "createdAt": "2026-11-23T15:54:32Z",
-        "daysOpen": 5,
+        "daysOpen": 6,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -123,10 +123,10 @@
     "open_count": 11,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 12,
+    "merged_90d": 11,
     "opened_7d": 1,
     "opened_30d": 6,
-    "opened_90d": 31,
+    "opened_90d": 30,
     "closed_not_merged_90d": 11,
     "draft_count": 0,
     "assigned_count": 0,
@@ -182,7 +182,7 @@
         "title": "fix(schema): escape nested definition references as JSON Pointer tokens",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/244",
         "createdAt": "2026-10-03T19:47:53Z",
-        "daysOpen": 56,
+        "daysOpen": 57,
         "labels": [],
         "isDraft": false,
         "additions": 167,
@@ -196,7 +196,7 @@
         "title": "fix(schema): keep field metadata local to each reference",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/252",
         "createdAt": "2026-10-04T21:19:14Z",
-        "daysOpen": 55,
+        "daysOpen": 56,
         "labels": [],
         "isDraft": false,
         "additions": 104,
@@ -210,11 +210,25 @@
         "title": "fix(client): infer an uploaded file's Content-Type from its extension",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/273",
         "createdAt": "2026-11-05T21:08:09Z",
-        "daysOpen": 23,
+        "daysOpen": 24,
         "labels": [],
         "isDraft": false,
         "additions": 87,
         "deletions": 2,
+        "reviewCount": 0,
+        "author": "czj",
+        "assignees": []
+      },
+      {
+        "number": 272,
+        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
+        "createdAt": "2026-11-05T17:46:28Z",
+        "daysOpen": 24,
+        "labels": [],
+        "isDraft": false,
+        "additions": 120,
+        "deletions": 37,
         "reviewCount": 0,
         "author": "czj",
         "assignees": []
@@ -248,20 +262,6 @@
         "assignees": []
       },
       {
-        "number": 272,
-        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
-        "createdAt": "2026-11-05T17:46:28Z",
-        "daysOpen": 23,
-        "labels": [],
-        "isDraft": false,
-        "additions": 120,
-        "deletions": 37,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
         "number": 276,
         "title": "fix(credentials): recheck expiry after advisory refresh failure",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/276",
@@ -280,7 +280,7 @@
         "title": "fix(types): accept BaseTool and current beta tools in the tool runner signature",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/278",
         "createdAt": "2026-11-23T16:40:50Z",
-        "daysOpen": 5,
+        "daysOpen": 6,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -291,10 +291,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 12.8,
+      "avg_hours": 13.8,
       "median_hours": 0.2,
-      "p90_hours": 43.2,
-      "p95_hours": 70.3
+      "p90_hours": 47.5,
+      "p95_hours": 72.9
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -303,12 +303,12 @@
       "p95_hours": 0
     },
     "merge_time": {
-      "avg_hours": 14.7,
+      "avg_hours": 15.9,
       "median_hours": 0.2
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 47.8,
-    "avg_reviews_per_pr": 1.4,
+    "rejection_rate_pct": 50,
+    "avg_reviews_per_pr": 1.5,
     "by_size": {
       "small": 7,
       "medium": 4,
@@ -400,11 +400,6 @@
   "hotspots": {
     "by_file": [
       {
-        "path": "CHANGELOG.md",
-        "pr_count": 11,
-        "total_changes": 343
-      },
-      {
         "path": "Gemfile.lock",
         "pr_count": 11,
         "total_changes": 53
@@ -413,6 +408,11 @@
         "path": ".release-please-manifest.json",
         "pr_count": 10,
         "total_changes": 20
+      },
+      {
+        "path": "CHANGELOG.md",
+        "pr_count": 10,
+        "total_changes": 334
       },
       {
         "path": "README.md",
@@ -503,7 +503,7 @@
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 12,
+        "pr_count": 11,
         "file_count": 15
       },
       {
@@ -555,9 +555,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 5306,
-    "total": 5112563,
-    "last_week": 149848,
-    "last_month": 733852
+    "daily": 8669,
+    "total": 5115926,
+    "last_week": 153211,
+    "last_month": 737215
   }
 }

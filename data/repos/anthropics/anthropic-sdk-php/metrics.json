@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T14:47:22.954Z",
+  "timestamp": "2026-11-29T22:25:20.304Z",
   "repository": {
     "stars": 200,
     "forks": 62
@@ -40,20 +40,20 @@
         "assignees": []
       },
       {
-        "number": 93,
-        "title": "Nested structured-output fields ignore their Constrained descriptions",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/93",
-        "createdAt": "2026-10-05T08:33:56Z",
-        "daysOpen": 55,
+        "number": 87,
+        "title": "Structured-output string constraints count UTF-8 bytes instead of characters",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
+        "createdAt": "2026-10-04T20:19:31Z",
+        "daysOpen": 56,
         "labels": [],
         "commentCount": 0,
         "assignees": []
       },
       {
-        "number": 87,
-        "title": "Structured-output string constraints count UTF-8 bytes instead of characters",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
-        "createdAt": "2026-10-04T20:19:31Z",
+        "number": 93,
+        "title": "Nested structured-output fields ignore their Constrained descriptions",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/93",
+        "createdAt": "2026-10-05T08:33:56Z",
         "daysOpen": 55,
         "labels": [],
         "commentCount": 0,
@@ -94,7 +94,7 @@
         "title": "MessageAccumulator: a streamed tool_use with empty or cut input keeps its `{}` placeholder, and `->input` throws",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/113",
         "createdAt": "2026-11-11T15:51:52Z",
-        "daysOpen": 17,
+        "daysOpen": 18,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -123,10 +123,10 @@
     "open_count": 8,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 11,
+    "merged_90d": 9,
     "opened_7d": 1,
     "opened_30d": 2,
-    "opened_90d": 26,
+    "opened_90d": 25,
     "closed_not_merged_90d": 11,
     "draft_count": 0,
     "assigned_count": 0,
@@ -168,13 +168,27 @@
         "title": "fix(client): serialize list query params with empty brackets",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/69",
         "createdAt": "2026-08-17T18:24:50Z",
-        "daysOpen": 103,
+        "daysOpen": 104,
         "labels": [],
         "isDraft": false,
         "additions": 161,
         "deletions": 5,
         "reviewCount": 2,
         "author": "pravinireri",
+        "assignees": []
+      },
+      {
+        "number": 88,
+        "title": "Count Unicode characters in structured-output length checks",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
+        "createdAt": "2026-10-04T20:19:38Z",
+        "daysOpen": 56,
+        "labels": [],
+        "isDraft": false,
+        "additions": 113,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "sylvesterkaczmarek",
         "assignees": []
       },
       {
@@ -187,20 +201,6 @@
         "isDraft": false,
         "additions": 83,
         "deletions": 6,
-        "reviewCount": 0,
-        "author": "sylvesterkaczmarek",
-        "assignees": []
-      },
-      {
-        "number": 88,
-        "title": "Count Unicode characters in structured-output length checks",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
-        "createdAt": "2026-10-04T20:19:38Z",
-        "daysOpen": 55,
-        "labels": [],
-        "isDraft": false,
-        "additions": 113,
-        "deletions": 4,
         "reviewCount": 0,
         "author": "sylvesterkaczmarek",
         "assignees": []
@@ -224,7 +224,7 @@
         "title": "perf(client): build services on first access instead of in the constructor",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/111",
         "createdAt": "2026-11-03T17:08:26Z",
-        "daysOpen": 25,
+        "daysOpen": 26,
         "labels": [],
         "isDraft": false,
         "additions": 89,
@@ -249,10 +249,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 74.4,
+      "avg_hours": 81.1,
       "median_hours": 0.2,
-      "p90_hours": 104.2,
-      "p95_hours": 374.6
+      "p90_hours": 108.8,
+      "p95_hours": 447.3
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -261,11 +261,11 @@
       "p95_hours": 0
     },
     "merge_time": {
-      "avg_hours": 6.8,
+      "avg_hours": 0.7,
       "median_hours": 0.2
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 50,
+    "rejection_rate_pct": 55,
     "avg_reviews_per_pr": 1.1,
     "by_size": {
       "small": 4,
@@ -354,29 +354,29 @@
   "hotspots": {
     "by_file": [
       {
-        "path": "CHANGELOG.md",
-        "pr_count": 11,
-        "total_changes": 304
+        "path": ".release-please-manifest.json",
+        "pr_count": 9,
+        "total_changes": 18
       },
       {
-        "path": ".release-please-manifest.json",
-        "pr_count": 10,
-        "total_changes": 20
+        "path": "CHANGELOG.md",
+        "pr_count": 9,
+        "total_changes": 263
       },
       {
         "path": "README.md",
-        "pr_count": 10,
-        "total_changes": 57
+        "pr_count": 9,
+        "total_changes": 35
       },
       {
         "path": "scripts/mock-spec.json.gz",
-        "pr_count": 10,
+        "pr_count": 9,
         "total_changes": 0
       },
       {
         "path": "src/Version.php",
-        "pr_count": 10,
-        "total_changes": 20
+        "pr_count": 9,
+        "total_changes": 18
       },
       {
         "path": "src/Beta/AnthropicBeta.php",
@@ -392,31 +392,6 @@
         "path": "src/Messages/Model.php",
         "pr_count": 5,
         "total_changes": 80
-      },
-      {
-        "path": "src/Beta/UserProfiles/UserProfileCreateParams.php",
-        "pr_count": 5,
-        "total_changes": 113
-      },
-      {
-        "path": "src/Beta/UserProfiles/UserProfileUpdateParams.php",
-        "pr_count": 5,
-        "total_changes": 110
-      },
-      {
-        "path": "src/Core/BaseClient.php",
-        "pr_count": 5,
-        "total_changes": 148
-      },
-      {
-        "path": "src/ServiceContracts/Beta/UserProfilesContract.php",
-        "pr_count": 5,
-        "total_changes": 68
-      },
-      {
-        "path": "src/Services/Beta/UserProfilesService.php",
-        "pr_count": 5,
-        "total_changes": 93
       },
       {
         "path": "src/Beta/MemoryStores/Memories/MemoryUpdateParams.php",
@@ -439,11 +414,6 @@
         "total_changes": 101
       },
       {
-        "path": "src/Beta/Sessions/Events/EventListParams.php",
-        "pr_count": 4,
-        "total_changes": 48
-      },
-      {
         "path": "src/Beta/Sessions/Events/ManagedAgentsAgentMCPToolUseEvent.php",
         "pr_count": 4,
         "total_changes": 63
@@ -452,43 +422,63 @@
         "path": "src/Beta/Sessions/Events/ManagedAgentsAgentToolUseEvent.php",
         "pr_count": 4,
         "total_changes": 63
+      },
+      {
+        "path": "src/Beta/UserProfiles/UserProfileCreateParams.php",
+        "pr_count": 4,
+        "total_changes": 62
+      },
+      {
+        "path": "src/Beta/UserProfiles/UserProfileUpdateParams.php",
+        "pr_count": 4,
+        "total_changes": 62
+      },
+      {
+        "path": "src/Core/BaseClient.php",
+        "pr_count": 4,
+        "total_changes": 145
+      },
+      {
+        "path": "src/Messages/MessageCreateParams.php",
+        "pr_count": 4,
+        "total_changes": 57
+      },
+      {
+        "path": "src/ServiceContracts/Beta/MemoryStores/MemoriesContract.php",
+        "pr_count": 4,
+        "total_changes": 52
+      },
+      {
+        "path": "src/ServiceContracts/Beta/UserProfilesContract.php",
+        "pr_count": 4,
+        "total_changes": 54
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 11,
+        "pr_count": 9,
         "file_count": 4
       },
       {
         "path": "scripts/",
-        "pr_count": 10,
+        "pr_count": 9,
         "file_count": 2
       },
       {
         "path": "src/",
-        "pr_count": 10,
+        "pr_count": 9,
         "file_count": 17
       },
       {
         "path": "src/Beta/Messages/",
-        "pr_count": 9,
-        "file_count": 249
+        "pr_count": 8,
+        "file_count": 247
       },
       {
         "path": "src/Beta/Sessions/Events/",
-        "pr_count": 8,
-        "file_count": 67
-      },
-      {
-        "path": "src/Services/Beta/",
-        "pr_count": 8,
-        "file_count": 30
-      },
-      {
-        "path": "src/Beta/Deployments/",
         "pr_count": 7,
-        "file_count": 17
+        "file_count": 67
       },
       {
         "path": "src/Messages/",
@@ -496,22 +486,32 @@
         "file_count": 167
       },
       {
-        "path": "src/Beta/Sessions/",
+        "path": "src/Services/Beta/",
         "pr_count": 7,
-        "file_count": 24
+        "file_count": 29
       },
       {
-        "path": "src/ServiceContracts/Beta/",
-        "pr_count": 7,
-        "file_count": 26
+        "path": "src/Beta/Agents/",
+        "pr_count": 6,
+        "file_count": 39
+      },
+      {
+        "path": "src/Beta/",
+        "pr_count": 6,
+        "file_count": 11
+      },
+      {
+        "path": "src/Beta/Deployments/",
+        "pr_count": 6,
+        "file_count": 17
       }
     ],
     "top_n": 20
   },
   "downloads": {
-    "daily": 52729,
-    "total": 5857478,
-    "last_week": 601304,
-    "last_month": 2384401
+    "daily": 55218,
+    "total": 5878313,
+    "last_week": 603793,
+    "last_month": 2386890
   }
 }
