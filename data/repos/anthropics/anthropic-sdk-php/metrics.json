@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T05:03:09.344Z",
+  "timestamp": "2026-11-30T17:47:46.548Z",
   "repository": {
     "stars": 200,
     "forks": 62
@@ -34,7 +34,17 @@
         "title": "Bedrock: body round-trip flattens empty JSON objects ({} -> []), so a no-argument tool_use gets a 400",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/70",
         "createdAt": "2026-08-19T12:00:53Z",
-        "daysOpen": 102,
+        "daysOpen": 103,
+        "labels": [],
+        "commentCount": 0,
+        "assignees": []
+      },
+      {
+        "number": 93,
+        "title": "Nested structured-output fields ignore their Constrained descriptions",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/93",
+        "createdAt": "2026-10-05T08:33:56Z",
+        "daysOpen": 56,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -45,16 +55,6 @@
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
         "createdAt": "2026-10-04T20:19:31Z",
         "daysOpen": 56,
-        "labels": [],
-        "commentCount": 0,
-        "assignees": []
-      },
-      {
-        "number": 93,
-        "title": "Nested structured-output fields ignore their Constrained descriptions",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/93",
-        "createdAt": "2026-10-05T08:33:56Z",
-        "daysOpen": 55,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -74,7 +74,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/110",
         "createdAt": "2026-10-29T07:37:27Z",
-        "daysOpen": 31,
+        "daysOpen": 32,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -84,7 +84,7 @@
         "title": "PHPStan rejects `outputConfig: ['format' => Model::class]`, the documented structured-output usage",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/112",
         "createdAt": "2026-11-06T14:07:37Z",
-        "daysOpen": 23,
+        "daysOpen": 24,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -94,7 +94,7 @@
         "title": "MessageAccumulator: a streamed tool_use with empty or cut input keeps its `{}` placeholder, and `->input` throws",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/113",
         "createdAt": "2026-11-11T15:51:52Z",
-        "daysOpen": 18,
+        "daysOpen": 19,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -124,7 +124,7 @@
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 9,
-    "opened_7d": 1,
+    "opened_7d": 0,
     "opened_30d": 2,
     "opened_90d": 25,
     "closed_not_merged_90d": 11,
@@ -132,7 +132,7 @@
     "assigned_count": 0,
     "unassigned_count": 8,
     "unassigned_24h": 8,
-    "unassigned_7d": 7,
+    "unassigned_7d": 8,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -140,7 +140,7 @@
         "title": "examples: add tool use, multi-turn, thinking, and vision examples",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/22",
         "createdAt": "2026-03-25T07:02:13Z",
-        "daysOpen": 249,
+        "daysOpen": 250,
         "labels": [],
         "isDraft": false,
         "additions": 442,
@@ -154,7 +154,7 @@
         "title": "fix: detect circular references in toJsonSchema()",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/43",
         "createdAt": "2026-05-26T11:31:49Z",
-        "daysOpen": 187,
+        "daysOpen": 188,
         "labels": [],
         "isDraft": false,
         "additions": 55,
@@ -178,6 +178,20 @@
         "assignees": []
       },
       {
+        "number": 94,
+        "title": "Preserve descriptions on nested structured-output fields",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/94",
+        "createdAt": "2026-10-05T08:34:02Z",
+        "daysOpen": 56,
+        "labels": [],
+        "isDraft": false,
+        "additions": 83,
+        "deletions": 6,
+        "reviewCount": 0,
+        "author": "sylvesterkaczmarek",
+        "assignees": []
+      },
+      {
         "number": 88,
         "title": "Count Unicode characters in structured-output length checks",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
@@ -187,20 +201,6 @@
         "isDraft": false,
         "additions": 113,
         "deletions": 4,
-        "reviewCount": 0,
-        "author": "sylvesterkaczmarek",
-        "assignees": []
-      },
-      {
-        "number": 94,
-        "title": "Preserve descriptions on nested structured-output fields",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/94",
-        "createdAt": "2026-10-05T08:34:02Z",
-        "daysOpen": 55,
-        "labels": [],
-        "isDraft": false,
-        "additions": 83,
-        "deletions": 6,
         "reviewCount": 0,
         "author": "sylvesterkaczmarek",
         "assignees": []
@@ -224,7 +224,7 @@
         "title": "perf(client): build services on first access instead of in the constructor",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/111",
         "createdAt": "2026-11-03T17:08:26Z",
-        "daysOpen": 26,
+        "daysOpen": 27,
         "labels": [],
         "isDraft": false,
         "additions": 89,
@@ -238,7 +238,7 @@
         "title": "fix: accept structured output model classes in PHPStan types",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/114",
         "createdAt": "2026-11-23T06:57:30Z",
-        "daysOpen": 6,
+        "daysOpen": 7,
         "labels": [],
         "isDraft": false,
         "additions": 62,
@@ -281,18 +281,18 @@
     "churned_30d": 4,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
-      12,
-      34,
-      32,
-      45,
-      50,
-      34,
-      67,
+      14,
       33,
-      75,
-      39,
-      61,
-      18
+      32,
+      44,
+      50,
+      36,
+      66,
+      32,
+      76,
+      42,
+      60,
+      15
     ],
     "allContributors": [
       "808MiLkMaN",
@@ -509,9 +509,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 56313,
-    "total": 5894175,
-    "last_week": 573950,
-    "last_month": 2400887
+    "daily": 97384,
+    "total": 5964748,
+    "last_week": 615021,
+    "last_month": 2441958
   }
 }

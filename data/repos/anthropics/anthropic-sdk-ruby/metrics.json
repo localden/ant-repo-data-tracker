@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T05:02:41.210Z",
+  "timestamp": "2026-11-30T17:47:13.715Z",
   "repository": {
     "stars": 378,
     "forks": 82
@@ -9,13 +9,13 @@
     "closed_7d": 0,
     "closed_30d": 1,
     "closed_90d": 11,
-    "opened_7d": 1,
+    "opened_7d": 0,
     "opened_30d": 1,
     "opened_90d": 17,
     "assigned_count": 0,
     "unassigned_count": 8,
     "unassigned_24h": 8,
-    "unassigned_7d": 7,
+    "unassigned_7d": 8,
     "unassigned_30d": 7,
     "assigned_issues": [],
     "unassigned_issues": [
@@ -24,7 +24,7 @@
         "title": "Can't access response HTTP headers",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/110",
         "createdAt": "2025-07-25T14:36:49Z",
-        "daysOpen": 492,
+        "daysOpen": 493,
         "labels": [],
         "commentCount": 13,
         "assignees": []
@@ -34,7 +34,7 @@
         "title": "Unsupported document file format",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/128",
         "createdAt": "2025-09-08T15:45:16Z",
-        "daysOpen": 447,
+        "daysOpen": 448,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -44,7 +44,7 @@
         "title": "Add changelog uri to gemspec",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/237",
         "createdAt": "2026-09-19T17:31:39Z",
-        "daysOpen": 71,
+        "daysOpen": 72,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -74,7 +74,7 @@
         "title": "require \"anthropic\" adds 53 MB per process; 43% of its allocations are Sorbet bookkeeping that runs without sorbet-runtime",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/270",
         "createdAt": "2026-10-22T16:30:48Z",
-        "daysOpen": 38,
+        "daysOpen": 39,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -84,7 +84,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/271",
         "createdAt": "2026-10-29T07:37:29Z",
-        "daysOpen": 31,
+        "daysOpen": 32,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -94,7 +94,7 @@
         "title": "Sorbet: tool_runner's tools type rejects Anthropic::BaseTool instances",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/277",
         "createdAt": "2026-11-23T15:54:32Z",
-        "daysOpen": 6,
+        "daysOpen": 7,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -124,7 +124,7 @@
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 11,
-    "opened_7d": 1,
+    "opened_7d": 0,
     "opened_30d": 6,
     "opened_90d": 30,
     "closed_not_merged_90d": 11,
@@ -132,7 +132,7 @@
     "assigned_count": 0,
     "unassigned_count": 11,
     "unassigned_24h": 11,
-    "unassigned_7d": 10,
+    "unassigned_7d": 11,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -154,7 +154,7 @@
         "title": "fix(files): infer document upload content types",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/198",
         "createdAt": "2026-05-30T09:20:46Z",
-        "daysOpen": 183,
+        "daysOpen": 184,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -168,7 +168,7 @@
         "title": "fix(packaging): add gem changelog URI",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/239",
         "createdAt": "2026-09-23T12:28:44Z",
-        "daysOpen": 67,
+        "daysOpen": 68,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -206,6 +206,20 @@
         "assignees": []
       },
       {
+        "number": 272,
+        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
+        "createdAt": "2026-11-05T17:46:28Z",
+        "daysOpen": 25,
+        "labels": [],
+        "isDraft": false,
+        "additions": 120,
+        "deletions": 37,
+        "reviewCount": 0,
+        "author": "czj",
+        "assignees": []
+      },
+      {
         "number": 273,
         "title": "fix(client): infer an uploaded file's Content-Type from its extension",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/273",
@@ -220,25 +234,11 @@
         "assignees": []
       },
       {
-        "number": 272,
-        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
-        "createdAt": "2026-11-05T17:46:28Z",
-        "daysOpen": 24,
-        "labels": [],
-        "isDraft": false,
-        "additions": 120,
-        "deletions": 37,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
         "number": 275,
         "title": "perf(client): share one frozen Hash for fields without meta (10k fewer Hashes kept after require)",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/275",
         "createdAt": "2026-11-06T06:22:27Z",
-        "daysOpen": 23,
+        "daysOpen": 24,
         "labels": [],
         "isDraft": false,
         "additions": 47,
@@ -252,7 +252,7 @@
         "title": "perf(client): share one CA certificate store across clients (Client.new 3.2 ms → 0.02 ms)",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/274",
         "createdAt": "2026-11-06T06:13:59Z",
-        "daysOpen": 23,
+        "daysOpen": 24,
         "labels": [],
         "isDraft": false,
         "additions": 73,
@@ -280,7 +280,7 @@
         "title": "fix(types): accept BaseTool and current beta tools in the tool runner signature",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/278",
         "createdAt": "2026-11-23T16:40:50Z",
-        "daysOpen": 6,
+        "daysOpen": 7,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -323,18 +323,18 @@
     "churned_30d": 5,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
-      20,
-      36,
+      23,
+      34,
       30,
-      45,
+      44,
       37,
       38,
-      72,
-      32,
-      72,
-      47,
-      54,
-      17
+      74,
+      30,
+      73,
+      50,
+      53,
+      14
     ],
     "allContributors": [
       "0xsarawut",
@@ -555,9 +555,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 3998,
-    "total": 5119924,
-    "last_week": 137861,
-    "last_month": 722274
+    "daily": 18347,
+    "total": 5134273,
+    "last_week": 152210,
+    "last_month": 736623
   }
 }
