@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T17:47:13.715Z",
+  "timestamp": "2026-12-01T08:07:01.985Z",
   "repository": {
     "stars": 378,
     "forks": 82
@@ -54,7 +54,7 @@
         "title": "Nested reused input schemas emit unresolved JSON Pointer references",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/243",
         "createdAt": "2026-10-03T19:45:06Z",
-        "daysOpen": 57,
+        "daysOpen": 58,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -64,7 +64,7 @@
         "title": "Nested field descriptions are overwritten by type defaults and leak between uses",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/251",
         "createdAt": "2026-10-04T21:19:08Z",
-        "daysOpen": 56,
+        "daysOpen": 57,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -84,7 +84,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/271",
         "createdAt": "2026-10-29T07:37:29Z",
-        "daysOpen": 32,
+        "daysOpen": 33,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -123,7 +123,7 @@
     "open_count": 11,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 11,
+    "merged_90d": 10,
     "opened_7d": 0,
     "opened_30d": 6,
     "opened_90d": 30,
@@ -140,7 +140,7 @@
         "title": "docs: remove outdated single-content-block note from accumulated_text",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/164",
         "createdAt": "2026-03-18T02:28:31Z",
-        "daysOpen": 257,
+        "daysOpen": 258,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -182,7 +182,7 @@
         "title": "fix(schema): escape nested definition references as JSON Pointer tokens",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/244",
         "createdAt": "2026-10-03T19:47:53Z",
-        "daysOpen": 57,
+        "daysOpen": 58,
         "labels": [],
         "isDraft": false,
         "additions": 167,
@@ -196,13 +196,55 @@
         "title": "fix(schema): keep field metadata local to each reference",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/252",
         "createdAt": "2026-10-04T21:19:14Z",
-        "daysOpen": 56,
+        "daysOpen": 57,
         "labels": [],
         "isDraft": false,
         "additions": 104,
         "deletions": 2,
         "reviewCount": 0,
         "author": "sylvesterkaczmarek",
+        "assignees": []
+      },
+      {
+        "number": 273,
+        "title": "fix(client): infer an uploaded file's Content-Type from its extension",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/273",
+        "createdAt": "2026-11-05T21:08:09Z",
+        "daysOpen": 25,
+        "labels": [],
+        "isDraft": false,
+        "additions": 87,
+        "deletions": 2,
+        "reviewCount": 0,
+        "author": "czj",
+        "assignees": []
+      },
+      {
+        "number": 275,
+        "title": "perf(client): share one frozen Hash for fields without meta (10k fewer Hashes kept after require)",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/275",
+        "createdAt": "2026-11-06T06:22:27Z",
+        "daysOpen": 25,
+        "labels": [],
+        "isDraft": false,
+        "additions": 47,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "czj",
+        "assignees": []
+      },
+      {
+        "number": 274,
+        "title": "perf(client): share one CA certificate store across clients (Client.new 3.2 ms → 0.02 ms)",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/274",
+        "createdAt": "2026-11-06T06:13:59Z",
+        "daysOpen": 25,
+        "labels": [],
+        "isDraft": false,
+        "additions": 73,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "czj",
         "assignees": []
       },
       {
@@ -220,53 +262,11 @@
         "assignees": []
       },
       {
-        "number": 273,
-        "title": "fix(client): infer an uploaded file's Content-Type from its extension",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/273",
-        "createdAt": "2026-11-05T21:08:09Z",
-        "daysOpen": 24,
-        "labels": [],
-        "isDraft": false,
-        "additions": 87,
-        "deletions": 2,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
-        "number": 275,
-        "title": "perf(client): share one frozen Hash for fields without meta (10k fewer Hashes kept after require)",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/275",
-        "createdAt": "2026-11-06T06:22:27Z",
-        "daysOpen": 24,
-        "labels": [],
-        "isDraft": false,
-        "additions": 47,
-        "deletions": 1,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
-        "number": 274,
-        "title": "perf(client): share one CA certificate store across clients (Client.new 3.2 ms → 0.02 ms)",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/274",
-        "createdAt": "2026-11-06T06:13:59Z",
-        "daysOpen": 24,
-        "labels": [],
-        "isDraft": false,
-        "additions": 73,
-        "deletions": 1,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
         "number": 276,
         "title": "fix(credentials): recheck expiry after advisory refresh failure",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/276",
         "createdAt": "2026-11-08T00:45:23Z",
-        "daysOpen": 22,
+        "daysOpen": 23,
         "labels": [],
         "isDraft": false,
         "additions": 104,
@@ -291,10 +291,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 13.8,
-      "median_hours": 0.2,
-      "p90_hours": 47.5,
-      "p95_hours": 72.9
+      "avg_hours": 5.3,
+      "median_hours": 0.1,
+      "p90_hours": 8.8,
+      "p95_hours": 28.2
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -303,11 +303,11 @@
       "p95_hours": 0
     },
     "merge_time": {
-      "avg_hours": 15.9,
+      "avg_hours": 7.7,
       "median_hours": 0.2
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 50,
+    "rejection_rate_pct": 52.4,
     "avg_reviews_per_pr": 1.5,
     "by_size": {
       "small": 7,
@@ -323,18 +323,18 @@
     "churned_30d": 5,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
-      23,
-      34,
-      30,
-      44,
+      15,
+      33,
       37,
-      38,
-      74,
-      30,
-      73,
-      50,
-      53,
-      14
+      35,
+      37,
+      46,
+      70,
+      40,
+      77,
+      49,
+      43,
+      18
     ],
     "allContributors": [
       "0xsarawut",
@@ -401,37 +401,37 @@
     "by_file": [
       {
         "path": "Gemfile.lock",
-        "pr_count": 11,
-        "total_changes": 53
-      },
-      {
-        "path": ".release-please-manifest.json",
-        "pr_count": 10,
-        "total_changes": 20
-      },
-      {
-        "path": "CHANGELOG.md",
-        "pr_count": 10,
-        "total_changes": 334
-      },
-      {
-        "path": "README.md",
         "pr_count": 10,
         "total_changes": 22
       },
       {
-        "path": "lib/anthropic.rb",
-        "pr_count": 10,
-        "total_changes": 623
+        "path": ".release-please-manifest.json",
+        "pr_count": 9,
+        "total_changes": 18
       },
       {
-        "path": "lib/anthropic/version.rb",
-        "pr_count": 10,
+        "path": "CHANGELOG.md",
+        "pr_count": 9,
+        "total_changes": 293
+      },
+      {
+        "path": "README.md",
+        "pr_count": 9,
         "total_changes": 20
       },
       {
+        "path": "lib/anthropic.rb",
+        "pr_count": 9,
+        "total_changes": 609
+      },
+      {
+        "path": "lib/anthropic/version.rb",
+        "pr_count": 9,
+        "total_changes": 18
+      },
+      {
         "path": "scripts/mock-spec.json.gz",
-        "pr_count": 10,
+        "pr_count": 9,
         "total_changes": 0
       },
       {
@@ -475,89 +475,89 @@
         "total_changes": 69
       },
       {
-        "path": "lib/anthropic/models/anthropic_beta.rb",
+        "path": "rbi/anthropic/models/beta/sessions/beta_managed_agents_session_event.rbi",
         "pr_count": 6,
-        "total_changes": 35
+        "total_changes": 73
       },
       {
-        "path": "rbi/anthropic/models/anthropic_beta.rbi",
+        "path": "rbi/anthropic/models/beta/sessions/beta_managed_agents_stream_session_events.rbi",
         "pr_count": 6,
-        "total_changes": 38
+        "total_changes": 73
       },
       {
-        "path": "sig/anthropic/models/anthropic_beta.rbs",
+        "path": "rbi/anthropic/models/beta/sessions/beta_managed_agents_stream_session_thread_events.rbi",
         "pr_count": 6,
-        "total_changes": 22
+        "total_changes": 73
       },
       {
-        "path": "lib/anthropic/models/beta/session_list_params.rb",
+        "path": "lib/anthropic/models/beta/deployment_create_params.rb",
         "pr_count": 6,
-        "total_changes": 43
+        "total_changes": 54
       },
       {
-        "path": "rbi/anthropic/models/beta/session_list_params.rbi",
+        "path": "lib/anthropic/models/beta/deployment_update_params.rb",
         "pr_count": 6,
-        "total_changes": 51
+        "total_changes": 57
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 11,
+        "pr_count": 10,
         "file_count": 15
       },
       {
         "path": "lib/",
-        "pr_count": 10,
+        "pr_count": 9,
         "file_count": 1
       },
       {
         "path": "lib/anthropic/",
-        "pr_count": 10,
-        "file_count": 5
+        "pr_count": 9,
+        "file_count": 4
       },
       {
         "path": "lib/anthropic/models/beta/",
-        "pr_count": 10,
-        "file_count": 396
+        "pr_count": 9,
+        "file_count": 393
       },
       {
         "path": "lib/anthropic/models/",
-        "pr_count": 10,
+        "pr_count": 9,
         "file_count": 193
       },
       {
         "path": "lib/anthropic/resources/beta/",
-        "pr_count": 10,
+        "pr_count": 9,
         "file_count": 15
       },
       {
         "path": "rbi/anthropic/models/",
-        "pr_count": 10,
+        "pr_count": 9,
         "file_count": 193
       },
       {
         "path": "scripts/",
-        "pr_count": 10,
-        "file_count": 5
+        "pr_count": 9,
+        "file_count": 4
       },
       {
         "path": "sig/anthropic/models/",
-        "pr_count": 10,
-        "file_count": 182
+        "pr_count": 9,
+        "file_count": 180
       },
       {
         "path": "lib/anthropic/models/beta/sessions/",
-        "pr_count": 9,
+        "pr_count": 8,
         "file_count": 90
       }
     ],
     "top_n": 20
   },
   "downloads": {
-    "daily": 18347,
-    "total": 5134273,
-    "last_week": 152210,
-    "last_month": 736623
+    "daily": 20631,
+    "total": 5154904,
+    "last_week": 145060,
+    "last_month": 742399
   }
 }
