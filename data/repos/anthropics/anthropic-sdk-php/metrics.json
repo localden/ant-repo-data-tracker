@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T07:28:01.310Z",
+  "timestamp": "2026-12-03T09:39:34.719Z",
   "repository": {
     "stars": 201,
     "forks": 62
@@ -24,7 +24,7 @@
         "title": "List-type query params are serialised as types[0]= instead of types[]=, causing a 400",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/67",
         "createdAt": "2026-08-10T23:47:29Z",
-        "daysOpen": 113,
+        "daysOpen": 114,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -34,17 +34,7 @@
         "title": "Bedrock: body round-trip flattens empty JSON objects ({} -> []), so a no-argument tool_use gets a 400",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/70",
         "createdAt": "2026-08-19T12:00:53Z",
-        "daysOpen": 104,
-        "labels": [],
-        "commentCount": 0,
-        "assignees": []
-      },
-      {
-        "number": 87,
-        "title": "Structured-output string constraints count UTF-8 bytes instead of characters",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
-        "createdAt": "2026-10-04T20:19:31Z",
-        "daysOpen": 58,
+        "daysOpen": 105,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -54,7 +44,17 @@
         "title": "Nested structured-output fields ignore their Constrained descriptions",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/93",
         "createdAt": "2026-10-05T08:33:56Z",
-        "daysOpen": 57,
+        "daysOpen": 59,
+        "labels": [],
+        "commentCount": 0,
+        "assignees": []
+      },
+      {
+        "number": 87,
+        "title": "Structured-output string constraints count UTF-8 bytes instead of characters",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
+        "createdAt": "2026-10-04T20:19:31Z",
+        "daysOpen": 59,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -64,7 +64,7 @@
         "title": "PHPDoc model arrays generate nested schemas but hydrate as plain arrays",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/107",
         "createdAt": "2026-10-06T23:54:09Z",
-        "daysOpen": 56,
+        "daysOpen": 57,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -74,7 +74,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/110",
         "createdAt": "2026-10-29T07:37:27Z",
-        "daysOpen": 33,
+        "daysOpen": 35,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -84,7 +84,7 @@
         "title": "PHPStan rejects `outputConfig: ['format' => Model::class]`, the documented structured-output usage",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/112",
         "createdAt": "2026-11-06T14:07:37Z",
-        "daysOpen": 25,
+        "daysOpen": 26,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -94,7 +94,7 @@
         "title": "MessageAccumulator: a streamed tool_use with empty or cut input keeps its `{}` placeholder, and `->input` throws",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/113",
         "createdAt": "2026-11-11T15:51:52Z",
-        "daysOpen": 20,
+        "daysOpen": 21,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -140,7 +140,7 @@
         "title": "examples: add tool use, multi-turn, thinking, and vision examples",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/22",
         "createdAt": "2026-03-25T07:02:13Z",
-        "daysOpen": 252,
+        "daysOpen": 253,
         "labels": [],
         "isDraft": false,
         "additions": 442,
@@ -154,7 +154,7 @@
         "title": "fix: detect circular references in toJsonSchema()",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/43",
         "createdAt": "2026-05-26T11:31:49Z",
-        "daysOpen": 189,
+        "daysOpen": 190,
         "labels": [],
         "isDraft": false,
         "additions": 55,
@@ -168,7 +168,7 @@
         "title": "fix(client): serialize list query params with empty brackets",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/69",
         "createdAt": "2026-08-17T18:24:50Z",
-        "daysOpen": 106,
+        "daysOpen": 107,
         "labels": [],
         "isDraft": false,
         "additions": 161,
@@ -178,25 +178,11 @@
         "assignees": []
       },
       {
-        "number": 88,
-        "title": "Count Unicode characters in structured-output length checks",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
-        "createdAt": "2026-10-04T20:19:38Z",
-        "daysOpen": 58,
-        "labels": [],
-        "isDraft": false,
-        "additions": 113,
-        "deletions": 4,
-        "reviewCount": 0,
-        "author": "sylvesterkaczmarek",
-        "assignees": []
-      },
-      {
         "number": 94,
         "title": "Preserve descriptions on nested structured-output fields",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/94",
         "createdAt": "2026-10-05T08:34:02Z",
-        "daysOpen": 57,
+        "daysOpen": 59,
         "labels": [],
         "isDraft": false,
         "additions": 83,
@@ -206,11 +192,25 @@
         "assignees": []
       },
       {
+        "number": 88,
+        "title": "Count Unicode characters in structured-output length checks",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
+        "createdAt": "2026-10-04T20:19:38Z",
+        "daysOpen": 59,
+        "labels": [],
+        "isDraft": false,
+        "additions": 113,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "sylvesterkaczmarek",
+        "assignees": []
+      },
+      {
         "number": 108,
         "title": "Hydrate PHPDoc-declared arrays as structured models",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/108",
         "createdAt": "2026-10-06T23:54:19Z",
-        "daysOpen": 56,
+        "daysOpen": 57,
         "labels": [],
         "isDraft": false,
         "additions": 421,
@@ -224,7 +224,7 @@
         "title": "perf(client): build services on first access instead of in the constructor",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/111",
         "createdAt": "2026-11-03T17:08:26Z",
-        "daysOpen": 28,
+        "daysOpen": 29,
         "labels": [],
         "isDraft": false,
         "additions": 89,
@@ -238,7 +238,7 @@
         "title": "fix: accept structured output model classes in PHPStan types",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/114",
         "createdAt": "2026-11-23T06:57:30Z",
-        "daysOpen": 9,
+        "daysOpen": 10,
         "labels": [],
         "isDraft": false,
         "additions": 62,
@@ -281,17 +281,17 @@
     "churned_30d": 4,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
-      6,
-      36,
-      35,
-      50,
+      10,
       38,
-      50,
-      51,
-      57,
-      69,
+      47,
+      43,
+      35,
+      55,
       42,
-      53,
+      72,
+      50,
+      44,
+      51,
       13
     ],
     "allContributors": [
@@ -509,9 +509,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 118450,
-    "total": 6153404,
-    "last_week": 628124,
-    "last_month": 2547750
+    "daily": 110617,
+    "total": 6289562,
+    "last_week": 636027,
+    "last_month": 2574217
   }
 }
