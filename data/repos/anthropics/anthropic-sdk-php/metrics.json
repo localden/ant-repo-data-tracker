@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-03T09:39:34.719Z",
+  "timestamp": "2026-12-04T07:05:51.431Z",
   "repository": {
-    "stars": 201,
+    "stars": 202,
     "forks": 62
   },
   "issues": {
@@ -24,7 +24,7 @@
         "title": "List-type query params are serialised as types[0]= instead of types[]=, causing a 400",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/67",
         "createdAt": "2026-08-10T23:47:29Z",
-        "daysOpen": 114,
+        "daysOpen": 115,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -34,7 +34,17 @@
         "title": "Bedrock: body round-trip flattens empty JSON objects ({} -> []), so a no-argument tool_use gets a 400",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/70",
         "createdAt": "2026-08-19T12:00:53Z",
-        "daysOpen": 105,
+        "daysOpen": 106,
+        "labels": [],
+        "commentCount": 0,
+        "assignees": []
+      },
+      {
+        "number": 87,
+        "title": "Structured-output string constraints count UTF-8 bytes instead of characters",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
+        "createdAt": "2026-10-04T20:19:31Z",
+        "daysOpen": 60,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -50,21 +60,11 @@
         "assignees": []
       },
       {
-        "number": 87,
-        "title": "Structured-output string constraints count UTF-8 bytes instead of characters",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
-        "createdAt": "2026-10-04T20:19:31Z",
-        "daysOpen": 59,
-        "labels": [],
-        "commentCount": 0,
-        "assignees": []
-      },
-      {
         "number": 107,
         "title": "PHPDoc model arrays generate nested schemas but hydrate as plain arrays",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/107",
         "createdAt": "2026-10-06T23:54:09Z",
-        "daysOpen": 57,
+        "daysOpen": 58,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -84,7 +84,7 @@
         "title": "PHPStan rejects `outputConfig: ['format' => Model::class]`, the documented structured-output usage",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/112",
         "createdAt": "2026-11-06T14:07:37Z",
-        "daysOpen": 26,
+        "daysOpen": 27,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -94,7 +94,7 @@
         "title": "MessageAccumulator: a streamed tool_use with empty or cut input keeps its `{}` placeholder, and `->input` throws",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/113",
         "createdAt": "2026-11-11T15:51:52Z",
-        "daysOpen": 21,
+        "daysOpen": 22,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -115,7 +115,7 @@
     "label_coverage_pct": 0,
     "unlabeled_count": 8,
     "stale_30d": 6,
-    "stale_60d": 2,
+    "stale_60d": 3,
     "stale_90d": 2,
     "reopen_rate": 0
   },
@@ -123,10 +123,10 @@
     "open_count": 8,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 8,
+    "merged_90d": 7,
     "opened_7d": 0,
-    "opened_30d": 2,
-    "opened_90d": 24,
+    "opened_30d": 1,
+    "opened_90d": 23,
     "closed_not_merged_90d": 11,
     "draft_count": 0,
     "assigned_count": 0,
@@ -140,7 +140,7 @@
         "title": "examples: add tool use, multi-turn, thinking, and vision examples",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/22",
         "createdAt": "2026-03-25T07:02:13Z",
-        "daysOpen": 253,
+        "daysOpen": 254,
         "labels": [],
         "isDraft": false,
         "additions": 442,
@@ -154,7 +154,7 @@
         "title": "fix: detect circular references in toJsonSchema()",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/43",
         "createdAt": "2026-05-26T11:31:49Z",
-        "daysOpen": 190,
+        "daysOpen": 191,
         "labels": [],
         "isDraft": false,
         "additions": 55,
@@ -168,13 +168,27 @@
         "title": "fix(client): serialize list query params with empty brackets",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/69",
         "createdAt": "2026-08-17T18:24:50Z",
-        "daysOpen": 107,
+        "daysOpen": 108,
         "labels": [],
         "isDraft": false,
         "additions": 161,
         "deletions": 5,
         "reviewCount": 2,
         "author": "pravinireri",
+        "assignees": []
+      },
+      {
+        "number": 88,
+        "title": "Count Unicode characters in structured-output length checks",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
+        "createdAt": "2026-10-04T20:19:38Z",
+        "daysOpen": 60,
+        "labels": [],
+        "isDraft": false,
+        "additions": 113,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "sylvesterkaczmarek",
         "assignees": []
       },
       {
@@ -192,25 +206,11 @@
         "assignees": []
       },
       {
-        "number": 88,
-        "title": "Count Unicode characters in structured-output length checks",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
-        "createdAt": "2026-10-04T20:19:38Z",
-        "daysOpen": 59,
-        "labels": [],
-        "isDraft": false,
-        "additions": 113,
-        "deletions": 4,
-        "reviewCount": 0,
-        "author": "sylvesterkaczmarek",
-        "assignees": []
-      },
-      {
         "number": 108,
         "title": "Hydrate PHPDoc-declared arrays as structured models",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/108",
         "createdAt": "2026-10-06T23:54:19Z",
-        "daysOpen": 57,
+        "daysOpen": 58,
         "labels": [],
         "isDraft": false,
         "additions": 421,
@@ -224,7 +224,7 @@
         "title": "perf(client): build services on first access instead of in the constructor",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/111",
         "createdAt": "2026-11-03T17:08:26Z",
-        "daysOpen": 29,
+        "daysOpen": 30,
         "labels": [],
         "isDraft": false,
         "additions": 89,
@@ -238,7 +238,7 @@
         "title": "fix: accept structured output model classes in PHPStan types",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/114",
         "createdAt": "2026-11-23T06:57:30Z",
-        "daysOpen": 10,
+        "daysOpen": 11,
         "labels": [],
         "isDraft": false,
         "additions": 62,
@@ -249,10 +249,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 88.5,
-      "median_hours": 0.2,
-      "p90_hours": 120.3,
-      "p95_hours": 483.6
+      "avg_hours": 96.8,
+      "median_hours": 0.1,
+      "p90_hours": 193,
+      "p95_hours": 519.9
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -261,11 +261,11 @@
       "p95_hours": 0
     },
     "merge_time": {
-      "avg_hours": 0.7,
-      "median_hours": 0.2
+      "avg_hours": 0.1,
+      "median_hours": 0.1
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 57.9,
+    "rejection_rate_pct": 61.1,
     "avg_reviews_per_pr": 1.1,
     "by_size": {
       "small": 4,
@@ -275,24 +275,24 @@
   },
   "contributors": {
     "total_known": 43,
-    "active_30d": 9,
-    "first_time_30d": 5,
-    "retention_rate_pct": 50,
-    "churned_30d": 4,
+    "active_30d": 8,
+    "first_time_30d": 4,
+    "retention_rate_pct": 44.4,
+    "churned_30d": 5,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
-      10,
-      38,
-      47,
-      43,
-      35,
-      55,
-      42,
-      72,
-      50,
-      44,
+      0,
+      26,
       51,
-      13
+      43,
+      39,
+      52,
+      35,
+      86,
+      41,
+      51,
+      37,
+      39
     ],
     "allContributors": [
       "808MiLkMaN",
@@ -345,7 +345,6 @@
       "dtmeadows-ant",
       "gkreitz",
       "iceberg-capybara",
-      "mattiasgeniar",
       "mauzilla",
       "meorphis-anthropic",
       "tomer-ant"
@@ -355,28 +354,28 @@
     "by_file": [
       {
         "path": ".release-please-manifest.json",
-        "pr_count": 8,
-        "total_changes": 16
+        "pr_count": 7,
+        "total_changes": 14
       },
       {
         "path": "CHANGELOG.md",
-        "pr_count": 8,
-        "total_changes": 238
+        "pr_count": 7,
+        "total_changes": 192
       },
       {
         "path": "README.md",
-        "pr_count": 8,
-        "total_changes": 33
+        "pr_count": 7,
+        "total_changes": 28
       },
       {
         "path": "scripts/mock-spec.json.gz",
-        "pr_count": 8,
+        "pr_count": 7,
         "total_changes": 0
       },
       {
         "path": "src/Version.php",
-        "pr_count": 8,
-        "total_changes": 16
+        "pr_count": 7,
+        "total_changes": 14
       },
       {
         "path": "src/Beta/AnthropicBeta.php",
@@ -392,16 +391,6 @@
         "path": "src/Messages/Model.php",
         "pr_count": 4,
         "total_changes": 76
-      },
-      {
-        "path": "src/Beta/Messages/MessageCountTokensParams.php",
-        "pr_count": 4,
-        "total_changes": 91
-      },
-      {
-        "path": "src/Beta/Messages/MessageCreateParams.php",
-        "pr_count": 4,
-        "total_changes": 101
       },
       {
         "path": "src/Beta/Sessions/Events/ManagedAgentsAgentMCPToolUseEvent.php",
@@ -424,16 +413,6 @@
         "total_changes": 62
       },
       {
-        "path": "src/Core/BaseClient.php",
-        "pr_count": 4,
-        "total_changes": 145
-      },
-      {
-        "path": "src/Messages/MessageCreateParams.php",
-        "pr_count": 4,
-        "total_changes": 57
-      },
-      {
         "path": "src/ServiceContracts/Beta/UserProfilesContract.php",
         "pr_count": 4,
         "total_changes": 54
@@ -452,66 +431,86 @@
         "path": "src/Beta/Messages/BetaContextManagementConfig/Edit.php",
         "pr_count": 3,
         "total_changes": 62
+      },
+      {
+        "path": "src/Beta/Messages/BetaFallbackParam/Thinking.php",
+        "pr_count": 3,
+        "total_changes": 50
+      },
+      {
+        "path": "src/Beta/Messages/BetaThinkingConfigParam.php",
+        "pr_count": 3,
+        "total_changes": 48
+      },
+      {
+        "path": "src/Beta/Messages/BetaToolResultBlockParam/Content/Content.php",
+        "pr_count": 3,
+        "total_changes": 98
+      },
+      {
+        "path": "src/Beta/Sessions/Events/ManagedAgentsDocumentBlock/Source.php",
+        "pr_count": 3,
+        "total_changes": 45
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 8,
+        "pr_count": 7,
         "file_count": 4
       },
       {
         "path": "scripts/",
-        "pr_count": 8,
+        "pr_count": 7,
         "file_count": 2
       },
       {
         "path": "src/",
-        "pr_count": 8,
-        "file_count": 17
+        "pr_count": 7,
+        "file_count": 16
       },
       {
         "path": "src/Beta/Messages/",
-        "pr_count": 7,
+        "pr_count": 6,
         "file_count": 245
       },
       {
         "path": "src/Beta/Sessions/Events/",
-        "pr_count": 7,
+        "pr_count": 6,
         "file_count": 67
       },
       {
         "path": "src/Services/Beta/",
-        "pr_count": 7,
-        "file_count": 29
+        "pr_count": 6,
+        "file_count": 22
+      },
+      {
+        "path": "src/Beta/",
+        "pr_count": 5,
+        "file_count": 11
       },
       {
         "path": "src/Beta/Deployments/",
-        "pr_count": 6,
+        "pr_count": 5,
         "file_count": 17
       },
       {
         "path": "src/Messages/",
-        "pr_count": 6,
+        "pr_count": 5,
         "file_count": 167
       },
       {
         "path": "src/Beta/Sessions/",
-        "pr_count": 6,
-        "file_count": 23
-      },
-      {
-        "path": "src/ServiceContracts/Beta/",
-        "pr_count": 6,
+        "pr_count": 5,
         "file_count": 23
       }
     ],
     "top_n": 20
   },
   "downloads": {
-    "daily": 110617,
-    "total": 6289562,
-    "last_week": 636027,
-    "last_month": 2574217
+    "daily": 108627,
+    "total": 6401008,
+    "last_week": 653669,
+    "last_month": 2599216
   }
 }
