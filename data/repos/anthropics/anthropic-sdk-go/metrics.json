@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-04T16:33:11.868Z",
+  "timestamp": "2026-12-05T00:22:49.421Z",
   "repository": {
-    "stars": 1258,
+    "stars": 1259,
     "forks": 222
   },
   "issues": {
-    "open_count": 25,
+    "open_count": 26,
     "closed_7d": 0,
     "closed_30d": 0,
     "closed_90d": 12,
-    "opened_7d": 1,
-    "opened_30d": 3,
-    "opened_90d": 20,
+    "opened_7d": 2,
+    "opened_30d": 4,
+    "opened_90d": 21,
     "assigned_count": 0,
-    "unassigned_count": 25,
+    "unassigned_count": 26,
     "unassigned_24h": 25,
     "unassigned_7d": 24,
     "unassigned_30d": 22,
@@ -36,7 +36,7 @@
         "title": "bug JSONOutputFormatParam.Schema map[string]any type will mess with model's chain of thoughts behavior",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/272",
         "createdAt": "2026-02-10T17:21:50Z",
-        "daysOpen": 296,
+        "daysOpen": 297,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -108,7 +108,7 @@
         "title": "SessionToolRunner redispatches stale tool calls after a processed session-wide interrupt",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/393",
         "createdAt": "2026-07-15T20:02:15Z",
-        "daysOpen": 141,
+        "daysOpen": 142,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -138,7 +138,7 @@
         "title": "bedrock.WithConfig doc comment states AWS_BEARER_TOKEN_BEDROCK takes precedence, but the code prefers cfg.BearerAuthTokenProvider",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/415",
         "createdAt": "2026-08-17T18:52:17Z",
-        "daysOpen": 108,
+        "daysOpen": 109,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -148,7 +148,7 @@
         "title": "bedrock.WithConfig prefers cfg.BearerAuthTokenProvider, so an SSO-authenticated caller sends its OIDC token and gets 403 Invalid API Key format",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/414",
         "createdAt": "2026-08-17T18:52:07Z",
-        "daysOpen": 108,
+        "daysOpen": 109,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -158,7 +158,7 @@
         "title": "bedrock.WithLoadDefaultConfig panics on ordinary AWS config failures (unknown profile, no SSO cache), so a CLI answers a login prompt with a stack trace",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/416",
         "createdAt": "2026-08-18T20:37:20Z",
-        "daysOpen": 107,
+        "daysOpen": 108,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -188,7 +188,7 @@
         "title": "GA content-block replay panics on unknown response variants",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/450",
         "createdAt": "2026-10-03T19:45:04Z",
-        "daysOpen": 61,
+        "daysOpen": 62,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -248,7 +248,7 @@
         "title": "EnvironmentWorker: a work item's sessions token expires after an hour and is never renewed",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/486",
         "createdAt": "2026-11-09T20:30:41Z",
-        "daysOpen": 24,
+        "daysOpen": 25,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -272,6 +272,16 @@
         "labels": [],
         "commentCount": 0,
         "assignees": []
+      },
+      {
+        "number": 492,
+        "title": "option.Join drops WithRequestTimeout and WithWebhookKey",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/issues/492",
+        "createdAt": "2026-12-04T21:34:17Z",
+        "daysOpen": 0,
+        "labels": [],
+        "commentCount": 0,
+        "assignees": []
       }
     ],
     "by_label": {
@@ -288,8 +298,8 @@
       "median_days": 9.6,
       "p90_days": 11
     },
-    "label_coverage_pct": 8,
-    "unlabeled_count": 23,
+    "label_coverage_pct": 7.7,
+    "unlabeled_count": 24,
     "stale_30d": 22,
     "stale_60d": 17,
     "stale_90d": 16,
@@ -316,7 +326,7 @@
         "title": "Fix JSON marshaling for custom content citations",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/225",
         "createdAt": "2025-08-21T22:00:17Z",
-        "daysOpen": 469,
+        "daysOpen": 470,
         "labels": [],
         "isDraft": false,
         "additions": 413,
@@ -470,7 +480,7 @@
         "title": "perf(json): encode nested param marshalers directly into a shared buffer",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/373",
         "createdAt": "2026-06-19T23:25:03Z",
-        "daysOpen": 167,
+        "daysOpen": 168,
         "labels": [],
         "isDraft": false,
         "additions": 473,
@@ -512,7 +522,7 @@
         "title": "fix(sessions): settle interrupted tool calls",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/395",
         "createdAt": "2026-07-15T20:03:52Z",
-        "daysOpen": 141,
+        "daysOpen": 142,
         "labels": [],
         "isDraft": false,
         "additions": 862,
@@ -620,6 +630,20 @@
         "assignees": []
       },
       {
+        "number": 434,
+        "title": "fix(json): encode standard library Number values",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/434",
+        "createdAt": "2026-09-02T17:52:10Z",
+        "daysOpen": 93,
+        "labels": [],
+        "isDraft": false,
+        "additions": 30,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "pentaoa",
+        "assignees": []
+      },
+      {
         "number": 431,
         "title": "fix(tools): bound bash Close wait so setsid cannot hang",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/431",
@@ -631,20 +655,6 @@
         "deletions": 4,
         "reviewCount": 1,
         "author": "varunmahajan1",
-        "assignees": []
-      },
-      {
-        "number": 434,
-        "title": "fix(json): encode standard library Number values",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/434",
-        "createdAt": "2026-09-02T17:52:10Z",
-        "daysOpen": 92,
-        "labels": [],
-        "isDraft": false,
-        "additions": 30,
-        "deletions": 3,
-        "reviewCount": 0,
-        "author": "pentaoa",
         "assignees": []
       },
       {
@@ -786,24 +796,24 @@
     }
   },
   "contributors": {
-    "total_known": 141,
-    "active_30d": 9,
-    "first_time_30d": 4,
+    "total_known": 142,
+    "active_30d": 10,
+    "first_time_30d": 5,
     "retention_rate_pct": 31.3,
     "churned_30d": 11,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
-      0,
-      26,
-      55,
-      30,
-      37,
-      51,
-      39,
-      88,
-      49,
-      48,
-      33,
+      2,
+      28,
+      53,
+      36,
+      32,
+      63,
+      38,
+      80,
+      44,
+      58,
+      22,
       44
     ],
     "allContributors": [
@@ -940,6 +950,7 @@
       "transfercai",
       "tshtark",
       "uristdwarf",
+      "v0ropaev",
       "varunmahajan1",
       "vernon99",
       "xiaolin593",
@@ -958,6 +969,7 @@
       "prologic",
       "sanford",
       "tomer-ant",
+      "v0ropaev",
       "vernon99"
     ]
   },
