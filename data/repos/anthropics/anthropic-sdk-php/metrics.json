@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T13:58:29.409Z",
+  "timestamp": "2026-12-10T04:50:50.018Z",
   "repository": {
     "stars": 203,
     "forks": 63
@@ -24,7 +24,7 @@
         "title": "List-type query params are serialised as types[0]= instead of types[]=, causing a 400",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/67",
         "createdAt": "2026-08-10T23:47:29Z",
-        "daysOpen": 120,
+        "daysOpen": 121,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -40,6 +40,16 @@
         "assignees": []
       },
       {
+        "number": 87,
+        "title": "Structured-output string constraints count UTF-8 bytes instead of characters",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
+        "createdAt": "2026-10-04T20:19:31Z",
+        "daysOpen": 66,
+        "labels": [],
+        "commentCount": 0,
+        "assignees": []
+      },
+      {
         "number": 93,
         "title": "Nested structured-output fields ignore their Constrained descriptions",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/93",
@@ -50,21 +60,11 @@
         "assignees": []
       },
       {
-        "number": 87,
-        "title": "Structured-output string constraints count UTF-8 bytes instead of characters",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/issues/87",
-        "createdAt": "2026-10-04T20:19:31Z",
-        "daysOpen": 65,
-        "labels": [],
-        "commentCount": 0,
-        "assignees": []
-      },
-      {
         "number": 107,
         "title": "PHPDoc model arrays generate nested schemas but hydrate as plain arrays",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/107",
         "createdAt": "2026-10-06T23:54:09Z",
-        "daysOpen": 63,
+        "daysOpen": 64,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -84,7 +84,7 @@
         "title": "PHPStan rejects `outputConfig: ['format' => Model::class]`, the documented structured-output usage",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/112",
         "createdAt": "2026-11-06T14:07:37Z",
-        "daysOpen": 32,
+        "daysOpen": 33,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -94,7 +94,7 @@
         "title": "MessageAccumulator: a streamed tool_use with empty or cut input keeps its `{}` placeholder, and `->input` throws",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/113",
         "createdAt": "2026-11-11T15:51:52Z",
-        "daysOpen": 27,
+        "daysOpen": 28,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -123,10 +123,10 @@
     "open_count": 9,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 7,
+    "merged_90d": 6,
     "opened_7d": 1,
     "opened_30d": 2,
-    "opened_90d": 24,
+    "opened_90d": 23,
     "closed_not_merged_90d": 11,
     "draft_count": 0,
     "assigned_count": 0,
@@ -168,13 +168,27 @@
         "title": "fix(client): serialize list query params with empty brackets",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/69",
         "createdAt": "2026-08-17T18:24:50Z",
-        "daysOpen": 113,
+        "daysOpen": 114,
         "labels": [],
         "isDraft": false,
         "additions": 161,
         "deletions": 5,
         "reviewCount": 2,
         "author": "pravinireri",
+        "assignees": []
+      },
+      {
+        "number": 88,
+        "title": "Count Unicode characters in structured-output length checks",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
+        "createdAt": "2026-10-04T20:19:38Z",
+        "daysOpen": 66,
+        "labels": [],
+        "isDraft": false,
+        "additions": 113,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "sylvesterkaczmarek",
         "assignees": []
       },
       {
@@ -192,25 +206,11 @@
         "assignees": []
       },
       {
-        "number": 88,
-        "title": "Count Unicode characters in structured-output length checks",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
-        "createdAt": "2026-10-04T20:19:38Z",
-        "daysOpen": 65,
-        "labels": [],
-        "isDraft": false,
-        "additions": 113,
-        "deletions": 4,
-        "reviewCount": 0,
-        "author": "sylvesterkaczmarek",
-        "assignees": []
-      },
-      {
         "number": 108,
         "title": "Hydrate PHPDoc-declared arrays as structured models",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/108",
         "createdAt": "2026-10-06T23:54:19Z",
-        "daysOpen": 63,
+        "daysOpen": 64,
         "labels": [],
         "isDraft": false,
         "additions": 421,
@@ -224,7 +224,7 @@
         "title": "perf(client): build services on first access instead of in the constructor",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/111",
         "createdAt": "2026-11-03T17:08:26Z",
-        "daysOpen": 35,
+        "daysOpen": 36,
         "labels": [],
         "isDraft": false,
         "additions": 89,
@@ -263,10 +263,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 96.8,
-      "median_hours": 0.1,
-      "p90_hours": 193,
-      "p95_hours": 519.9
+      "avg_hours": 107.6,
+      "median_hours": 0.2,
+      "p90_hours": 265.6,
+      "p95_hours": 556.3
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -276,11 +276,11 @@
     },
     "merge_time": {
       "avg_hours": 0.1,
-      "median_hours": 0.1
+      "median_hours": 0.2
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 61.1,
-    "avg_reviews_per_pr": 1.1,
+    "rejection_rate_pct": 64.7,
+    "avg_reviews_per_pr": 1.2,
     "by_size": {
       "small": 5,
       "medium": 4,
@@ -296,17 +296,17 @@
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
       0,
-      27,
-      48,
-      39,
-      51,
-      49,
-      57,
-      69,
+      4,
       43,
-      52,
-      21,
-      44
+      35,
+      55,
+      42,
+      72,
+      50,
+      44,
+      51,
+      34,
+      70
     ],
     "allContributors": [
       "808MiLkMaN",
@@ -369,73 +369,38 @@
     "by_file": [
       {
         "path": ".release-please-manifest.json",
-        "pr_count": 7,
-        "total_changes": 14
+        "pr_count": 6,
+        "total_changes": 12
       },
       {
         "path": "CHANGELOG.md",
-        "pr_count": 7,
-        "total_changes": 192
+        "pr_count": 6,
+        "total_changes": 173
       },
       {
         "path": "README.md",
-        "pr_count": 7,
-        "total_changes": 28
+        "pr_count": 6,
+        "total_changes": 26
       },
       {
         "path": "scripts/mock-spec.json.gz",
-        "pr_count": 7,
+        "pr_count": 6,
         "total_changes": 0
       },
       {
         "path": "src/Version.php",
-        "pr_count": 7,
-        "total_changes": 14
-      },
-      {
-        "path": "src/Beta/AnthropicBeta.php",
-        "pr_count": 5,
+        "pr_count": 6,
         "total_changes": 12
       },
       {
+        "path": "src/Beta/AnthropicBeta.php",
+        "pr_count": 4,
+        "total_changes": 10
+      },
+      {
         "path": "src/Beta/Agents/BetaManagedAgentsModel.php",
-        "pr_count": 4,
-        "total_changes": 58
-      },
-      {
-        "path": "src/Messages/Model.php",
-        "pr_count": 4,
-        "total_changes": 76
-      },
-      {
-        "path": "src/Beta/Sessions/Events/ManagedAgentsAgentMCPToolUseEvent.php",
-        "pr_count": 4,
-        "total_changes": 63
-      },
-      {
-        "path": "src/Beta/Sessions/Events/ManagedAgentsAgentToolUseEvent.php",
-        "pr_count": 4,
-        "total_changes": 63
-      },
-      {
-        "path": "src/Beta/UserProfiles/UserProfileCreateParams.php",
-        "pr_count": 4,
-        "total_changes": 62
-      },
-      {
-        "path": "src/Beta/UserProfiles/UserProfileUpdateParams.php",
-        "pr_count": 4,
-        "total_changes": 62
-      },
-      {
-        "path": "src/ServiceContracts/Beta/UserProfilesContract.php",
-        "pr_count": 4,
-        "total_changes": 54
-      },
-      {
-        "path": "src/Services/Beta/UserProfilesService.php",
-        "pr_count": 4,
-        "total_changes": 67
+        "pr_count": 3,
+        "total_changes": 16
       },
       {
         "path": "src/Beta/Messages/BetaContentBlockParam.php",
@@ -466,43 +431,58 @@
         "path": "src/Beta/Sessions/Events/ManagedAgentsDocumentBlock/Source.php",
         "pr_count": 3,
         "total_changes": 45
+      },
+      {
+        "path": "src/Messages/ContentBlockParam.php",
+        "pr_count": 3,
+        "total_changes": 175
+      },
+      {
+        "path": "src/Messages/Model.php",
+        "pr_count": 3,
+        "total_changes": 22
+      },
+      {
+        "path": "src/Messages/ThinkingConfigParam.php",
+        "pr_count": 3,
+        "total_changes": 43
+      },
+      {
+        "path": "src/Messages/ToolResultBlockParam/Content/Content.php",
+        "pr_count": 3,
+        "total_changes": 98
+      },
+      {
+        "path": "src/Beta/Sessions/Events/ManagedAgentsSessionErrorEvent.php",
+        "pr_count": 3,
+        "total_changes": 18
+      },
+      {
+        "path": "src/Beta/Sessions/Events/ManagedAgentsSessionStatusIdleEvent.php",
+        "pr_count": 3,
+        "total_changes": 46
+      },
+      {
+        "path": "src/Beta/Sessions/Events/ManagedAgentsSessionThreadStatusIdleEvent.php",
+        "pr_count": 3,
+        "total_changes": 45
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 7,
+        "pr_count": 6,
         "file_count": 4
       },
       {
         "path": "scripts/",
-        "pr_count": 7,
+        "pr_count": 6,
         "file_count": 2
       },
       {
         "path": "src/",
-        "pr_count": 7,
+        "pr_count": 6,
         "file_count": 16
-      },
-      {
-        "path": "src/Beta/Messages/",
-        "pr_count": 6,
-        "file_count": 245
-      },
-      {
-        "path": "src/Beta/Sessions/Events/",
-        "pr_count": 6,
-        "file_count": 67
-      },
-      {
-        "path": "src/Services/Beta/",
-        "pr_count": 6,
-        "file_count": 22
-      },
-      {
-        "path": "src/Beta/",
-        "pr_count": 5,
-        "file_count": 11
       },
       {
         "path": "src/Beta/Deployments/",
@@ -510,22 +490,42 @@
         "file_count": 17
       },
       {
-        "path": "src/Messages/",
+        "path": "src/Beta/Messages/",
         "pr_count": 5,
-        "file_count": 167
+        "file_count": 244
       },
       {
-        "path": "src/Beta/Sessions/",
+        "path": "src/Beta/Sessions/Events/",
         "pr_count": 5,
-        "file_count": 23
+        "file_count": 65
+      },
+      {
+        "path": "src/Services/Beta/",
+        "pr_count": 5,
+        "file_count": 21
+      },
+      {
+        "path": "src/Beta/",
+        "pr_count": 4,
+        "file_count": 11
+      },
+      {
+        "path": "src/Messages/",
+        "pr_count": 4,
+        "file_count": 166
+      },
+      {
+        "path": "tests/Core/",
+        "pr_count": 4,
+        "file_count": 6
       }
     ],
     "top_n": 20
   },
   "downloads": {
-    "daily": 124150,
-    "total": 6966933,
-    "last_week": 710399,
-    "last_month": 2751646
+    "daily": 126076,
+    "total": 7051005,
+    "last_week": 725858,
+    "last_month": 2791818
   }
 }
