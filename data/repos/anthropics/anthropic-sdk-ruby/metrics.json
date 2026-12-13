@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T21:16:37.449Z",
+  "timestamp": "2026-12-13T09:23:53.405Z",
   "repository": {
     "stars": 383,
     "forks": 83
@@ -54,7 +54,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/271",
         "createdAt": "2026-10-29T07:37:29Z",
-        "daysOpen": 44,
+        "daysOpen": 45,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -110,7 +110,7 @@
         "title": "docs: remove outdated single-content-block note from accumulated_text",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/164",
         "createdAt": "2026-03-18T02:28:31Z",
-        "daysOpen": 269,
+        "daysOpen": 270,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -124,7 +124,7 @@
         "title": "fix(files): infer document upload content types",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/198",
         "createdAt": "2026-05-30T09:20:46Z",
-        "daysOpen": 196,
+        "daysOpen": 197,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -166,7 +166,7 @@
         "title": "fix(schema): keep field metadata local to each reference",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/252",
         "createdAt": "2026-10-04T21:19:14Z",
-        "daysOpen": 68,
+        "daysOpen": 69,
         "labels": [],
         "isDraft": false,
         "additions": 104,
@@ -190,6 +190,34 @@
         "assignees": []
       },
       {
+        "number": 275,
+        "title": "perf(client): share one frozen Hash for fields without meta (10k fewer Hashes kept after require)",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/275",
+        "createdAt": "2026-11-06T06:22:27Z",
+        "daysOpen": 37,
+        "labels": [],
+        "isDraft": false,
+        "additions": 47,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "czj",
+        "assignees": []
+      },
+      {
+        "number": 274,
+        "title": "perf(client): share one CA certificate store across clients (Client.new 3.2 ms → 0.02 ms)",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/274",
+        "createdAt": "2026-11-06T06:13:59Z",
+        "daysOpen": 37,
+        "labels": [],
+        "isDraft": false,
+        "additions": 73,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "czj",
+        "assignees": []
+      },
+      {
         "number": 272,
         "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
@@ -204,39 +232,11 @@
         "assignees": []
       },
       {
-        "number": 275,
-        "title": "perf(client): share one frozen Hash for fields without meta (10k fewer Hashes kept after require)",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/275",
-        "createdAt": "2026-11-06T06:22:27Z",
-        "daysOpen": 36,
-        "labels": [],
-        "isDraft": false,
-        "additions": 47,
-        "deletions": 1,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
-        "number": 274,
-        "title": "perf(client): share one CA certificate store across clients (Client.new 3.2 ms → 0.02 ms)",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/274",
-        "createdAt": "2026-11-06T06:13:59Z",
-        "daysOpen": 36,
-        "labels": [],
-        "isDraft": false,
-        "additions": 73,
-        "deletions": 1,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
         "number": 276,
         "title": "fix(credentials): recheck expiry after advisory refresh failure",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/276",
         "createdAt": "2026-11-08T00:45:23Z",
-        "daysOpen": 34,
+        "daysOpen": 35,
         "labels": [],
         "isDraft": false,
         "additions": 104,
@@ -264,7 +264,7 @@
         "title": "fix(credentials): keep tokens out of the error for a malformed credentials file",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/279",
         "createdAt": "2026-12-05T07:45:02Z",
-        "daysOpen": 7,
+        "daysOpen": 8,
         "labels": [],
         "isDraft": false,
         "additions": 22,
@@ -538,9 +538,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 29559,
-    "total": 5474555,
-    "last_week": 179003,
-    "last_month": 763751
+    "daily": 5001,
+    "total": 5479556,
+    "last_week": 174393,
+    "last_month": 745102
   }
 }
