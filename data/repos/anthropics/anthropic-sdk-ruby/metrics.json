@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T09:23:53.405Z",
+  "timestamp": "2026-12-14T01:30:05.763Z",
   "repository": {
     "stars": 383,
     "forks": 83
@@ -24,7 +24,7 @@
         "title": "Unsupported document file format",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/128",
         "createdAt": "2025-09-08T15:45:16Z",
-        "daysOpen": 460,
+        "daysOpen": 461,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -34,7 +34,7 @@
         "title": "Add changelog uri to gemspec",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/237",
         "createdAt": "2026-09-19T17:31:39Z",
-        "daysOpen": 84,
+        "daysOpen": 85,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -44,7 +44,7 @@
         "title": "require \"anthropic\" adds 53 MB per process; 43% of its allocations are Sorbet bookkeeping that runs without sorbet-runtime",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/270",
         "createdAt": "2026-10-22T16:30:48Z",
-        "daysOpen": 51,
+        "daysOpen": 52,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -64,7 +64,7 @@
         "title": "Sorbet: tool_runner's tools type rejects Anthropic::BaseTool instances",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/277",
         "createdAt": "2026-11-23T15:54:32Z",
-        "daysOpen": 19,
+        "daysOpen": 20,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -138,7 +138,7 @@
         "title": "fix(packaging): add gem changelog URI",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/239",
         "createdAt": "2026-09-23T12:28:44Z",
-        "daysOpen": 80,
+        "daysOpen": 81,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -152,7 +152,7 @@
         "title": "fix(schema): escape nested definition references as JSON Pointer tokens",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/244",
         "createdAt": "2026-10-03T19:47:53Z",
-        "daysOpen": 70,
+        "daysOpen": 71,
         "labels": [],
         "isDraft": false,
         "additions": 167,
@@ -166,7 +166,7 @@
         "title": "fix(schema): keep field metadata local to each reference",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/252",
         "createdAt": "2026-10-04T21:19:14Z",
-        "daysOpen": 69,
+        "daysOpen": 70,
         "labels": [],
         "isDraft": false,
         "additions": 104,
@@ -180,11 +180,25 @@
         "title": "fix(client): infer an uploaded file's Content-Type from its extension",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/273",
         "createdAt": "2026-11-05T21:08:09Z",
-        "daysOpen": 37,
+        "daysOpen": 38,
         "labels": [],
         "isDraft": false,
         "additions": 87,
         "deletions": 2,
+        "reviewCount": 0,
+        "author": "czj",
+        "assignees": []
+      },
+      {
+        "number": 272,
+        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
+        "createdAt": "2026-11-05T17:46:28Z",
+        "daysOpen": 38,
+        "labels": [],
+        "isDraft": false,
+        "additions": 120,
+        "deletions": 37,
         "reviewCount": 0,
         "author": "czj",
         "assignees": []
@@ -218,25 +232,11 @@
         "assignees": []
       },
       {
-        "number": 272,
-        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
-        "createdAt": "2026-11-05T17:46:28Z",
-        "daysOpen": 37,
-        "labels": [],
-        "isDraft": false,
-        "additions": 120,
-        "deletions": 37,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
         "number": 276,
         "title": "fix(credentials): recheck expiry after advisory refresh failure",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/276",
         "createdAt": "2026-11-08T00:45:23Z",
-        "daysOpen": 35,
+        "daysOpen": 36,
         "labels": [],
         "isDraft": false,
         "additions": 104,
@@ -250,7 +250,7 @@
         "title": "fix(types): accept BaseTool and current beta tools in the tool runner signature",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/278",
         "createdAt": "2026-11-23T16:40:50Z",
-        "daysOpen": 19,
+        "daysOpen": 20,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -313,10 +313,10 @@
       38,
       72,
       32,
-      71,
-      48,
-      53,
-      22,
+      72,
+      47,
+      54,
+      21,
       62,
       69
     ],
@@ -538,9 +538,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 5001,
-    "total": 5479556,
-    "last_week": 174393,
-    "last_month": 745102
+    "daily": 8289,
+    "total": 5487845,
+    "last_week": 169734,
+    "last_month": 735196
   }
 }
