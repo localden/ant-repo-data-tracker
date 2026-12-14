@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T01:29:00.937Z",
+  "timestamp": "2026-12-14T16:35:18.007Z",
   "repository": {
     "stars": 398,
     "forks": 113
@@ -8,7 +8,7 @@
     "open_count": 4,
     "closed_7d": 1,
     "closed_30d": 2,
-    "closed_90d": 13,
+    "closed_90d": 12,
     "opened_7d": 2,
     "opened_30d": 3,
     "opened_90d": 15,
@@ -24,7 +24,7 @@
         "title": "Release a Kotlin focused library that supports multiplatform ",
         "url": "https://github.com/anthropics/anthropic-sdk-java/issues/170",
         "createdAt": "2025-03-09T09:32:51Z",
-        "daysOpen": 644,
+        "daysOpen": 645,
         "labels": [
           "enhancement",
           "sdk"
@@ -37,7 +37,7 @@
         "title": "Document external bearer authentication on the standard client and simplify token-supplier integration",
         "url": "https://github.com/anthropics/anthropic-sdk-java/issues/432",
         "createdAt": "2026-10-29T07:37:25Z",
-        "daysOpen": 45,
+        "daysOpen": 46,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -47,7 +47,7 @@
         "title": "Address known Common Vulnerabilities and Exposures by updating libraries dependencies",
         "url": "https://github.com/anthropics/anthropic-sdk-java/issues/436",
         "createdAt": "2026-12-09T13:47:20Z",
-        "daysOpen": 4,
+        "daysOpen": 5,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -57,7 +57,7 @@
         "title": "Structured outputs: enum constants renamed with @JsonProperty get a schema the SDK then fails to parse",
         "url": "https://github.com/anthropics/anthropic-sdk-java/issues/438",
         "createdAt": "2026-12-12T05:15:24Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -89,11 +89,11 @@
     "open_count": 9,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 7,
+    "merged_90d": 6,
     "opened_7d": 8,
     "opened_30d": 9,
     "opened_90d": 26,
-    "closed_not_merged_90d": 14,
+    "closed_not_merged_90d": 12,
     "draft_count": 0,
     "assigned_count": 0,
     "unassigned_count": 9,
@@ -106,7 +106,7 @@
         "title": "fix(bedrock): honor AWS endpoint URL environment variables",
         "url": "https://github.com/anthropics/anthropic-sdk-java/pull/434",
         "createdAt": "2026-11-25T09:11:06Z",
-        "daysOpen": 18,
+        "daysOpen": 19,
         "labels": [],
         "isDraft": false,
         "additions": 88,
@@ -120,7 +120,7 @@
         "title": "fix(client): honor Jackson enum strings in structured output schemas",
         "url": "https://github.com/anthropics/anthropic-sdk-java/pull/439",
         "createdAt": "2026-12-12T10:11:28Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
         "additions": 44,
@@ -134,7 +134,7 @@
         "title": "fix(examples): detect the cancellation marker across text deltas",
         "url": "https://github.com/anthropics/anthropic-sdk-java/pull/437",
         "createdAt": "2026-12-12T03:31:33Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -229,10 +229,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 2.2,
+      "avg_hours": 0.1,
       "median_hours": 0.1,
-      "p90_hours": 5.9,
-      "p95_hours": 10.2
+      "p90_hours": 0.2,
+      "p95_hours": 0.2
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -241,7 +241,7 @@
       "p95_hours": 0
     },
     "merge_time": {
-      "avg_hours": 2.2,
+      "avg_hours": 0.2,
       "median_hours": 0.2
     },
     "code_review_rate_pct": 100,
@@ -267,12 +267,12 @@
       41,
       76,
       32,
-      73,
-      41,
-      61,
-      21,
-      61,
-      93
+      74,
+      42,
+      59,
+      22,
+      63,
+      90
     ],
     "allContributors": [
       "AjithGoveas",
@@ -363,68 +363,38 @@
     "by_file": [
       {
         "path": ".release-please-manifest.json",
-        "pr_count": 7,
-        "total_changes": 14
+        "pr_count": 6,
+        "total_changes": 12
       },
       {
         "path": "CHANGELOG.md",
-        "pr_count": 7,
-        "total_changes": 245
+        "pr_count": 6,
+        "total_changes": 194
       },
       {
         "path": "README.md",
-        "pr_count": 7,
-        "total_changes": 30
+        "pr_count": 6,
+        "total_changes": 26
       },
       {
         "path": "build.gradle.kts",
-        "pr_count": 7,
-        "total_changes": 14
+        "pr_count": 6,
+        "total_changes": 12
       },
       {
         "path": "scripts/mock-spec.json.gz",
-        "pr_count": 7,
+        "pr_count": 6,
         "total_changes": 0
       },
       {
         "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/messages/MessageCreateParams.kt",
-        "pr_count": 6,
-        "total_changes": 757
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/messages/MessageCountTokensParams.kt",
         "pr_count": 5,
-        "total_changes": 3327
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/messages/batches/BatchCreateParams.kt",
-        "pr_count": 5,
-        "total_changes": 492
+        "total_changes": 627
       },
       {
         "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/sessions/SessionListParams.kt",
         "pr_count": 5,
         "total_changes": 95
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/AnthropicBeta.kt",
-        "pr_count": 5,
-        "total_changes": 242
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/messages/BetaRequestToolAdditionBlock.kt",
-        "pr_count": 5,
-        "total_changes": 565
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/messages/BetaRequestToolRemovalBlock.kt",
-        "pr_count": 5,
-        "total_changes": 203
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/messages/MessageCreateParams.kt",
-        "pr_count": 5,
-        "total_changes": 190
       },
       {
         "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/agents/AgentCreateParams.kt",
@@ -452,31 +422,51 @@
         "total_changes": 214
       },
       {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/dreams/DreamCreateParams.kt",
-        "pr_count": 4,
-        "total_changes": 204
-      },
-      {
         "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/environments/EnvironmentCreateParams.kt",
         "pr_count": 4,
         "total_changes": 112
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/environments/EnvironmentUpdateParams.kt",
+        "pr_count": 4,
+        "total_changes": 112
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/messages/MessageCountTokensParams.kt",
+        "pr_count": 4,
+        "total_changes": 3093
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/messages/batches/BatchCreateParams.kt",
+        "pr_count": 4,
+        "total_changes": 416
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/sessions/SessionCreateParams.kt",
+        "pr_count": 4,
+        "total_changes": 338
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/sessions/events/BetaManagedAgentsSessionEvent.kt",
+        "pr_count": 4,
+        "total_changes": 3233
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/sessions/events/BetaManagedAgentsStreamSessionEvents.kt",
+        "pr_count": 4,
+        "total_changes": 3402
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/sessions/threads/BetaManagedAgentsSessionThread.kt",
+        "pr_count": 4,
+        "total_changes": 135
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 7,
+        "pr_count": 6,
         "file_count": 6
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/messages/",
-        "pr_count": 7,
-        "file_count": 214
-      },
-      {
-        "path": "scripts/",
-        "pr_count": 7,
-        "file_count": 3
       },
       {
         "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/agents/",
@@ -484,24 +474,14 @@
         "file_count": 73
       },
       {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/dreams/",
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/messages/",
         "pr_count": 6,
-        "file_count": 24
+        "file_count": 208
       },
       {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/messages/",
+        "path": "scripts/",
         "pr_count": 6,
-        "file_count": 262
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/sessions/",
-        "pr_count": 6,
-        "file_count": 39
-      },
-      {
-        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/vaults/credentials/",
-        "pr_count": 6,
-        "file_count": 40
+        "file_count": 2
       },
       {
         "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/deploymentruns/",
@@ -512,6 +492,26 @@
         "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/deployments/",
         "pr_count": 5,
         "file_count": 43
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/dreams/",
+        "pr_count": 5,
+        "file_count": 24
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/files/",
+        "pr_count": 5,
+        "file_count": 8
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/memorystores/memories/",
+        "pr_count": 5,
+        "file_count": 18
+      },
+      {
+        "path": "anthropic-java-core/src/main/kotlin/com/anthropic/models/beta/memorystores/memoryversions/",
+        "pr_count": 5,
+        "file_count": 12
       }
     ],
     "top_n": 20
