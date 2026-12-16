@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T06:53:33.463Z",
+  "timestamp": "2026-12-16T18:33:27.613Z",
   "repository": {
     "stars": 383,
     "forks": 83
@@ -24,7 +24,7 @@
         "title": "Unsupported document file format",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/128",
         "createdAt": "2025-09-08T15:45:16Z",
-        "daysOpen": 463,
+        "daysOpen": 464,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -34,7 +34,7 @@
         "title": "Add changelog uri to gemspec",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/237",
         "createdAt": "2026-09-19T17:31:39Z",
-        "daysOpen": 87,
+        "daysOpen": 88,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -44,7 +44,7 @@
         "title": "require \"anthropic\" adds 53 MB per process; 43% of its allocations are Sorbet bookkeeping that runs without sorbet-runtime",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/270",
         "createdAt": "2026-10-22T16:30:48Z",
-        "daysOpen": 54,
+        "daysOpen": 55,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -54,7 +54,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/271",
         "createdAt": "2026-10-29T07:37:29Z",
-        "daysOpen": 47,
+        "daysOpen": 48,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -114,7 +114,7 @@
         "title": "fix(files): infer document upload content types",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/198",
         "createdAt": "2026-05-30T09:20:46Z",
-        "daysOpen": 199,
+        "daysOpen": 200,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -128,7 +128,7 @@
         "title": "fix(packaging): add gem changelog URI",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/239",
         "createdAt": "2026-09-23T12:28:44Z",
-        "daysOpen": 83,
+        "daysOpen": 84,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -163,6 +163,20 @@
         "deletions": 2,
         "reviewCount": 0,
         "author": "sylvesterkaczmarek",
+        "assignees": []
+      },
+      {
+        "number": 272,
+        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
+        "createdAt": "2026-11-05T17:46:28Z",
+        "daysOpen": 41,
+        "labels": [],
+        "isDraft": false,
+        "additions": 120,
+        "deletions": 37,
+        "reviewCount": 0,
+        "author": "czj",
         "assignees": []
       },
       {
@@ -208,20 +222,6 @@
         "assignees": []
       },
       {
-        "number": 272,
-        "title": "perf(client): register Sorbet aliases on first lookup, cutting require \"anthropic\" allocations by 45%",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
-        "createdAt": "2026-11-05T17:46:28Z",
-        "daysOpen": 40,
-        "labels": [],
-        "isDraft": false,
-        "additions": 120,
-        "deletions": 37,
-        "reviewCount": 0,
-        "author": "czj",
-        "assignees": []
-      },
-      {
         "number": 276,
         "title": "fix(credentials): recheck expiry after advisory refresh failure",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/276",
@@ -240,7 +240,7 @@
         "title": "fix(credentials): keep tokens out of the error for a malformed credentials file",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/279",
         "createdAt": "2026-12-05T07:45:02Z",
-        "daysOpen": 10,
+        "daysOpen": 11,
         "labels": [],
         "isDraft": false,
         "additions": 22,
@@ -277,24 +277,24 @@
   },
   "contributors": {
     "total_known": 48,
-    "active_30d": 7,
-    "first_time_30d": 5,
+    "active_30d": 8,
+    "first_time_30d": 6,
     "retention_rate_pct": 25,
     "churned_30d": 6,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
       0,
       0,
-      7,
-      53,
-      58,
-      50,
-      71,
-      48,
-      47,
-      24,
-      77,
-      65
+      0,
+      41,
+      55,
+      51,
+      68,
+      49,
+      46,
+      25,
+      81,
+      84
     ],
     "allContributors": [
       "0xsarawut",
@@ -351,6 +351,7 @@
       "craigie-ant",
       "dtmeadows-ant",
       "jackscotti",
+      "jacobzim-ant",
       "rioyu123",
       "stathis-alexander",
       "tomer-ant"
@@ -514,9 +515,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 24765,
-    "total": 5560141,
-    "last_week": 175584,
-    "last_month": 763826
+    "daily": 37887,
+    "total": 5573263,
+    "last_week": 188706,
+    "last_month": 776948
   }
 }
