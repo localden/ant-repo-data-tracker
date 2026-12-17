@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-17T14:45:48.761Z",
+  "timestamp": "2026-12-17T20:08:29.720Z",
   "repository": {
     "stars": 2220,
-    "forks": 464
+    "forks": 465
   },
   "issues": {
     "open_count": 24,
-    "closed_7d": 21,
+    "closed_7d": 5,
     "closed_30d": 21,
     "closed_90d": 32,
     "opened_7d": 4,
@@ -24,7 +24,7 @@
         "title": "Models list for the Bedrock SDK",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/704",
         "createdAt": "2025-03-02T17:50:28Z",
-        "daysOpen": 654,
+        "daysOpen": 655,
         "labels": [
           "code-change"
         ],
@@ -61,7 +61,7 @@
         "title": "json_schema structured output truncates content at HTML tags containing quotation marks",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/928",
         "createdAt": "2026-03-03T18:59:49Z",
-        "daysOpen": 288,
+        "daysOpen": 289,
         "labels": [
           "api"
         ],
@@ -73,7 +73,7 @@
         "title": "Bug: `toolRunner`'s `setMessagesParams` causes duplicate tool call loops",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/964",
         "createdAt": "2026-03-30T17:38:48Z",
-        "daysOpen": 261,
+        "daysOpen": 262,
         "labels": [
           "bug",
           "code-change"
@@ -86,7 +86,7 @@
         "title": "partialParse in _vendor/partial-json-parser crashes on invalid JSON escape sequences from model output",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/986",
         "createdAt": "2026-04-09T18:42:59Z",
-        "daysOpen": 251,
+        "daysOpen": 252,
         "labels": [
           "code-change"
         ],
@@ -208,7 +208,7 @@
         "title": "strict: true tool use intermittently returns schema-violating input (stop_reason: tool_use)",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/1292",
         "createdAt": "2026-10-30T16:51:31Z",
-        "daysOpen": 47,
+        "daysOpen": 48,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -228,7 +228,7 @@
         "title": "Bedrock, Bedrock Mantle and Vertex clients keep the old region's host after withOptions({ awsRegion / region })",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/1313",
         "createdAt": "2026-12-04T18:08:47Z",
-        "daysOpen": 12,
+        "daysOpen": 13,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -300,19 +300,19 @@
     "reopen_rate": 0.06
   },
   "pulls": {
-    "open_count": 93,
+    "open_count": 94,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 6,
-    "opened_7d": 11,
-    "opened_30d": 30,
+    "merged_90d": 5,
+    "opened_7d": 10,
+    "opened_30d": 31,
     "opened_90d": 96,
     "closed_not_merged_90d": 51,
     "draft_count": 3,
     "assigned_count": 0,
-    "unassigned_count": 93,
+    "unassigned_count": 94,
     "unassigned_24h": 89,
-    "unassigned_7d": 79,
+    "unassigned_7d": 81,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -352,7 +352,7 @@
         "title": "fix: release stream state on end to prevent memory leaks",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/943",
         "createdAt": "2026-03-13T19:08:02Z",
-        "daysOpen": 278,
+        "daysOpen": 279,
         "labels": [
           "code-change"
         ],
@@ -416,7 +416,7 @@
         "title": "fix(helpers): give a clear error when a zod v3 schema is passed to the zod helpers",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1040",
         "createdAt": "2026-05-12T16:11:46Z",
-        "daysOpen": 218,
+        "daysOpen": 219,
         "labels": [],
         "isDraft": false,
         "additions": 61,
@@ -430,7 +430,7 @@
         "title": "fix(vertex): throw clear error when document blocks use URL sources",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1042",
         "createdAt": "2026-05-13T19:02:28Z",
-        "daysOpen": 217,
+        "daysOpen": 218,
         "labels": [],
         "isDraft": false,
         "additions": 94,
@@ -640,7 +640,7 @@
         "title": "fix(schema): keep $defs when the schema root is a $ref",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1163",
         "createdAt": "2026-08-24T15:36:46Z",
-        "daysOpen": 114,
+        "daysOpen": 115,
         "labels": [],
         "isDraft": false,
         "additions": 38,
@@ -692,6 +692,20 @@
         "assignees": []
       },
       {
+        "number": 1174,
+        "title": "fix: preserve defs when schema root is a ref, and fix compaction delta null content",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1174",
+        "createdAt": "2026-08-29T17:17:10Z",
+        "daysOpen": 110,
+        "labels": [],
+        "isDraft": false,
+        "additions": 312,
+        "deletions": 9,
+        "reviewCount": 0,
+        "author": "AbhiPra24",
+        "assignees": []
+      },
+      {
         "number": 1173,
         "title": "docs: fix typo typicaly -> typically",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1173",
@@ -703,20 +717,6 @@
         "deletions": 1,
         "reviewCount": 0,
         "author": "vaibhav8a",
-        "assignees": []
-      },
-      {
-        "number": 1174,
-        "title": "fix: preserve defs when schema root is a ref, and fix compaction delta null content",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1174",
-        "createdAt": "2026-08-29T17:17:10Z",
-        "daysOpen": 109,
-        "labels": [],
-        "isDraft": false,
-        "additions": 312,
-        "deletions": 9,
-        "reviewCount": 0,
-        "author": "AbhiPra24",
         "assignees": []
       },
       {
@@ -794,7 +794,7 @@
         "title": "feat(streaming): introduce configurable chunk-level idle timeout for MessageStream",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1206",
         "createdAt": "2026-09-20T15:54:32Z",
-        "daysOpen": 87,
+        "daysOpen": 88,
         "labels": [],
         "isDraft": false,
         "additions": 236,
@@ -930,6 +930,20 @@
         "assignees": []
       },
       {
+        "number": 1240,
+        "title": "fix: ignore late deltas after final managed-agent event",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1240",
+        "createdAt": "2026-10-04T15:12:31Z",
+        "daysOpen": 74,
+        "labels": [],
+        "isDraft": false,
+        "additions": 18,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "hossiendehghan989",
+        "assignees": []
+      },
+      {
         "number": 1239,
         "title": "fix(vertex): strip anthropic-beta header from countTokens calls",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1239",
@@ -958,25 +972,11 @@
         "assignees": []
       },
       {
-        "number": 1240,
-        "title": "fix: ignore late deltas after final managed-agent event",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1240",
-        "createdAt": "2026-10-04T15:12:31Z",
-        "daysOpen": 73,
-        "labels": [],
-        "isDraft": false,
-        "additions": 18,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "hossiendehghan989",
-        "assignees": []
-      },
-      {
         "number": 1248,
         "title": "fix(streaming): retain iterator failures between reads",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1248",
         "createdAt": "2026-10-05T18:09:09Z",
-        "daysOpen": 72,
+        "daysOpen": 73,
         "labels": [],
         "isDraft": false,
         "additions": 166,
@@ -1060,7 +1060,7 @@
         "title": "fix(client): keep the underlying error as the cause of APIConnectionTimeoutError",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1272",
         "createdAt": "2026-10-20T20:05:13Z",
-        "daysOpen": 57,
+        "daysOpen": 58,
         "labels": [],
         "isDraft": false,
         "additions": 53,
@@ -1098,6 +1098,20 @@
         "assignees": []
       },
       {
+        "number": 1277,
+        "title": "fix(credentials): reject malformed OAuth token responses as WorkloadIdentityError",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1277",
+        "createdAt": "2026-10-23T16:48:19Z",
+        "daysOpen": 55,
+        "labels": [],
+        "isDraft": false,
+        "additions": 8,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "Dopetaiga",
+        "assignees": []
+      },
+      {
         "number": 1281,
         "title": "fix(lib): keep a completed message when its preview start is replayed",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1281",
@@ -1107,20 +1121,6 @@
         "isDraft": false,
         "additions": 9,
         "deletions": 0,
-        "reviewCount": 0,
-        "author": "Dopetaiga",
-        "assignees": []
-      },
-      {
-        "number": 1277,
-        "title": "fix(credentials): reject malformed OAuth token responses as WorkloadIdentityError",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1277",
-        "createdAt": "2026-10-23T16:48:19Z",
-        "daysOpen": 54,
-        "labels": [],
-        "isDraft": false,
-        "additions": 8,
-        "deletions": 3,
         "reviewCount": 0,
         "author": "Dopetaiga",
         "assignees": []
@@ -1182,6 +1182,20 @@
         "assignees": []
       },
       {
+        "number": 1295,
+        "title": "fix(helpers): do not include $schema in description in transformJSONSchema",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1295",
+        "createdAt": "2026-11-03T18:19:16Z",
+        "daysOpen": 44,
+        "labels": [],
+        "isDraft": false,
+        "additions": 87,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "reginaldalfret",
+        "assignees": []
+      },
+      {
         "number": 1293,
         "title": "fix(streaming): settle a second iteration of an ended MessageStream",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1293",
@@ -1210,20 +1224,6 @@
         "assignees": []
       },
       {
-        "number": 1295,
-        "title": "fix(helpers): do not include $schema in description in transformJSONSchema",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1295",
-        "createdAt": "2026-11-03T18:19:16Z",
-        "daysOpen": 43,
-        "labels": [],
-        "isDraft": false,
-        "additions": 87,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "reginaldalfret",
-        "assignees": []
-      },
-      {
         "number": 1302,
         "title": "docs(examples): add a native memory tool example with Loom storage",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1302",
@@ -1238,6 +1238,20 @@
         "assignees": []
       },
       {
+        "number": 1305,
+        "title": "fix(streaming): dispatch message stream callbacks by content block index",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1305",
+        "createdAt": "2026-11-23T15:55:00Z",
+        "daysOpen": 24,
+        "labels": [],
+        "isDraft": false,
+        "additions": 95,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "Melody15",
+        "assignees": []
+      },
+      {
         "number": 1306,
         "title": "fix(tools): stop session tool runner on terminal history",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1306",
@@ -1249,20 +1263,6 @@
         "deletions": 1,
         "reviewCount": 0,
         "author": "FOWEPJF255",
-        "assignees": []
-      },
-      {
-        "number": 1305,
-        "title": "fix(streaming): dispatch message stream callbacks by content block index",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1305",
-        "createdAt": "2026-11-23T15:55:00Z",
-        "daysOpen": 23,
-        "labels": [],
-        "isDraft": false,
-        "additions": 95,
-        "deletions": 4,
-        "reviewCount": 0,
-        "author": "Melody15",
         "assignees": []
       },
       {
@@ -1322,6 +1322,20 @@
         "assignees": []
       },
       {
+        "number": 1315,
+        "title": "fix(tools): warn when the bash watchdog cannot start",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1315",
+        "createdAt": "2026-12-07T16:07:03Z",
+        "daysOpen": 10,
+        "labels": [],
+        "isDraft": false,
+        "additions": 78,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "mangeshraut712",
+        "assignees": []
+      },
+      {
         "number": 1319,
         "title": "docs: clarify retry behavior for streaming request bodies",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1319",
@@ -1364,20 +1378,6 @@
         "assignees": []
       },
       {
-        "number": 1315,
-        "title": "fix(tools): warn when the bash watchdog cannot start",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1315",
-        "createdAt": "2026-12-07T16:07:03Z",
-        "daysOpen": 9,
-        "labels": [],
-        "isDraft": false,
-        "additions": 78,
-        "deletions": 1,
-        "reviewCount": 0,
-        "author": "mangeshraut712",
-        "assignees": []
-      },
-      {
         "number": 1321,
         "title": "examples: announce web search when the tool starts",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1321",
@@ -1401,6 +1401,34 @@
         "isDraft": false,
         "additions": 15,
         "deletions": 8,
+        "reviewCount": 0,
+        "author": "stevef24",
+        "assignees": []
+      },
+      {
+        "number": 1328,
+        "title": "fix(examples): update the MCP connector example to the current toolset configuration",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1328",
+        "createdAt": "2026-12-10T18:27:26Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 30,
+        "deletions": 31,
+        "reviewCount": 0,
+        "author": "stevef24",
+        "assignees": []
+      },
+      {
+        "number": 1327,
+        "title": "fix(examples): print complete batch results as JSONL",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1327",
+        "createdAt": "2026-12-10T14:46:32Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 4,
+        "deletions": 2,
         "reviewCount": 0,
         "author": "stevef24",
         "assignees": []
@@ -1476,6 +1504,20 @@
         "assignees": []
       },
       {
+        "number": 1330,
+        "title": "fix(helpers): preserve all JSON Schema definition names",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1330",
+        "createdAt": "2026-12-11T15:40:40Z",
+        "daysOpen": 6,
+        "labels": [],
+        "isDraft": false,
+        "additions": 22,
+        "deletions": 5,
+        "reviewCount": 0,
+        "author": "Manoj7ar",
+        "assignees": []
+      },
+      {
         "number": 1329,
         "title": "fix(credentials): keep tokens out of the error for a malformed credentials file",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1329",
@@ -1487,48 +1529,6 @@
         "deletions": 12,
         "reviewCount": 0,
         "author": "jackscotti",
-        "assignees": []
-      },
-      {
-        "number": 1328,
-        "title": "fix(examples): update the MCP connector example to the current toolset configuration",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1328",
-        "createdAt": "2026-12-10T18:27:26Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 30,
-        "deletions": 31,
-        "reviewCount": 0,
-        "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 1327,
-        "title": "fix(examples): print complete batch results as JSONL",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1327",
-        "createdAt": "2026-12-10T14:46:32Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 4,
-        "deletions": 2,
-        "reviewCount": 0,
-        "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 1330,
-        "title": "fix(helpers): preserve all JSON Schema definition names",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1330",
-        "createdAt": "2026-12-11T15:40:40Z",
-        "daysOpen": 5,
-        "labels": [],
-        "isDraft": false,
-        "additions": 22,
-        "deletions": 5,
-        "reviewCount": 0,
-        "author": "Manoj7ar",
         "assignees": []
       },
       {
@@ -1616,6 +1616,20 @@
         "assignees": []
       },
       {
+        "number": 1342,
+        "title": "docs(helpers): document citation, thinking and signature stream events",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1342",
+        "createdAt": "2026-12-17T18:35:06Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 12,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "fahadkhandev",
+        "assignees": []
+      },
+      {
         "number": 1341,
         "title": "Release buffered items when a Stream.tee() branch is dropped",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1341",
@@ -1631,10 +1645,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 88.7,
-      "median_hours": 1.1,
-      "p90_hours": 179.3,
-      "p95_hours": 258.7
+      "avg_hours": 93.3,
+      "median_hours": 1.8,
+      "p90_hours": 183.8,
+      "p95_hours": 297.3
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -1643,23 +1657,23 @@
       "p95_hours": 0
     },
     "merge_time": {
-      "avg_hours": 0.2,
+      "avg_hours": 0.1,
       "median_hours": 0.1
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 89.5,
-    "avg_reviews_per_pr": 1.2,
+    "rejection_rate_pct": 91.1,
+    "avg_reviews_per_pr": 1,
     "by_size": {
-      "small": 68,
+      "small": 69,
       "medium": 25,
       "large": 0
     }
   },
   "contributors": {
-    "total_known": 307,
-    "active_30d": 28,
+    "total_known": 308,
+    "active_30d": 29,
     "first_time_30d": 26,
-    "retention_rate_pct": 4.5,
+    "retention_rate_pct": 8.7,
     "churned_30d": 21,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
@@ -1667,14 +1681,14 @@
       0,
       0,
       0,
-      26,
-      75,
-      56,
-      54,
-      49,
-      46,
-      105,
-      89
+      28,
+      85,
+      55,
+      50,
+      42,
+      53,
+      106,
+      81
     ],
     "allContributors": [
       "00200200",
@@ -1829,6 +1843,7 @@
       "erangross27",
       "fabian-hiller",
       "fabiencelier",
+      "fahadkhandev",
       "fallintoplace",
       "feiiiiii5",
       "felixfbecker",
@@ -2001,6 +2016,7 @@
       "craigie-ant",
       "danylsemmache",
       "dtmeadows-ant",
+      "fahadkhandev",
       "itsrayeedscodespace",
       "izakali",
       "jackscotti",
@@ -2020,88 +2036,78 @@
     "by_file": [
       {
         "path": ".release-please-manifest.json",
-        "pr_count": 6,
-        "total_changes": 72
+        "pr_count": 5,
+        "total_changes": 60
       },
       {
         "path": "CHANGELOG.md",
-        "pr_count": 6,
-        "total_changes": 201
+        "pr_count": 5,
+        "total_changes": 163
       },
       {
         "path": "api.md",
-        "pr_count": 6,
-        "total_changes": 933
+        "pr_count": 5,
+        "total_changes": 927
       },
       {
         "path": "package.json",
-        "pr_count": 6,
-        "total_changes": 27
+        "pr_count": 5,
+        "total_changes": 11
       },
       {
         "path": "packages/aws-sdk/CHANGELOG.md",
-        "pr_count": 6,
-        "total_changes": 29
+        "pr_count": 5,
+        "total_changes": 20
       },
       {
         "path": "packages/aws-sdk/package.json",
-        "pr_count": 6,
-        "total_changes": 20
+        "pr_count": 5,
+        "total_changes": 10
       },
       {
         "path": "packages/bedrock-sdk/CHANGELOG.md",
-        "pr_count": 6,
-        "total_changes": 42
+        "pr_count": 5,
+        "total_changes": 28
       },
       {
         "path": "packages/bedrock-sdk/package.json",
-        "pr_count": 6,
-        "total_changes": 22
+        "pr_count": 5,
+        "total_changes": 10
       },
       {
         "path": "packages/foundry-sdk/CHANGELOG.md",
-        "pr_count": 6,
-        "total_changes": 33
+        "pr_count": 5,
+        "total_changes": 24
       },
       {
         "path": "packages/foundry-sdk/package.json",
-        "pr_count": 6,
-        "total_changes": 20
+        "pr_count": 5,
+        "total_changes": 10
       },
       {
         "path": "packages/google-cloud-sdk/CHANGELOG.md",
-        "pr_count": 6,
-        "total_changes": 29
+        "pr_count": 5,
+        "total_changes": 20
       },
       {
         "path": "packages/google-cloud-sdk/package.json",
-        "pr_count": 6,
-        "total_changes": 20
+        "pr_count": 5,
+        "total_changes": 10
       },
       {
         "path": "packages/vertex-sdk/CHANGELOG.md",
-        "pr_count": 6,
-        "total_changes": 37
+        "pr_count": 5,
+        "total_changes": 28
       },
       {
         "path": "packages/vertex-sdk/package.json",
-        "pr_count": 6,
-        "total_changes": 20
+        "pr_count": 5,
+        "total_changes": 10
       },
       {
         "path": "scripts/mock-spec.json.gz",
-        "pr_count": 6,
-        "total_changes": 0
-      },
-      {
-        "path": "src/version.ts",
-        "pr_count": 6,
-        "total_changes": 12
-      },
-      {
-        "path": "src/lib/tools/BetaToolRunner.ts",
         "pr_count": 5,
-        "total_changes": 1148
+        "total_changes": 0
       },
       {
         "path": "src/resources/beta/beta.ts",
@@ -2109,65 +2115,75 @@
         "total_changes": 398
       },
       {
-        "path": "src/resources/beta/messages/messages.ts",
+        "path": "src/version.ts",
         "pr_count": 5,
-        "total_changes": 5007
+        "total_changes": 10
       },
       {
-        "path": "src/resources/beta/sessions/sessions.ts",
-        "pr_count": 5,
-        "total_changes": 133
+        "path": "src/lib/tools/BetaToolRunner.ts",
+        "pr_count": 4,
+        "total_changes": 967
+      },
+      {
+        "path": "src/resources/beta/messages/messages.ts",
+        "pr_count": 4,
+        "total_changes": 5005
+      },
+      {
+        "path": "src/resources/beta/sessions/events.ts",
+        "pr_count": 4,
+        "total_changes": 392
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 6,
-        "file_count": 18
+        "pr_count": 5,
+        "file_count": 12
       },
       {
         "path": "packages/aws-sdk/",
-        "pr_count": 6,
-        "file_count": 6
+        "pr_count": 5,
+        "file_count": 2
       },
       {
         "path": "packages/bedrock-sdk/",
-        "pr_count": 6,
-        "file_count": 7
-      },
-      {
-        "path": "packages/foundry-sdk/",
-        "pr_count": 6,
-        "file_count": 7
-      },
-      {
-        "path": "packages/google-cloud-sdk/",
-        "pr_count": 6,
-        "file_count": 6
-      },
-      {
-        "path": "packages/vertex-sdk/",
-        "pr_count": 6,
-        "file_count": 7
-      },
-      {
-        "path": "scripts/",
-        "pr_count": 6,
+        "pr_count": 5,
         "file_count": 3
       },
       {
+        "path": "packages/foundry-sdk/",
+        "pr_count": 5,
+        "file_count": 3
+      },
+      {
+        "path": "packages/google-cloud-sdk/",
+        "pr_count": 5,
+        "file_count": 2
+      },
+      {
+        "path": "packages/vertex-sdk/",
+        "pr_count": 5,
+        "file_count": 3
+      },
+      {
+        "path": "scripts/",
+        "pr_count": 5,
+        "file_count": 2
+      },
+      {
         "path": "src/",
-        "pr_count": 6,
+        "pr_count": 5,
         "file_count": 3
       },
       {
         "path": "src/resources/beta/",
-        "pr_count": 6,
+        "pr_count": 5,
         "file_count": 7
       },
       {
         "path": "src/lib/tools/",
-        "pr_count": 5,
+        "pr_count": 4,
         "file_count": 5
       }
     ],
