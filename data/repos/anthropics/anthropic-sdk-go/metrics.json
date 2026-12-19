@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-18T20:14:43.069Z",
+  "timestamp": "2026-12-19T00:59:01.063Z",
   "repository": {
     "stars": 1277,
-    "forks": 230
+    "forks": 233
   },
   "issues": {
     "open_count": 15,
@@ -76,7 +76,7 @@
         "title": "bedrock.WithLoadDefaultConfig panics on ordinary AWS config failures (unknown profile, no SSO cache), so a CLI answers a login prompt with a stack trace",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/416",
         "createdAt": "2026-08-18T20:37:20Z",
-        "daysOpen": 121,
+        "daysOpen": 122,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -116,7 +116,7 @@
         "title": "EnvironmentWorker: a work item's sessions token expires after an hour and is never renewed",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/486",
         "createdAt": "2026-11-09T20:30:41Z",
-        "daysOpen": 38,
+        "daysOpen": 39,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -146,7 +146,7 @@
         "title": "option.Join drops WithRequestTimeout and WithWebhookKey",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/492",
         "createdAt": "2026-12-04T21:34:17Z",
-        "daysOpen": 13,
+        "daysOpen": 14,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -158,7 +158,7 @@
         "createdAt": "2026-12-17T16:08:05Z",
         "daysOpen": 1,
         "labels": [],
-        "commentCount": 0,
+        "commentCount": 1,
         "assignees": []
       },
       {
@@ -194,19 +194,19 @@
     "reopen_rate": 0
   },
   "pulls": {
-    "open_count": 41,
+    "open_count": 44,
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 5,
-    "opened_7d": 3,
-    "opened_30d": 15,
-    "opened_90d": 39,
+    "opened_7d": 5,
+    "opened_30d": 18,
+    "opened_90d": 42,
     "closed_not_merged_90d": 20,
     "draft_count": 1,
     "assigned_count": 0,
-    "unassigned_count": 41,
+    "unassigned_count": 44,
     "unassigned_24h": 39,
-    "unassigned_7d": 37,
+    "unassigned_7d": 38,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -214,7 +214,7 @@
         "title": "Fix JSON marshaling for custom content citations",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/225",
         "createdAt": "2025-08-21T22:00:17Z",
-        "daysOpen": 483,
+        "daysOpen": 484,
         "labels": [],
         "isDraft": false,
         "additions": 413,
@@ -368,7 +368,7 @@
         "title": "perf(json): encode nested param marshalers directly into a shared buffer",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/373",
         "createdAt": "2026-06-19T23:25:03Z",
-        "daysOpen": 181,
+        "daysOpen": 182,
         "labels": [],
         "isDraft": false,
         "additions": 473,
@@ -714,6 +714,20 @@
         "assignees": []
       },
       {
+        "number": 502,
+        "title": "Close managed agent event streams when the examples return",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/502",
+        "createdAt": "2026-12-10T23:00:17Z",
+        "daysOpen": 8,
+        "labels": [],
+        "isDraft": false,
+        "additions": 4,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "stevef24",
+        "assignees": []
+      },
+      {
         "number": 501,
         "title": "fix: preserve reader offsets in replayable request bodies",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/501",
@@ -728,25 +742,11 @@
         "assignees": []
       },
       {
-        "number": 502,
-        "title": "Close managed agent event streams when the examples return",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/502",
-        "createdAt": "2026-12-10T23:00:17Z",
-        "daysOpen": 7,
-        "labels": [],
-        "isDraft": false,
-        "additions": 4,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "stevef24",
-        "assignees": []
-      },
-      {
         "number": 503,
         "title": "fix(examples): keep Markdown fences from cutting off message output",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/503",
         "createdAt": "2026-12-11T22:47:00Z",
-        "daysOpen": 6,
+        "daysOpen": 7,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -767,6 +767,48 @@
         "deletions": 3,
         "reviewCount": 0,
         "author": "rioyu123",
+        "assignees": []
+      },
+      {
+        "number": 510,
+        "title": "feat(environments): support explicit client authentication",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/510",
+        "createdAt": "2026-12-19T00:39:42Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 287,
+        "deletions": 30,
+        "reviewCount": 0,
+        "author": "mhmtkcn",
+        "assignees": []
+      },
+      {
+        "number": 509,
+        "title": "fix(bedrock): honor AWS-configured HTTP client",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/509",
+        "createdAt": "2026-12-19T00:28:16Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 106,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "mhmtkcn",
+        "assignees": []
+      },
+      {
+        "number": 508,
+        "title": "fix(config): hold a lock around credentials writes and removals",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/508",
+        "createdAt": "2026-12-18T23:18:26Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 281,
+        "deletions": 11,
+        "reviewCount": 0,
+        "author": "devsoniclk",
         "assignees": []
       },
       {
@@ -805,14 +847,14 @@
     "avg_reviews_per_pr": 1,
     "by_size": {
       "small": 21,
-      "medium": 18,
+      "medium": 21,
       "large": 2
     }
   },
   "contributors": {
-    "total_known": 151,
-    "active_30d": 18,
-    "first_time_30d": 15,
+    "total_known": 153,
+    "active_30d": 20,
+    "first_time_30d": 17,
     "retention_rate_pct": 30,
     "churned_30d": 7,
     "commits_per_week_avg": 41.7,
@@ -820,15 +862,15 @@
       0,
       0,
       0,
-      0,
+      9,
       38,
-      88,
-      45,
-      56,
-      24,
-      61,
-      101,
-      87
+      80,
+      44,
+      58,
+      22,
+      66,
+      102,
+      81
     ],
     "allContributors": [
       "00200200",
@@ -879,6 +921,7 @@
       "cru-Luis-Rodriguez",
       "dannykopping",
       "denniszag",
+      "devsoniclk",
       "dmckernanacv",
       "dtmeadows",
       "dtmeadows-ant",
@@ -919,6 +962,7 @@
       "mattmoor",
       "maxious",
       "meorphis-anthropic",
+      "mhmtkcn",
       "mhpenta",
       "mikecluck",
       "mofanke",
@@ -993,10 +1037,12 @@
       "apoorv-ant",
       "cowdedroyal",
       "craigie-ant",
+      "devsoniclk",
       "dtmeadows-ant",
       "jacobzim-ant",
       "labishbardiya",
       "mangeshraut712",
+      "mhmtkcn",
       "rioyu123",
       "sanford",
       "stevef24",
