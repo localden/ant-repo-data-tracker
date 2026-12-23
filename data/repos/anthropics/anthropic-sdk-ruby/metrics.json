@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T15:36:49.935Z",
+  "timestamp": "2026-12-23T21:01:00.453Z",
   "repository": {
     "stars": 384,
     "forks": 86
@@ -10,7 +10,7 @@
     "closed_30d": 4,
     "closed_90d": 15,
     "opened_7d": 0,
-    "opened_30d": 1,
+    "opened_30d": 0,
     "opened_90d": 16,
     "assigned_count": 0,
     "unassigned_count": 4,
@@ -24,7 +24,7 @@
         "title": "Unsupported document file format",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/128",
         "createdAt": "2025-09-08T15:45:16Z",
-        "daysOpen": 470,
+        "daysOpen": 471,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -34,7 +34,7 @@
         "title": "Add changelog uri to gemspec",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/237",
         "createdAt": "2026-09-19T17:31:39Z",
-        "daysOpen": 94,
+        "daysOpen": 95,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -44,7 +44,7 @@
         "title": "require \"anthropic\" adds 53 MB per process; 43% of its allocations are Sorbet bookkeeping that runs without sorbet-runtime",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/270",
         "createdAt": "2026-10-22T16:30:48Z",
-        "daysOpen": 61,
+        "daysOpen": 62,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -80,17 +80,17 @@
     "reopen_rate": 0.07
   },
   "pulls": {
-    "open_count": 16,
+    "open_count": 17,
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 4,
-    "opened_7d": 5,
+    "opened_7d": 6,
     "opened_30d": 7,
-    "opened_90d": 29,
+    "opened_90d": 30,
     "closed_not_merged_90d": 12,
     "draft_count": 0,
     "assigned_count": 0,
-    "unassigned_count": 16,
+    "unassigned_count": 17,
     "unassigned_24h": 12,
     "unassigned_7d": 11,
     "assigned_prs": [],
@@ -142,7 +142,7 @@
         "title": "fix(schema): escape nested definition references as JSON Pointer tokens",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/244",
         "createdAt": "2026-10-03T19:47:53Z",
-        "daysOpen": 80,
+        "daysOpen": 81,
         "labels": [],
         "isDraft": false,
         "additions": 167,
@@ -170,7 +170,7 @@
         "title": "perf(client): defer Sorbet alias registration to cut require \"anthropic\" allocations by 43.6%",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
         "createdAt": "2026-11-05T17:46:28Z",
-        "daysOpen": 47,
+        "daysOpen": 48,
         "labels": [],
         "isDraft": false,
         "additions": 264,
@@ -254,13 +254,27 @@
         "title": "fix(examples): mount files at absolute paths and open streams first",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/281",
         "createdAt": "2026-12-21T17:43:00Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
         "additions": 12,
         "deletions": 16,
         "reviewCount": 0,
         "author": "efekamak",
+        "assignees": []
+      },
+      {
+        "number": 286,
+        "title": "fix(streaming): preserve the last message delta when an auto-resume stream drops",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/286",
+        "createdAt": "2026-12-23T16:17:05Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 32,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "Linxiushen",
         "assignees": []
       },
       {
@@ -340,31 +354,31 @@
     "rejection_rate_pct": 75,
     "avg_reviews_per_pr": 1,
     "by_size": {
-      "small": 12,
+      "small": 13,
       "medium": 4,
       "large": 0
     }
   },
   "contributors": {
     "total_known": 50,
-    "active_30d": 10,
-    "first_time_30d": 7,
-    "retention_rate_pct": 33.3,
-    "churned_30d": 6,
+    "active_30d": 9,
+    "first_time_30d": 5,
+    "retention_rate_pct": 36.4,
+    "churned_30d": 7,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
       0,
       0,
       0,
-      34,
-      49,
-      71,
+      36,
+      57,
+      61,
       49,
       46,
-      24,
-      79,
-      85,
-      63
+      28,
+      84,
+      91,
+      48
     ],
     "allContributors": [
       "0xsarawut",
@@ -419,15 +433,14 @@
       "y-yagi"
     ],
     "previousPeriodContributors": [
+      "Linxiushen",
       "ThatRetiredDude",
       "craigie-ant",
       "dtmeadows-ant",
       "efekamak",
       "jackscotti",
       "jacobzim-ant",
-      "rioyu123",
       "sophie-ant",
-      "stathis-alexander",
       "tomer-ant"
     ]
   },
@@ -589,9 +602,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 28894,
-    "total": 5764293,
-    "last_week": 191030,
-    "last_month": 782230
+    "daily": 37967,
+    "total": 5773366,
+    "last_week": 200103,
+    "last_month": 791303
   }
 }
