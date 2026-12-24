@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T11:05:53.832Z",
+  "timestamp": "2026-12-24T18:04:45.540Z",
   "repository": {
     "stars": 384,
     "forks": 86
@@ -24,7 +24,7 @@
         "title": "Unsupported document file format",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/128",
         "createdAt": "2025-09-08T15:45:16Z",
-        "daysOpen": 471,
+        "daysOpen": 472,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -34,7 +34,7 @@
         "title": "Add changelog uri to gemspec",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/237",
         "createdAt": "2026-09-19T17:31:39Z",
-        "daysOpen": 95,
+        "daysOpen": 96,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -44,7 +44,7 @@
         "title": "require \"anthropic\" adds 53 MB per process; 43% of its allocations are Sorbet bookkeeping that runs without sorbet-runtime",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/270",
         "createdAt": "2026-10-22T16:30:48Z",
-        "daysOpen": 62,
+        "daysOpen": 63,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -91,7 +91,7 @@
     "draft_count": 0,
     "assigned_count": 0,
     "unassigned_count": 18,
-    "unassigned_24h": 16,
+    "unassigned_24h": 17,
     "unassigned_7d": 11,
     "assigned_prs": [],
     "unassigned_prs": [
@@ -128,7 +128,7 @@
         "title": "fix(packaging): add gem changelog URI",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/239",
         "createdAt": "2026-09-23T12:28:44Z",
-        "daysOpen": 91,
+        "daysOpen": 92,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -170,7 +170,7 @@
         "title": "perf(client): defer Sorbet alias registration to cut require \"anthropic\" allocations by 43.6%",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
         "createdAt": "2026-11-05T17:46:28Z",
-        "daysOpen": 48,
+        "daysOpen": 49,
         "labels": [],
         "isDraft": false,
         "additions": 264,
@@ -254,7 +254,7 @@
         "title": "fix(examples): mount files at absolute paths and open streams first",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/281",
         "createdAt": "2026-12-21T17:43:00Z",
-        "daysOpen": 2,
+        "daysOpen": 3,
         "labels": [],
         "isDraft": false,
         "additions": 12,
@@ -265,7 +265,7 @@
       },
       {
         "number": 285,
-        "title": "M2: Multipart MIME Header CRLF Injection via Unsanitized `FilePart#content_type` (`Anthropic::Mcp.resource_...",
+        "title": "M2: Multipart MIME Header CRLF Injection via Unsanitized `FilePart#content_type` (`Anthropic::Mcp.resource_to_files`) & Unescaped Field `key` [CVSS 4.0: 5.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/285",
         "createdAt": "2026-12-23T08:46:05Z",
         "daysOpen": 1,
@@ -279,7 +279,7 @@
       },
       {
         "number": 284,
-        "title": "M1: Unported DNS-Label Validation Enables URL Authority Injection via `region` / `aws_region` in `Vertex::C...",
+        "title": "M1: Unported DNS-Label Validation Enables URL Authority Injection via `region` / `aws_region` in `Vertex::Client`, `AWS::Client`, `Bedrock::MantleClient`, and `Bedrock::Client` [CVSS 4.0: 7.1 (High)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/284",
         "createdAt": "2026-12-23T08:45:59Z",
         "daysOpen": 1,
@@ -293,7 +293,7 @@
       },
       {
         "number": 283,
-        "title": "L2: Missing `#inspect` Credential Redaction on `AccessToken`, `StaticToken`, and `TokenCache` Exposed on `A...",
+        "title": "L2: Missing `#inspect` Credential Redaction on `AccessToken`, `StaticToken`, and `TokenCache` Exposed on `Anthropic::Client` [CVSS 4.0: 2.0 (Low)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/283",
         "createdAt": "2026-12-23T08:45:53Z",
         "daysOpen": 1,
@@ -307,24 +307,10 @@
       },
       {
         "number": 282,
-        "title": "L1: `WorkloadIdentity` Token-Endpoint Unbounded Response Read (`chunks.to_a.join`) and Uncapped / Unescaped...",
+        "title": "L1: `WorkloadIdentity` Token-Endpoint Unbounded Response Read (`chunks.to_a.join`) and Uncapped / Unescaped Error Output [CVSS 4.0: 6.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/282",
         "createdAt": "2026-12-23T08:45:48Z",
         "daysOpen": 1,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 287,
-        "title": "M3: Cross-Origin Redirect Leakage of `x-amz-security-token`, `anthropic-workspace-id`, `307`/`308` Bodies &...",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/287",
-        "createdAt": "2026-12-23T22:00:06Z",
-        "daysOpen": 0,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -338,13 +324,27 @@
         "title": "fix(streaming): preserve the last message delta when an auto-resume stream drops",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/286",
         "createdAt": "2026-12-23T16:17:05Z",
-        "daysOpen": 0,
+        "daysOpen": 1,
         "labels": [],
         "isDraft": false,
         "additions": 32,
         "deletions": 4,
         "reviewCount": 0,
         "author": "Linxiushen",
+        "assignees": []
+      },
+      {
+        "number": 287,
+        "title": "M3: Cross-Origin Redirect Leakage of `x-amz-security-token`, `anthropic-workspace-id`, `307`/`308` Bodies & Non-HTTP Scheme Pool Pollution [CVSS 4.0: 8.9 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/287",
+        "createdAt": "2026-12-23T22:00:06Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
         "assignees": []
       }
     ],
@@ -385,14 +385,14 @@
       0,
       0,
       36,
-      68,
+      73,
       50,
       49,
-      46,
+      41,
       38,
-      83,
-      88,
-      42
+      91,
+      82,
+      40
     ],
     "allContributors": [
       "0xsarawut",
@@ -616,9 +616,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 14547,
-    "total": 5787913,
-    "last_week": 175482,
-    "last_month": 778069
+    "daily": 22702,
+    "total": 5796068,
+    "last_week": 183637,
+    "last_month": 786224
   }
 }
