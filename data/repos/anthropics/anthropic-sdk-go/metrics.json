@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T18:03:32.529Z",
+  "timestamp": "2026-12-25T23:39:20.857Z",
   "repository": {
     "stars": 1280,
     "forks": 238
@@ -76,7 +76,7 @@
         "title": "bedrock.WithLoadDefaultConfig panics on ordinary AWS config failures (unknown profile, no SSO cache), so a CLI answers a login prompt with a stack trace",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/416",
         "createdAt": "2026-08-18T20:37:20Z",
-        "daysOpen": 128,
+        "daysOpen": 129,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -116,7 +116,7 @@
         "title": "EnvironmentWorker: a work item's sessions token expires after an hour and is never renewed",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/486",
         "createdAt": "2026-11-09T20:30:41Z",
-        "daysOpen": 45,
+        "daysOpen": 46,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -146,7 +146,7 @@
         "title": "option.Join drops WithRequestTimeout and WithWebhookKey",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/492",
         "createdAt": "2026-12-04T21:34:17Z",
-        "daysOpen": 20,
+        "daysOpen": 21,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -208,7 +208,7 @@
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 4,
-    "opened_7d": 18,
+    "opened_7d": 17,
     "opened_30d": 32,
     "opened_90d": 55,
     "closed_not_merged_90d": 21,
@@ -216,7 +216,7 @@
     "assigned_count": 0,
     "unassigned_count": 58,
     "unassigned_24h": 55,
-    "unassigned_7d": 40,
+    "unassigned_7d": 41,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -224,7 +224,7 @@
         "title": "Fix JSON marshaling for custom content citations",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/225",
         "createdAt": "2025-08-21T22:00:17Z",
-        "daysOpen": 490,
+        "daysOpen": 491,
         "labels": [],
         "isDraft": false,
         "additions": 413,
@@ -378,7 +378,7 @@
         "title": "perf(json): encode nested param marshalers directly into a shared buffer",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/373",
         "createdAt": "2026-06-19T23:25:03Z",
-        "daysOpen": 188,
+        "daysOpen": 189,
         "labels": [],
         "isDraft": false,
         "additions": 473,
@@ -420,7 +420,7 @@
         "title": "fix(sessions): settle interrupted tool calls",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/395",
         "createdAt": "2026-07-15T20:03:52Z",
-        "daysOpen": 162,
+        "daysOpen": 163,
         "labels": [],
         "isDraft": false,
         "additions": 862,
@@ -742,7 +742,7 @@
         "title": "Close managed agent event streams when the examples return",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/502",
         "createdAt": "2026-12-10T23:00:17Z",
-        "daysOpen": 14,
+        "daysOpen": 15,
         "labels": [],
         "isDraft": false,
         "additions": 4,
@@ -756,7 +756,7 @@
         "title": "fix(examples): keep Markdown fences from cutting off message output",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/503",
         "createdAt": "2026-12-11T22:47:00Z",
-        "daysOpen": 13,
+        "daysOpen": 14,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -777,6 +777,20 @@
         "deletions": 3,
         "reviewCount": 1,
         "author": "rioyu123",
+        "assignees": []
+      },
+      {
+        "number": 508,
+        "title": "fix(config): hold a lock around credentials writes and removals",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/508",
+        "createdAt": "2026-12-18T23:18:26Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 281,
+        "deletions": 11,
+        "reviewCount": 0,
+        "author": "devsoniclk",
         "assignees": []
       },
       {
@@ -822,17 +836,17 @@
         "assignees": []
       },
       {
-        "number": 508,
-        "title": "fix(config): hold a lock around credentials writes and removals",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/508",
-        "createdAt": "2026-12-18T23:18:26Z",
-        "daysOpen": 6,
+        "number": 520,
+        "title": "L3: Empty HMAC Key Accepted via `\"whsec_\"` Prefix in `BetaWebhookService.Unwrap()` [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/520",
+        "createdAt": "2026-12-23T21:59:30Z",
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
-        "additions": 281,
-        "deletions": 11,
+        "additions": 3,
+        "deletions": 0,
         "reviewCount": 0,
-        "author": "devsoniclk",
+        "author": "ThatRetiredDude",
         "assignees": []
       },
       {
@@ -990,20 +1004,6 @@
         "assignees": []
       },
       {
-        "number": 520,
-        "title": "L3: Empty HMAC Key Accepted via `\"whsec_\"` Prefix in `BetaWebhookService.Unwrap()` [CVSS 4.0: 6.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/520",
-        "createdAt": "2026-12-23T21:59:30Z",
-        "daysOpen": 1,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
         "number": 526,
         "title": "M4: Unconfined `realPath` (`securefs.ResolveTrusted`) in `agenttoolset` `writeText` Bypasses `securefs.Root` Symlink Confinement and `AllowedRoots` to Overwrite & Remotely Persist `SessionMemoryStores` [CVSS 4.0: 6.0 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/526",
@@ -1068,15 +1068,15 @@
       0,
       0,
       0,
-      2,
-      87,
-      48,
-      51,
-      29,
-      56,
-      103,
-      88,
-      36
+      12,
+      81,
+      44,
+      57,
+      23,
+      66,
+      102,
+      90,
+      25
     ],
     "allContributors": [
       "00200200",
