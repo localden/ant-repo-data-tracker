@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T11:17:03.953Z",
+  "timestamp": "2026-12-25T18:05:07.784Z",
   "repository": {
     "stars": 205,
     "forks": 66
@@ -34,7 +34,7 @@
         "title": "PHPStan rejects `outputConfig: ['format' => Model::class]`, the documented structured-output usage",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/112",
         "createdAt": "2026-11-06T14:07:37Z",
-        "daysOpen": 48,
+        "daysOpen": 49,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -60,17 +60,17 @@
     "reopen_rate": 0
   },
   "pulls": {
-    "open_count": 15,
+    "open_count": 17,
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 3,
-    "opened_7d": 6,
-    "opened_30d": 7,
-    "opened_90d": 26,
+    "opened_7d": 8,
+    "opened_30d": 9,
+    "opened_90d": 28,
     "closed_not_merged_90d": 11,
     "draft_count": 0,
     "assigned_count": 0,
-    "unassigned_count": 15,
+    "unassigned_count": 17,
     "unassigned_24h": 15,
     "unassigned_7d": 9,
     "assigned_prs": [],
@@ -94,7 +94,7 @@
         "title": "fix: detect circular references in toJsonSchema()",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/43",
         "createdAt": "2026-05-26T11:31:49Z",
-        "daysOpen": 212,
+        "daysOpen": 213,
         "labels": [],
         "isDraft": false,
         "additions": 55,
@@ -164,7 +164,7 @@
         "title": "perf(client): build services on first access instead of in the constructor",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/111",
         "createdAt": "2026-11-03T17:08:26Z",
-        "daysOpen": 51,
+        "daysOpen": 52,
         "labels": [],
         "isDraft": false,
         "additions": 89,
@@ -206,7 +206,7 @@
         "title": "fix(examples): mount files at absolute paths and open streams first",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/116",
         "createdAt": "2026-12-21T17:43:02Z",
-        "daysOpen": 3,
+        "daysOpen": 4,
         "labels": [],
         "isDraft": false,
         "additions": 21,
@@ -284,6 +284,34 @@
         "reviewCount": 0,
         "author": "ThatRetiredDude",
         "assignees": []
+      },
+      {
+        "number": 123,
+        "title": "L4: `WebhooksService::unwrap()` Accepts `\"whsec_\"` 0-Byte HMAC Key (on `standard-webhooks < 1.3.0`) and Leaks Uncaught `\\TypeError` / `EmptyWebhookSecretException` Outside `@throws WebhookException` [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/123",
+        "createdAt": "2026-12-25T12:33:32Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 122,
+        "title": "L3: Missing HTTPS Enforcement on Externally-Rotated `user_oauth` Profile `base_url` and Unbound Client `$baseUrl` / `ANTHROPIC_BASE_URL` Overrides When OAuth/WIF Credentials Are Active [CVSS 4.0: 6.0 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/122",
+        "createdAt": "2026-12-25T12:33:26Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
       }
     ],
     "review_time": {
@@ -306,7 +334,7 @@
     "rejection_rate_pct": 78.6,
     "avg_reviews_per_pr": 1.3,
     "by_size": {
-      "small": 11,
+      "small": 13,
       "medium": 4,
       "large": 0
     }
@@ -315,21 +343,21 @@
     "total_known": 46,
     "active_30d": 8,
     "first_time_30d": 5,
-    "retention_rate_pct": 27.3,
-    "churned_30d": 8,
+    "retention_rate_pct": 30,
+    "churned_30d": 7,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
       0,
       0,
-      1,
-      35,
-      86,
+      8,
+      34,
+      82,
       43,
-      49,
-      37,
-      48,
-      98,
-      65,
+      55,
+      29,
+      50,
+      97,
+      64,
       38
     ],
     "allContributors": [
@@ -549,9 +577,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 110150,
-    "total": 8955980,
-    "last_week": 883249,
-    "last_month": 3311895
+    "daily": 105153,
+    "total": 8987920,
+    "last_week": 878252,
+    "last_month": 3306898
   }
 }

@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-25T11:15:01.507Z",
+  "timestamp": "2026-12-25T18:02:57.673Z",
   "repository": {
-    "stars": 2231,
+    "stars": 2234,
     "forks": 468
   },
   "issues": {
     "open_count": 27,
     "closed_7d": 0,
-    "closed_30d": 20,
-    "closed_90d": 31,
+    "closed_30d": 21,
+    "closed_90d": 32,
     "opened_7d": 3,
     "opened_30d": 10,
     "opened_90d": 38,
@@ -24,7 +24,7 @@
         "title": "Models list for the Bedrock SDK",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/704",
         "createdAt": "2025-03-02T17:50:28Z",
-        "daysOpen": 662,
+        "daysOpen": 663,
         "labels": [
           "code-change"
         ],
@@ -48,7 +48,7 @@
         "title": "Undefined vs null fields from the OpenAPI specs",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/811",
         "createdAt": "2025-08-26T13:49:20Z",
-        "daysOpen": 485,
+        "daysOpen": 486,
         "labels": [
           "openapi",
           "spec-change"
@@ -73,7 +73,7 @@
         "title": "Bug: `toolRunner`'s `setMessagesParams` causes duplicate tool call loops",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/964",
         "createdAt": "2026-03-30T17:38:48Z",
-        "daysOpen": 269,
+        "daysOpen": 270,
         "labels": [
           "bug",
           "code-change"
@@ -90,7 +90,7 @@
         "labels": [
           "code-change"
         ],
-        "commentCount": 0,
+        "commentCount": 1,
         "assignees": []
       },
       {
@@ -178,7 +178,7 @@
         "title": "zodOutputFormat emits $defs with anyOf for unions, which the API rejects (zod ≥ 4.6)",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/1270",
         "createdAt": "2026-10-19T12:13:29Z",
-        "daysOpen": 66,
+        "daysOpen": 67,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -208,7 +208,7 @@
         "title": "strict: true tool use intermittently returns schema-violating input (stop_reason: tool_use)",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/1292",
         "createdAt": "2026-10-30T16:51:31Z",
-        "daysOpen": 55,
+        "daysOpen": 56,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -288,7 +288,7 @@
         "title": "Stream.fromSSEResponse loses a completed CR-delimited event on idle timeout",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/issues/1367",
         "createdAt": "2026-12-23T17:04:32Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -318,9 +318,9 @@
       "p95_hours": 0
     },
     "close_time": {
-      "avg_days": 65,
-      "median_days": 46.5,
-      "p90_days": 138.7
+      "avg_days": 66.3,
+      "median_days": 50.5,
+      "p90_days": 137.4
     },
     "label_coverage_pct": 22.2,
     "unlabeled_count": 21,
@@ -330,17 +330,17 @@
     "reopen_rate": 0.06
   },
   "pulls": {
-    "open_count": 116,
+    "open_count": 119,
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 4,
-    "opened_7d": 22,
-    "opened_30d": 51,
-    "opened_90d": 112,
+    "opened_7d": 25,
+    "opened_30d": 54,
+    "opened_90d": 115,
     "closed_not_merged_90d": 52,
     "draft_count": 3,
     "assigned_count": 0,
-    "unassigned_count": 116,
+    "unassigned_count": 119,
     "unassigned_24h": 113,
     "unassigned_7d": 91,
     "assigned_prs": [],
@@ -430,7 +430,7 @@
         "title": "fix: implement ApiKeySetter — async apiKey functions were silently discarded",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/957",
         "createdAt": "2026-03-23T13:47:39Z",
-        "daysOpen": 276,
+        "daysOpen": 277,
         "labels": [
           "spec-change"
         ],
@@ -446,7 +446,7 @@
         "title": "fix(helpers): give a clear error when a zod v3 schema is passed to the zod helpers",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1040",
         "createdAt": "2026-05-12T16:11:46Z",
-        "daysOpen": 226,
+        "daysOpen": 227,
         "labels": [],
         "isDraft": false,
         "additions": 61,
@@ -474,7 +474,7 @@
         "title": "fix(memory): reject malformed memories paths",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1047",
         "createdAt": "2026-05-16T14:44:46Z",
-        "daysOpen": 222,
+        "daysOpen": 223,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -656,7 +656,7 @@
         "title": "fix(schema): keep $defs when the schema root is a $ref",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1163",
         "createdAt": "2026-08-24T15:36:46Z",
-        "daysOpen": 122,
+        "daysOpen": 123,
         "labels": [],
         "isDraft": false,
         "additions": 38,
@@ -708,6 +708,20 @@
         "assignees": []
       },
       {
+        "number": 1174,
+        "title": "fix: preserve defs when schema root is a ref, and fix compaction delta null content",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1174",
+        "createdAt": "2026-08-29T17:17:10Z",
+        "daysOpen": 118,
+        "labels": [],
+        "isDraft": false,
+        "additions": 312,
+        "deletions": 9,
+        "reviewCount": 0,
+        "author": "AbhiPra24",
+        "assignees": []
+      },
+      {
         "number": 1173,
         "title": "docs: fix typo typicaly -> typically",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1173",
@@ -719,20 +733,6 @@
         "deletions": 1,
         "reviewCount": 0,
         "author": "vaibhav8a",
-        "assignees": []
-      },
-      {
-        "number": 1174,
-        "title": "fix: preserve defs when schema root is a ref, and fix compaction delta null content",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1174",
-        "createdAt": "2026-08-29T17:17:10Z",
-        "daysOpen": 117,
-        "labels": [],
-        "isDraft": false,
-        "additions": 312,
-        "deletions": 9,
-        "reviewCount": 0,
-        "author": "AbhiPra24",
         "assignees": []
       },
       {
@@ -810,7 +810,7 @@
         "title": "feat(streaming): introduce configurable chunk-level idle timeout for MessageStream",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1206",
         "createdAt": "2026-09-20T15:54:32Z",
-        "daysOpen": 95,
+        "daysOpen": 96,
         "labels": [],
         "isDraft": false,
         "additions": 236,
@@ -831,6 +831,20 @@
         "deletions": 2,
         "reviewCount": 0,
         "author": "Nitish-1303",
+        "assignees": []
+      },
+      {
+        "number": 1216,
+        "title": "fix(helper-client): make authToken optional in copyClientForHelper for custom parent clients",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1216",
+        "createdAt": "2026-09-27T11:34:04Z",
+        "daysOpen": 89,
+        "labels": [],
+        "isDraft": false,
+        "additions": 21,
+        "deletions": 19,
+        "reviewCount": 0,
+        "author": "swaraj792725",
         "assignees": []
       },
       {
@@ -862,20 +876,6 @@
         "assignees": []
       },
       {
-        "number": 1216,
-        "title": "fix(helper-client): make authToken optional in copyClientForHelper for custom parent clients",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1216",
-        "createdAt": "2026-09-27T11:34:04Z",
-        "daysOpen": 88,
-        "labels": [],
-        "isDraft": false,
-        "additions": 21,
-        "deletions": 19,
-        "reviewCount": 0,
-        "author": "swaraj792725",
-        "assignees": []
-      },
-      {
         "number": 1219,
         "title": "fix(tests): canonicalize root in resolvePath tests and add python3 fallback for zip-slip",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1219",
@@ -885,6 +885,20 @@
         "isDraft": false,
         "additions": 21,
         "deletions": 7,
+        "reviewCount": 0,
+        "author": "swaraj792725",
+        "assignees": []
+      },
+      {
+        "number": 1228,
+        "title": "fix(memory): reject /memories rename root and sanitize filesystem errors (#1182)",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1228",
+        "createdAt": "2026-09-30T13:08:37Z",
+        "daysOpen": 86,
+        "labels": [],
+        "isDraft": false,
+        "additions": 116,
+        "deletions": 4,
         "reviewCount": 0,
         "author": "swaraj792725",
         "assignees": []
@@ -932,15 +946,29 @@
         "assignees": []
       },
       {
-        "number": 1228,
-        "title": "fix(memory): reject /memories rename root and sanitize filesystem errors (#1182)",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1228",
-        "createdAt": "2026-09-30T13:08:37Z",
-        "daysOpen": 85,
+        "number": 1240,
+        "title": "fix: ignore late deltas after final managed-agent event",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1240",
+        "createdAt": "2026-10-04T15:12:31Z",
+        "daysOpen": 82,
         "labels": [],
         "isDraft": false,
-        "additions": 116,
-        "deletions": 4,
+        "additions": 18,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "hossiendehghan989",
+        "assignees": []
+      },
+      {
+        "number": 1239,
+        "title": "fix(vertex): strip anthropic-beta header from countTokens calls",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1239",
+        "createdAt": "2026-10-04T13:11:47Z",
+        "daysOpen": 82,
+        "labels": [],
+        "isDraft": false,
+        "additions": 60,
+        "deletions": 6,
         "reviewCount": 0,
         "author": "swaraj792725",
         "assignees": []
@@ -957,34 +985,6 @@
         "deletions": 2,
         "reviewCount": 0,
         "author": "sylvesterkaczmarek",
-        "assignees": []
-      },
-      {
-        "number": 1240,
-        "title": "fix: ignore late deltas after final managed-agent event",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1240",
-        "createdAt": "2026-10-04T15:12:31Z",
-        "daysOpen": 81,
-        "labels": [],
-        "isDraft": false,
-        "additions": 18,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "hossiendehghan989",
-        "assignees": []
-      },
-      {
-        "number": 1239,
-        "title": "fix(vertex): strip anthropic-beta header from countTokens calls",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1239",
-        "createdAt": "2026-10-04T13:11:47Z",
-        "daysOpen": 81,
-        "labels": [],
-        "isDraft": false,
-        "additions": 60,
-        "deletions": 6,
-        "reviewCount": 0,
-        "author": "swaraj792725",
         "assignees": []
       },
       {
@@ -1034,7 +1034,7 @@
         "title": "fix(middleware): preserve serving-hop usage iterations",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1260",
         "createdAt": "2026-10-09T13:57:47Z",
-        "daysOpen": 76,
+        "daysOpen": 77,
         "labels": [],
         "isDraft": false,
         "additions": 121,
@@ -1048,7 +1048,7 @@
         "title": "fix(streaming): reject MessageStream.done() when the stream ends without message_stop",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1265",
         "createdAt": "2026-10-13T11:33:16Z",
-        "daysOpen": 72,
+        "daysOpen": 73,
         "labels": [],
         "isDraft": false,
         "additions": 93,
@@ -1062,7 +1062,7 @@
         "title": "fix(helpers): inline local $defs in zodOutputFormat/betaZodOutputFormat",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1271",
         "createdAt": "2026-10-19T12:30:21Z",
-        "daysOpen": 66,
+        "daysOpen": 67,
         "labels": [],
         "isDraft": false,
         "additions": 96,
@@ -1114,6 +1114,20 @@
         "assignees": []
       },
       {
+        "number": 1277,
+        "title": "fix(credentials): reject malformed OAuth token responses as WorkloadIdentityError",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1277",
+        "createdAt": "2026-10-23T16:48:19Z",
+        "daysOpen": 63,
+        "labels": [],
+        "isDraft": false,
+        "additions": 8,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "Dopetaiga",
+        "assignees": []
+      },
+      {
         "number": 1281,
         "title": "fix(lib): keep a completed message when its preview start is replayed",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1281",
@@ -1123,20 +1137,6 @@
         "isDraft": false,
         "additions": 9,
         "deletions": 0,
-        "reviewCount": 0,
-        "author": "Dopetaiga",
-        "assignees": []
-      },
-      {
-        "number": 1277,
-        "title": "fix(credentials): reject malformed OAuth token responses as WorkloadIdentityError",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1277",
-        "createdAt": "2026-10-23T16:48:19Z",
-        "daysOpen": 62,
-        "labels": [],
-        "isDraft": false,
-        "additions": 8,
-        "deletions": 3,
         "reviewCount": 0,
         "author": "Dopetaiga",
         "assignees": []
@@ -1254,6 +1254,20 @@
         "assignees": []
       },
       {
+        "number": 1305,
+        "title": "fix(streaming): dispatch message stream callbacks by content block index",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1305",
+        "createdAt": "2026-11-23T15:55:00Z",
+        "daysOpen": 32,
+        "labels": [],
+        "isDraft": false,
+        "additions": 95,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "Melody15",
+        "assignees": []
+      },
+      {
         "number": 1306,
         "title": "fix(tools): stop session tool runner on terminal history",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1306",
@@ -1265,20 +1279,6 @@
         "deletions": 1,
         "reviewCount": 0,
         "author": "FOWEPJF255",
-        "assignees": []
-      },
-      {
-        "number": 1305,
-        "title": "fix(streaming): dispatch message stream callbacks by content block index",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1305",
-        "createdAt": "2026-11-23T15:55:00Z",
-        "daysOpen": 31,
-        "labels": [],
-        "isDraft": false,
-        "additions": 95,
-        "deletions": 4,
-        "reviewCount": 0,
-        "author": "Melody15",
         "assignees": []
       },
       {
@@ -1300,7 +1300,7 @@
         "title": "fix(tools): honor bash timeout_ms and add toolTimeoutMs to SessionToolRunner and EnvironmentWorker",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1309",
         "createdAt": "2026-12-03T12:02:26Z",
-        "daysOpen": 21,
+        "daysOpen": 22,
         "labels": [],
         "isDraft": false,
         "additions": 245,
@@ -1342,7 +1342,7 @@
         "title": "fix(tools): warn when the bash watchdog cannot start",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1315",
         "createdAt": "2026-12-07T16:07:03Z",
-        "daysOpen": 17,
+        "daysOpen": 18,
         "labels": [],
         "isDraft": false,
         "additions": 94,
@@ -1422,6 +1422,62 @@
         "assignees": []
       },
       {
+        "number": 1327,
+        "title": "fix(examples): print complete batch results as JSONL",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1327",
+        "createdAt": "2026-12-10T14:46:32Z",
+        "daysOpen": 15,
+        "labels": [],
+        "isDraft": false,
+        "additions": 4,
+        "deletions": 2,
+        "reviewCount": 0,
+        "author": "stevef24",
+        "assignees": []
+      },
+      {
+        "number": 1326,
+        "title": "fix(examples): return a result for each requested tool",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1326",
+        "createdAt": "2026-12-10T13:55:17Z",
+        "daysOpen": 15,
+        "labels": [],
+        "isDraft": false,
+        "additions": 18,
+        "deletions": 17,
+        "reviewCount": 0,
+        "author": "stevef24",
+        "assignees": []
+      },
+      {
+        "number": 1325,
+        "title": "fix(examples): subscribe before sending the agent message",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1325",
+        "createdAt": "2026-12-10T13:43:09Z",
+        "daysOpen": 15,
+        "labels": [],
+        "isDraft": false,
+        "additions": 22,
+        "deletions": 16,
+        "reviewCount": 0,
+        "author": "stevef24",
+        "assignees": []
+      },
+      {
+        "number": 1324,
+        "title": "docs(examples): handle missing parsed output in structured output examples",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1324",
+        "createdAt": "2026-12-10T13:02:05Z",
+        "daysOpen": 15,
+        "labels": [],
+        "isDraft": false,
+        "additions": 11,
+        "deletions": 2,
+        "reviewCount": 0,
+        "author": "stevef24",
+        "assignees": []
+      },
+      {
         "number": 1323,
         "title": "fix(client): preserve base URL query parameters when appending request paths",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1323",
@@ -1450,6 +1506,20 @@
         "assignees": []
       },
       {
+        "number": 1330,
+        "title": "fix(helpers): preserve all JSON Schema definition names",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1330",
+        "createdAt": "2026-12-11T15:40:40Z",
+        "daysOpen": 14,
+        "labels": [],
+        "isDraft": false,
+        "additions": 22,
+        "deletions": 5,
+        "reviewCount": 0,
+        "author": "Manoj7ar",
+        "assignees": []
+      },
+      {
         "number": 1329,
         "title": "fix(credentials): keep tokens out of the error for a malformed credentials file",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1329",
@@ -1475,76 +1545,6 @@
         "deletions": 31,
         "reviewCount": 0,
         "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 1327,
-        "title": "fix(examples): print complete batch results as JSONL",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1327",
-        "createdAt": "2026-12-10T14:46:32Z",
-        "daysOpen": 14,
-        "labels": [],
-        "isDraft": false,
-        "additions": 4,
-        "deletions": 2,
-        "reviewCount": 0,
-        "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 1326,
-        "title": "fix(examples): return a result for each requested tool",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1326",
-        "createdAt": "2026-12-10T13:55:17Z",
-        "daysOpen": 14,
-        "labels": [],
-        "isDraft": false,
-        "additions": 18,
-        "deletions": 17,
-        "reviewCount": 0,
-        "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 1325,
-        "title": "fix(examples): subscribe before sending the agent message",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1325",
-        "createdAt": "2026-12-10T13:43:09Z",
-        "daysOpen": 14,
-        "labels": [],
-        "isDraft": false,
-        "additions": 22,
-        "deletions": 16,
-        "reviewCount": 0,
-        "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 1324,
-        "title": "docs(examples): handle missing parsed output in structured output examples",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1324",
-        "createdAt": "2026-12-10T13:02:05Z",
-        "daysOpen": 14,
-        "labels": [],
-        "isDraft": false,
-        "additions": 11,
-        "deletions": 2,
-        "reviewCount": 0,
-        "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 1330,
-        "title": "fix(helpers): preserve all JSON Schema definition names",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1330",
-        "createdAt": "2026-12-11T15:40:40Z",
-        "daysOpen": 13,
-        "labels": [],
-        "isDraft": false,
-        "additions": 22,
-        "deletions": 5,
-        "reviewCount": 0,
-        "author": "Manoj7ar",
         "assignees": []
       },
       {
@@ -1688,6 +1688,34 @@
         "assignees": []
       },
       {
+        "number": 1350,
+        "title": "fix(examples): mount files at absolute paths and open streams first",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1350",
+        "createdAt": "2026-12-21T16:34:32Z",
+        "daysOpen": 4,
+        "labels": [],
+        "isDraft": false,
+        "additions": 13,
+        "deletions": 16,
+        "reviewCount": 0,
+        "author": "efekamak",
+        "assignees": []
+      },
+      {
+        "number": 1351,
+        "title": "fix: make the prepare script run on Windows",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1351",
+        "createdAt": "2026-12-21T16:36:00Z",
+        "daysOpen": 4,
+        "labels": [],
+        "isDraft": false,
+        "additions": 30,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "efekamak",
+        "assignees": []
+      },
+      {
         "number": 1349,
         "title": "fix: guard null in typeof === 'object' checks",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1349",
@@ -1727,34 +1755,6 @@
         "deletions": 14,
         "reviewCount": 0,
         "author": "kartavyaxdd",
-        "assignees": []
-      },
-      {
-        "number": 1350,
-        "title": "fix(examples): mount files at absolute paths and open streams first",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1350",
-        "createdAt": "2026-12-21T16:34:32Z",
-        "daysOpen": 3,
-        "labels": [],
-        "isDraft": false,
-        "additions": 13,
-        "deletions": 16,
-        "reviewCount": 0,
-        "author": "efekamak",
-        "assignees": []
-      },
-      {
-        "number": 1351,
-        "title": "fix: make the prepare script run on Windows",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1351",
-        "createdAt": "2026-12-21T16:36:00Z",
-        "daysOpen": 3,
-        "labels": [],
-        "isDraft": false,
-        "additions": 30,
-        "deletions": 1,
-        "reviewCount": 0,
-        "author": "efekamak",
         "assignees": []
       },
       {
@@ -1884,6 +1884,20 @@
         "assignees": []
       },
       {
+        "number": 1368,
+        "title": "fix(streaming): deliver SSE events that end with a trailing CR before the next chunk arrives",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1368",
+        "createdAt": "2026-12-23T17:35:56Z",
+        "daysOpen": 2,
+        "labels": [],
+        "isDraft": false,
+        "additions": 97,
+        "deletions": 4,
+        "reviewCount": 1,
+        "author": "nabeleon94",
+        "assignees": []
+      },
+      {
         "number": 1366,
         "title": "fix(middleware): preserve buffered auto-resume events when a connection drops",
         "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1366",
@@ -1968,17 +1982,45 @@
         "assignees": []
       },
       {
-        "number": 1368,
-        "title": "fix(streaming): deliver SSE events that end with a trailing CR before the next chunk arrives",
-        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1368",
-        "createdAt": "2026-12-23T17:35:56Z",
-        "daysOpen": 1,
+        "number": 1375,
+        "title": "M7: Unconfined `realPath` (`resolveTrusted`) in `agent-toolset` `writeText` Bypasses `Root` Symlink Confinement and `allowedRoots` to Overwrite & Remotely Persist `SessionMemoryStores` [CVSS 4.0: 6.0 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1375",
+        "createdAt": "2026-12-25T12:34:22Z",
+        "daysOpen": 0,
         "labels": [],
         "isDraft": false,
-        "additions": 97,
-        "deletions": 4,
-        "reviewCount": 1,
-        "author": "nabeleon94",
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 1374,
+        "title": "L5: Empty HMAC-SHA256 Signing Key Accepted via `\"whsec_\"` Prefix in `Webhooks.unwrap()` on Locked `standardwebhooks@1.0.0` [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1374",
+        "createdAt": "2026-12-25T12:34:16Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 1373,
+        "title": "L4: `BetaNodeFilePolicy.isPathVisible()` Treats Swallowed `Root.stat()` `'not-found'`/`'not-a-directory'` Errors as Contained Paths (Dangling `..` Symlink Escape) and Uses Lexical-Only `conflicts()` [CVSS 4.0: 2.3 (Low)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-typescript/pull/1373",
+        "createdAt": "2026-12-25T12:34:10Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
         "assignees": []
       }
     ],
@@ -2002,7 +2044,7 @@
     "rejection_rate_pct": 92.9,
     "avg_reviews_per_pr": 1,
     "by_size": {
-      "small": 88,
+      "small": 91,
       "medium": 28,
       "large": 0
     }
@@ -2019,13 +2061,13 @@
       0,
       0,
       0,
-      59,
-      57,
-      50,
-      35,
       61,
-      114,
-      87,
+      59,
+      53,
+      28,
+      65,
+      113,
+      84,
       37
     ],
     "allContributors": [

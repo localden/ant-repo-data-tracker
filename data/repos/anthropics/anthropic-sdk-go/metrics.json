@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-25T11:15:21.618Z",
+  "timestamp": "2026-12-25T18:03:32.529Z",
   "repository": {
-    "stars": 1279,
+    "stars": 1280,
     "forks": 238
   },
   "issues": {
@@ -36,7 +36,7 @@
         "title": "bug JSONOutputFormatParam.Schema map[string]any type will mess with model's chain of thoughts behavior",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/272",
         "createdAt": "2026-02-10T17:21:50Z",
-        "daysOpen": 317,
+        "daysOpen": 318,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -136,7 +136,7 @@
         "title": "EnvironmentWorker: pass on each DispatchedToolCall (a callback, or its input and result in the log)",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/491",
         "createdAt": "2026-12-01T12:09:32Z",
-        "daysOpen": 23,
+        "daysOpen": 24,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -156,7 +156,7 @@
         "title": "Credentials file writes take no lock, so a login or a logout can be lost to another program's token refresh",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/505",
         "createdAt": "2026-12-17T16:08:05Z",
-        "daysOpen": 7,
+        "daysOpen": 8,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -204,18 +204,18 @@
     "reopen_rate": 0
   },
   "pulls": {
-    "open_count": 56,
+    "open_count": 58,
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 4,
-    "opened_7d": 16,
-    "opened_30d": 30,
-    "opened_90d": 53,
+    "opened_7d": 18,
+    "opened_30d": 32,
+    "opened_90d": 55,
     "closed_not_merged_90d": 21,
     "draft_count": 1,
     "assigned_count": 0,
-    "unassigned_count": 56,
-    "unassigned_24h": 54,
+    "unassigned_count": 58,
+    "unassigned_24h": 55,
     "unassigned_7d": 40,
     "assigned_prs": [],
     "unassigned_prs": [
@@ -294,7 +294,7 @@
         "title": "Fix ToolResultBlockParam to support both string and array content",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/297",
         "createdAt": "2026-03-17T14:19:08Z",
-        "daysOpen": 282,
+        "daysOpen": 283,
         "labels": [],
         "isDraft": false,
         "additions": 366,
@@ -322,7 +322,7 @@
         "title": "fix: preserve code_execution_result fields during union round-trip unmarshaling",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/330",
         "createdAt": "2026-04-28T12:28:27Z",
-        "daysOpen": 240,
+        "daysOpen": 241,
         "labels": [],
         "isDraft": false,
         "additions": 189,
@@ -486,6 +486,20 @@
         "assignees": []
       },
       {
+        "number": 430,
+        "title": "fix(bedrock): ignore SSO OIDC tokens as Bedrock API keys",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/430",
+        "createdAt": "2026-09-01T12:36:13Z",
+        "daysOpen": 115,
+        "labels": [],
+        "isDraft": false,
+        "additions": 222,
+        "deletions": 16,
+        "reviewCount": 1,
+        "author": "varunmahajan1",
+        "assignees": []
+      },
+      {
         "number": 427,
         "title": "fix(beta): set user message event type in helper",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/427",
@@ -500,25 +514,11 @@
         "assignees": []
       },
       {
-        "number": 430,
-        "title": "fix(bedrock): ignore SSO OIDC tokens as Bedrock API keys",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/430",
-        "createdAt": "2026-09-01T12:36:13Z",
-        "daysOpen": 114,
-        "labels": [],
-        "isDraft": false,
-        "additions": 222,
-        "deletions": 16,
-        "reviewCount": 1,
-        "author": "varunmahajan1",
-        "assignees": []
-      },
-      {
         "number": 432,
         "title": "fix(client): escape path parameters so IDs cannot change the request URL",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/432",
         "createdAt": "2026-09-02T13:08:46Z",
-        "daysOpen": 113,
+        "daysOpen": 114,
         "labels": [],
         "isDraft": false,
         "additions": 534,
@@ -532,7 +532,7 @@
         "title": "fix(tools): bound bash Close wait so setsid cannot hang",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/431",
         "createdAt": "2026-09-02T13:01:56Z",
-        "daysOpen": 113,
+        "daysOpen": 114,
         "labels": [],
         "isDraft": false,
         "additions": 148,
@@ -546,7 +546,7 @@
         "title": "fix(sdk): keep $defs when a $ref node is transformed",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/442",
         "createdAt": "2026-09-19T15:36:00Z",
-        "daysOpen": 96,
+        "daysOpen": 97,
         "labels": [],
         "isDraft": false,
         "additions": 136,
@@ -560,7 +560,7 @@
         "title": "fix(middleware): preserve serving-hop usage iterations",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/477",
         "createdAt": "2026-10-09T14:00:50Z",
-        "daysOpen": 76,
+        "daysOpen": 77,
         "labels": [],
         "isDraft": false,
         "additions": 125,
@@ -574,7 +574,7 @@
         "title": "fix(tools): handle binary files in agent toolset read/edit",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/480",
         "createdAt": "2026-10-20T14:33:41Z",
-        "daysOpen": 65,
+        "daysOpen": 66,
         "labels": [],
         "isDraft": false,
         "additions": 339,
@@ -686,13 +686,27 @@
         "title": "fix(tools): warn when bash watchdog cannot start",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/498",
         "createdAt": "2026-12-07T16:07:03Z",
-        "daysOpen": 17,
+        "daysOpen": 18,
         "labels": [],
         "isDraft": false,
         "additions": 98,
         "deletions": 2,
         "reviewCount": 0,
         "author": "mangeshraut712",
+        "assignees": []
+      },
+      {
+        "number": 500,
+        "title": "fix(auth): isolate shared token fetch from caller cancellation",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/500",
+        "createdAt": "2026-12-09T11:20:39Z",
+        "daysOpen": 16,
+        "labels": [],
+        "isDraft": true,
+        "additions": 134,
+        "deletions": 10,
+        "reviewCount": 0,
+        "author": "Sjehd",
         "assignees": []
       },
       {
@@ -721,20 +735,6 @@
         "deletions": 6,
         "reviewCount": 1,
         "author": "cowdedroyal",
-        "assignees": []
-      },
-      {
-        "number": 500,
-        "title": "fix(auth): isolate shared token fetch from caller cancellation",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/500",
-        "createdAt": "2026-12-09T11:20:39Z",
-        "daysOpen": 15,
-        "labels": [],
-        "isDraft": true,
-        "additions": 134,
-        "deletions": 10,
-        "reviewCount": 0,
-        "author": "Sjehd",
         "assignees": []
       },
       {
@@ -962,6 +962,20 @@
         "assignees": []
       },
       {
+        "number": 524,
+        "title": "perf(streaming): append streamed text in amortized constant time",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/524",
+        "createdAt": "2026-12-24T17:57:51Z",
+        "daysOpen": 1,
+        "labels": [],
+        "isDraft": false,
+        "additions": 286,
+        "deletions": 5,
+        "reviewCount": 0,
+        "author": "ti",
+        "assignees": []
+      },
+      {
         "number": 522,
         "title": "Preserve distinct integer enum and const values in schema helpers",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/522",
@@ -990,17 +1004,31 @@
         "assignees": []
       },
       {
-        "number": 524,
-        "title": "perf(streaming): append streamed text in amortized constant time",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/524",
-        "createdAt": "2026-12-24T17:57:51Z",
+        "number": 526,
+        "title": "M4: Unconfined `realPath` (`securefs.ResolveTrusted`) in `agenttoolset` `writeText` Bypasses `securefs.Root` Symlink Confinement and `AllowedRoots` to Overwrite & Remotely Persist `SessionMemoryStores` [CVSS 4.0: 6.0 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/526",
+        "createdAt": "2026-12-25T12:33:14Z",
         "daysOpen": 0,
         "labels": [],
         "isDraft": false,
-        "additions": 286,
-        "deletions": 5,
+        "additions": 3,
+        "deletions": 0,
         "reviewCount": 0,
-        "author": "ti",
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 525,
+        "title": "L4: `loadUserOAuthProfile` Overwrites Stored Credentials With Empty `access_token` on HTTP 200 `{}`, `TokenRequestHandler` Skips Redirect Disabling on `CustomHTTPDoer`, and Reflection Exposes Raw `OAuthTokenError.Body` [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/525",
+        "createdAt": "2026-12-25T12:33:07Z",
+        "daysOpen": 0,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
         "assignees": []
       }
     ],
@@ -1024,7 +1052,7 @@
     "rejection_rate_pct": 84,
     "avg_reviews_per_pr": 1,
     "by_size": {
-      "small": 30,
+      "small": 32,
       "medium": 24,
       "large": 2
     }
@@ -1040,15 +1068,15 @@
       0,
       0,
       0,
-      0,
-      82,
-      52,
+      2,
+      87,
       48,
-      35,
-      54,
+      51,
+      29,
+      56,
       103,
-      89,
-      37
+      88,
+      36
     ],
     "allContributors": [
       "00200200",
