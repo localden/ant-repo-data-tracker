@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T03:49:25.761Z",
+  "timestamp": "2026-12-25T11:16:45.950Z",
   "repository": {
     "stars": 384,
     "forks": 86
@@ -54,7 +54,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/271",
         "createdAt": "2026-10-29T07:37:29Z",
-        "daysOpen": 56,
+        "daysOpen": 57,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -114,7 +114,7 @@
         "title": "fix(files): infer document upload content types",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/198",
         "createdAt": "2026-05-30T09:20:46Z",
-        "daysOpen": 208,
+        "daysOpen": 209,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -198,7 +198,7 @@
         "title": "perf(client): share one frozen Hash for fields without meta (10k fewer Hashes kept after require)",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/275",
         "createdAt": "2026-11-06T06:22:27Z",
-        "daysOpen": 48,
+        "daysOpen": 49,
         "labels": [],
         "isDraft": false,
         "additions": 47,
@@ -212,7 +212,7 @@
         "title": "perf(client): share one CA certificate store across clients (Client.new 3.2 ms → 0.02 ms)",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/274",
         "createdAt": "2026-11-06T06:13:59Z",
-        "daysOpen": 48,
+        "daysOpen": 49,
         "labels": [],
         "isDraft": false,
         "additions": 73,
@@ -240,7 +240,7 @@
         "title": "fix(credentials): keep tokens out of the error for a malformed credentials file",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/279",
         "createdAt": "2026-12-05T07:45:02Z",
-        "daysOpen": 19,
+        "daysOpen": 20,
         "labels": [],
         "isDraft": false,
         "additions": 22,
@@ -264,25 +264,11 @@
         "assignees": []
       },
       {
-        "number": 287,
-        "title": "M3: Cross-Origin Redirect Leakage of `x-amz-security-token`, `anthropic-workspace-id`, `307`/`308` Bodies & Non-HTTP Scheme Pool Pollution [CVSS 4.0: 8.9 (High)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/287",
-        "createdAt": "2026-12-23T22:00:06Z",
-        "daysOpen": 1,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
         "number": 285,
         "title": "M2: Multipart MIME Header CRLF Injection via Unsanitized `FilePart#content_type` (`Anthropic::Mcp.resource_to_files`) & Unescaped Field `key` [CVSS 4.0: 5.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/285",
         "createdAt": "2026-12-23T08:46:05Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -296,7 +282,7 @@
         "title": "M1: Unported DNS-Label Validation Enables URL Authority Injection via `region` / `aws_region` in `Vertex::Client`, `AWS::Client`, `Bedrock::MantleClient`, and `Bedrock::Client` [CVSS 4.0: 7.1 (High)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/284",
         "createdAt": "2026-12-23T08:45:59Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -310,7 +296,7 @@
         "title": "L2: Missing `#inspect` Credential Redaction on `AccessToken`, `StaticToken`, and `TokenCache` Exposed on `Anthropic::Client` [CVSS 4.0: 2.0 (Low)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/283",
         "createdAt": "2026-12-23T08:45:53Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -324,6 +310,20 @@
         "title": "L1: `WorkloadIdentity` Token-Endpoint Unbounded Response Read (`chunks.to_a.join`) and Uncapped / Unescaped Error Output [CVSS 4.0: 6.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/282",
         "createdAt": "2026-12-23T08:45:48Z",
+        "daysOpen": 2,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 287,
+        "title": "M3: Cross-Origin Redirect Leakage of `x-amz-security-token`, `anthropic-workspace-id`, `307`/`308` Bodies & Non-HTTP Scheme Pool Pollution [CVSS 4.0: 8.9 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/287",
+        "createdAt": "2026-12-23T22:00:06Z",
         "daysOpen": 1,
         "labels": [],
         "isDraft": false,
@@ -386,12 +386,12 @@
       0,
       39,
       80,
-      47,
-      50,
+      49,
+      48,
       33,
       48,
-      97,
-      73,
+      98,
+      72,
       33
     ],
     "allContributors": [
@@ -616,9 +616,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 3026,
-    "total": 5803551,
-    "last_week": 159513,
-    "last_month": 752868
+    "daily": 9054,
+    "total": 5809579,
+    "last_week": 165541,
+    "last_month": 758896
   }
 }
