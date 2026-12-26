@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T17:07:22.323Z",
+  "timestamp": "2026-12-26T21:13:45.343Z",
   "repository": {
     "stars": 1281,
     "forks": 238
@@ -36,7 +36,7 @@
         "title": "bug JSONOutputFormatParam.Schema map[string]any type will mess with model's chain of thoughts behavior",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/272",
         "createdAt": "2026-02-10T17:21:50Z",
-        "daysOpen": 318,
+        "daysOpen": 319,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -76,7 +76,7 @@
         "title": "bedrock.WithLoadDefaultConfig panics on ordinary AWS config failures (unknown profile, no SSO cache), so a CLI answers a login prompt with a stack trace",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/416",
         "createdAt": "2026-08-18T20:37:20Z",
-        "daysOpen": 129,
+        "daysOpen": 130,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -116,7 +116,7 @@
         "title": "EnvironmentWorker: a work item's sessions token expires after an hour and is never renewed",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/486",
         "createdAt": "2026-11-09T20:30:41Z",
-        "daysOpen": 46,
+        "daysOpen": 47,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -420,7 +420,7 @@
         "title": "fix(sessions): settle interrupted tool calls",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/395",
         "createdAt": "2026-07-15T20:03:52Z",
-        "daysOpen": 163,
+        "daysOpen": 164,
         "labels": [],
         "isDraft": false,
         "additions": 862,
@@ -836,6 +836,20 @@
         "assignees": []
       },
       {
+        "number": 519,
+        "title": "fix(betaresumption): keep the last message delta on a dropped stream",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/519",
+        "createdAt": "2026-12-23T10:20:51Z",
+        "daysOpen": 3,
+        "labels": [],
+        "isDraft": false,
+        "additions": 28,
+        "deletions": 3,
+        "reviewCount": 1,
+        "author": "Linxiushen",
+        "assignees": []
+      },
+      {
         "number": 517,
         "title": "M3: Incomplete Environment Scrubbing in `agenttoolset` Bash Subprocess Leaks Cloud Credentials (`AWS_BEARER_TOKEN_BEDROCK`, AWS/GCP/Azure Secrets) [CVSS 4.0: 7.0 (High)]",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/517",
@@ -934,20 +948,6 @@
         "assignees": []
       },
       {
-        "number": 519,
-        "title": "fix(betaresumption): keep the last message delta on a dropped stream",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/519",
-        "createdAt": "2026-12-23T10:20:51Z",
-        "daysOpen": 3,
-        "labels": [],
-        "isDraft": false,
-        "additions": 28,
-        "deletions": 3,
-        "reviewCount": 0,
-        "author": "Linxiushen",
-        "assignees": []
-      },
-      {
         "number": 518,
         "title": "fix(tools): stop AllStreaming after a failed turn",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/518",
@@ -959,6 +959,20 @@
         "deletions": 2,
         "reviewCount": 0,
         "author": "Linxiushen",
+        "assignees": []
+      },
+      {
+        "number": 524,
+        "title": "perf(streaming): append streamed text in amortized constant time",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/524",
+        "createdAt": "2026-12-24T17:57:51Z",
+        "daysOpen": 2,
+        "labels": [],
+        "isDraft": false,
+        "additions": 286,
+        "deletions": 5,
+        "reviewCount": 1,
+        "author": "ti",
         "assignees": []
       },
       {
@@ -1016,27 +1030,13 @@
         "reviewCount": 0,
         "author": "ThatRetiredDude",
         "assignees": []
-      },
-      {
-        "number": 524,
-        "title": "perf(streaming): append streamed text in amortized constant time",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/524",
-        "createdAt": "2026-12-24T17:57:51Z",
-        "daysOpen": 1,
-        "labels": [],
-        "isDraft": false,
-        "additions": 286,
-        "deletions": 5,
-        "reviewCount": 0,
-        "author": "ti",
-        "assignees": []
       }
     ],
     "review_time": {
-      "avg_hours": 192,
-      "median_hours": 2.1,
-      "p90_hours": 268.5,
-      "p95_hours": 836.2
+      "avg_hours": 176.9,
+      "median_hours": 2.6,
+      "p90_hours": 253.9,
+      "p95_hours": 656.7
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -1073,8 +1073,8 @@
       44,
       57,
       22,
-      67,
-      102,
+      68,
+      101,
       91,
       23
     ],
