@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-27T15:00:20.301Z",
+  "timestamp": "2026-12-27T20:17:27.383Z",
   "repository": {
-    "stars": 1280,
+    "stars": 1281,
     "forks": 238
   },
   "issues": {
@@ -36,7 +36,7 @@
         "title": "bug JSONOutputFormatParam.Schema map[string]any type will mess with model's chain of thoughts behavior",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/272",
         "createdAt": "2026-02-10T17:21:50Z",
-        "daysOpen": 319,
+        "daysOpen": 320,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -156,7 +156,7 @@
         "title": "Credentials file writes take no lock, so a login or a logout can be lost to another program's token refresh",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/505",
         "createdAt": "2026-12-17T16:08:05Z",
-        "daysOpen": 9,
+        "daysOpen": 10,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -207,10 +207,10 @@
     "open_count": 58,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 4,
+    "merged_90d": 3,
     "opened_7d": 15,
     "opened_30d": 32,
-    "opened_90d": 55,
+    "opened_90d": 54,
     "closed_not_merged_90d": 21,
     "draft_count": 1,
     "assigned_count": 0,
@@ -420,7 +420,7 @@
         "title": "fix(sessions): settle interrupted tool calls",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/395",
         "createdAt": "2026-07-15T20:03:52Z",
-        "daysOpen": 164,
+        "daysOpen": 165,
         "labels": [],
         "isDraft": false,
         "additions": 862,
@@ -546,7 +546,7 @@
         "title": "fix(sdk): keep $defs when a $ref node is transformed",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/442",
         "createdAt": "2026-09-19T15:36:00Z",
-        "daysOpen": 98,
+        "daysOpen": 99,
         "labels": [],
         "isDraft": false,
         "additions": 136,
@@ -686,7 +686,7 @@
         "title": "fix(tools): warn when bash watchdog cannot start",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/498",
         "createdAt": "2026-12-07T16:07:03Z",
-        "daysOpen": 19,
+        "daysOpen": 20,
         "labels": [],
         "isDraft": false,
         "additions": 98,
@@ -962,6 +962,20 @@
         "assignees": []
       },
       {
+        "number": 524,
+        "title": "perf(streaming): append streamed text in amortized constant time",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/524",
+        "createdAt": "2026-12-24T17:57:51Z",
+        "daysOpen": 3,
+        "labels": [],
+        "isDraft": false,
+        "additions": 286,
+        "deletions": 5,
+        "reviewCount": 1,
+        "author": "ti",
+        "assignees": []
+      },
+      {
         "number": 522,
         "title": "Preserve distinct integer enum and const values in schema helpers",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/522",
@@ -987,20 +1001,6 @@
         "deletions": 0,
         "reviewCount": 0,
         "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 524,
-        "title": "perf(streaming): append streamed text in amortized constant time",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/524",
-        "createdAt": "2026-12-24T17:57:51Z",
-        "daysOpen": 2,
-        "labels": [],
-        "isDraft": false,
-        "additions": 286,
-        "deletions": 5,
-        "reviewCount": 1,
-        "author": "ti",
         "assignees": []
       },
       {
@@ -1033,10 +1033,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 176.9,
-      "median_hours": 2.6,
-      "p90_hours": 253.9,
-      "p95_hours": 656.7
+      "avg_hours": 187.9,
+      "median_hours": 14.1,
+      "p90_hours": 261.2,
+      "p95_hours": 746.4
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -1049,7 +1049,7 @@
       "median_hours": 0.1
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 84,
+    "rejection_rate_pct": 87.5,
     "avg_reviews_per_pr": 1,
     "by_size": {
       "small": 32,
@@ -1266,43 +1266,23 @@
     "by_file": [
       {
         "path": ".release-please-manifest.json",
-        "pr_count": 4,
-        "total_changes": 8
+        "pr_count": 3,
+        "total_changes": 6
       },
       {
         "path": "CHANGELOG.md",
-        "pr_count": 4,
-        "total_changes": 138
+        "pr_count": 3,
+        "total_changes": 99
       },
       {
         "path": "README.md",
-        "pr_count": 4,
-        "total_changes": 8
+        "pr_count": 3,
+        "total_changes": 6
       },
       {
         "path": "api.md",
-        "pr_count": 4,
-        "total_changes": 857
-      },
-      {
-        "path": "internal/version.go",
-        "pr_count": 4,
-        "total_changes": 8
-      },
-      {
-        "path": "scripts/mock-spec.json.gz",
-        "pr_count": 4,
-        "total_changes": 0
-      },
-      {
-        "path": "betaagent.go",
         "pr_count": 3,
-        "total_changes": 880
-      },
-      {
-        "path": "betamemorystore.go",
-        "pr_count": 3,
-        "total_changes": 114
+        "total_changes": 842
       },
       {
         "path": "betaorganizationspendlimit.go",
@@ -1315,95 +1295,90 @@
         "total_changes": 114
       },
       {
-        "path": "betasession.go",
+        "path": "internal/version.go",
         "pr_count": 3,
-        "total_changes": 179
+        "total_changes": 6
       },
       {
-        "path": "betasessionevent.go",
+        "path": "scripts/mock-spec.json.gz",
         "pr_count": 3,
-        "total_changes": 936
+        "total_changes": 0
       },
       {
-        "path": "betasessionthread.go",
-        "pr_count": 3,
-        "total_changes": 75
-      },
-      {
-        "path": "message.go",
-        "pr_count": 3,
-        "total_changes": 4491
-      },
-      {
-        "path": "shared/constant/constants.go",
-        "pr_count": 3,
-        "total_changes": 233
-      },
-      {
-        "path": "betadeployment.go",
+        "path": "betaagent.go",
         "pr_count": 2,
-        "total_changes": 164
+        "total_changes": 806
       },
       {
-        "path": "betadeploymentrun.go",
+        "path": "betamemorystore.go",
         "pr_count": 2,
-        "total_changes": 40
+        "total_changes": 105
       },
       {
-        "path": "betadream.go",
+        "path": "betaorganizationanalyticssummary.go",
         "pr_count": 2,
-        "total_changes": 120
+        "total_changes": 145
       },
       {
-        "path": "betaenvironment.go",
+        "path": "betaorganizationplugin.go",
         "pr_count": 2,
-        "total_changes": 86
+        "total_changes": 969
       },
       {
-        "path": "betamemorystorememory.go",
+        "path": "betaorganizationplugininstallationsetting.go",
         "pr_count": 2,
-        "total_changes": 94
+        "total_changes": 547
+      },
+      {
+        "path": "betaorganizationpluginmarketplace.go",
+        "pr_count": 2,
+        "total_changes": 774
+      },
+      {
+        "path": "betaorganizationpluginshare.go",
+        "pr_count": 2,
+        "total_changes": 272
+      },
+      {
+        "path": "betaorganizationpluginversion.go",
+        "pr_count": 2,
+        "total_changes": 527
+      },
+      {
+        "path": "betaorganizationrbacgroup.go",
+        "pr_count": 2,
+        "total_changes": 253
+      },
+      {
+        "path": "betaorganizationrbacgroupmember.go",
+        "pr_count": 2,
+        "total_changes": 206
+      },
+      {
+        "path": "betaorganizationrbacrole.go",
+        "pr_count": 2,
+        "total_changes": 144
+      },
+      {
+        "path": "betaorganizationrbacrolepermission.go",
+        "pr_count": 2,
+        "total_changes": 353
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 4,
-        "file_count": 174
+        "pr_count": 3,
+        "file_count": 170
       },
       {
         "path": "internal/",
-        "pr_count": 4,
-        "file_count": 1
-      },
-      {
-        "path": "scripts/",
-        "pr_count": 4,
-        "file_count": 2
-      },
-      {
-        "path": "shared/constant/",
         "pr_count": 3,
         "file_count": 1
       },
       {
-        "path": "examples/structured-outputs-raw/",
-        "pr_count": 2,
-        "file_count": 1
-      },
-      {
-        "path": "examples/structured-outputs-streaming/",
-        "pr_count": 2,
-        "file_count": 1
-      },
-      {
-        "path": "examples/structured-outputs/",
-        "pr_count": 2,
-        "file_count": 1
-      },
-      {
-        "path": "internal/requestconfig/",
-        "pr_count": 2,
+        "path": "scripts/",
+        "pr_count": 3,
         "file_count": 2
       },
       {
@@ -1414,6 +1389,31 @@
       {
         "path": "packages/pagination/",
         "pr_count": 2,
+        "file_count": 1
+      },
+      {
+        "path": "shared/constant/",
+        "pr_count": 2,
+        "file_count": 1
+      },
+      {
+        "path": "config/",
+        "pr_count": 1,
+        "file_count": 3
+      },
+      {
+        "path": "examples/structured-outputs-raw/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "examples/structured-outputs-streaming/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "examples/structured-outputs/",
+        "pr_count": 1,
         "file_count": 1
       }
     ],

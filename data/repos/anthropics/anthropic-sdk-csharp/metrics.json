@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T15:01:08.824Z",
+  "timestamp": "2026-12-27T20:18:16.945Z",
   "repository": {
     "stars": 354,
     "forks": 127
@@ -9,13 +9,13 @@
     "closed_7d": 0,
     "closed_30d": 7,
     "closed_90d": 18,
-    "opened_7d": 1,
+    "opened_7d": 0,
     "opened_30d": 2,
     "opened_90d": 22,
     "assigned_count": 0,
     "unassigned_count": 10,
     "unassigned_24h": 10,
-    "unassigned_7d": 9,
+    "unassigned_7d": 10,
     "unassigned_30d": 8,
     "assigned_issues": [],
     "unassigned_issues": [
@@ -67,7 +67,7 @@
         "title": "Disposing WithOptions or WithRawResponse also disposes the parent HttpClient",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/308",
         "createdAt": "2026-10-09T15:51:20Z",
-        "daysOpen": 78,
+        "daysOpen": 79,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -77,7 +77,7 @@
         "title": "Feature Request: Full API Coverage",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/313",
         "createdAt": "2026-10-23T15:20:46Z",
-        "daysOpen": 64,
+        "daysOpen": 65,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -97,7 +97,7 @@
         "title": "BetaServerToolUsage throws when Amazon Bedrock omits web_fetch_requests",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/322",
         "createdAt": "2026-10-30T15:25:34Z",
-        "daysOpen": 57,
+        "daysOpen": 58,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -107,7 +107,7 @@
         "title": "AsIChatClient sends structured tool results to the model as indented JSON",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/328",
         "createdAt": "2026-11-30T17:57:57Z",
-        "daysOpen": 26,
+        "daysOpen": 27,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -117,7 +117,7 @@
         "title": "AsIChatClient trims the last text of every assistant message, editing the prefix a later thinking block is bound to",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/333",
         "createdAt": "2026-12-20T19:44:47Z",
-        "daysOpen": 6,
+        "daysOpen": 7,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -149,10 +149,10 @@
     "open_count": 32,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 4,
+    "merged_90d": 3,
     "opened_7d": 9,
     "opened_30d": 13,
-    "opened_90d": 47,
+    "opened_90d": 46,
     "closed_not_merged_90d": 21,
     "draft_count": 0,
     "assigned_count": 0,
@@ -404,7 +404,7 @@
         "title": "Keep the container ID and fields when adding skill tools through IChatClient",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/327",
         "createdAt": "2026-11-24T15:39:43Z",
-        "daysOpen": 32,
+        "daysOpen": 33,
         "labels": [],
         "isDraft": false,
         "additions": 163,
@@ -418,7 +418,7 @@
         "title": "Forward the WithCancellation token through CollectAsync",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/326",
         "createdAt": "2026-11-24T15:33:26Z",
-        "daysOpen": 32,
+        "daysOpen": 33,
         "labels": [],
         "isDraft": false,
         "additions": 97,
@@ -432,7 +432,7 @@
         "title": "fix(meai): send structured tool results as compact JSON",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/329",
         "createdAt": "2026-11-30T18:51:39Z",
-        "daysOpen": 26,
+        "daysOpen": 27,
         "labels": [],
         "isDraft": false,
         "additions": 178,
@@ -474,7 +474,7 @@
         "title": "fix: emit snake_case enums in StructuredOutputModel.ToJson",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/332",
         "createdAt": "2026-12-19T17:01:32Z",
-        "daysOpen": 7,
+        "daysOpen": 8,
         "labels": [],
         "isDraft": false,
         "additions": 25,
@@ -488,7 +488,7 @@
         "title": "fix(examples): do not enumerate the same beta stream twice",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/335",
         "createdAt": "2026-12-21T18:13:42Z",
-        "daysOpen": 5,
+        "daysOpen": 6,
         "labels": [],
         "isDraft": false,
         "additions": 17,
@@ -502,7 +502,7 @@
         "title": "fix(examples): open the session event stream before send",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/334",
         "createdAt": "2026-12-21T18:08:08Z",
-        "daysOpen": 5,
+        "daysOpen": 6,
         "labels": [],
         "isDraft": false,
         "additions": 18,
@@ -568,6 +568,20 @@
         "assignees": []
       },
       {
+        "number": 341,
+        "title": "fix(helpers): keep buffered auto-resume events when a stream disconnects",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/341",
+        "createdAt": "2026-12-23T16:22:53Z",
+        "daysOpen": 4,
+        "labels": [],
+        "isDraft": false,
+        "additions": 74,
+        "deletions": 7,
+        "reviewCount": 0,
+        "author": "Linxiushen",
+        "assignees": []
+      },
+      {
         "number": 336,
         "title": "fix(meai): preserve historical assistant text",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/336",
@@ -594,27 +608,13 @@
         "reviewCount": 0,
         "author": "ThatRetiredDude",
         "assignees": []
-      },
-      {
-        "number": 341,
-        "title": "fix(helpers): keep buffered auto-resume events when a stream disconnects",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/341",
-        "createdAt": "2026-12-23T16:22:53Z",
-        "daysOpen": 3,
-        "labels": [],
-        "isDraft": false,
-        "additions": 74,
-        "deletions": 7,
-        "reviewCount": 0,
-        "author": "Linxiushen",
-        "assignees": []
       }
     ],
     "review_time": {
-      "avg_hours": 105.4,
-      "median_hours": 0.1,
-      "p90_hours": 311.7,
-      "p95_hours": 429.4
+      "avg_hours": 122.9,
+      "median_hours": 17.7,
+      "p90_hours": 350.9,
+      "p95_hours": 449
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -627,7 +627,7 @@
       "median_hours": 0.2
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 84,
+    "rejection_rate_pct": 87.5,
     "avg_reviews_per_pr": 1,
     "by_size": {
       "small": 17,
@@ -787,48 +787,38 @@
     "by_file": [
       {
         "path": ".release-please-manifest.json",
-        "pr_count": 4,
-        "total_changes": 16
+        "pr_count": 3,
+        "total_changes": 12
       },
       {
         "path": "scripts/mock-spec.json.gz",
-        "pr_count": 4,
+        "pr_count": 3,
         "total_changes": 0
       },
       {
         "path": "src/Anthropic.Bedrock/Anthropic.Bedrock.csproj",
-        "pr_count": 4,
-        "total_changes": 8
+        "pr_count": 3,
+        "total_changes": 6
       },
       {
         "path": "src/Anthropic.Bedrock/CHANGELOG.md",
-        "pr_count": 4,
-        "total_changes": 16
+        "pr_count": 3,
+        "total_changes": 12
       },
       {
         "path": "src/Anthropic/Anthropic.csproj",
-        "pr_count": 4,
-        "total_changes": 8
+        "pr_count": 3,
+        "total_changes": 6
       },
       {
         "path": "src/Anthropic/CHANGELOG.md",
-        "pr_count": 4,
-        "total_changes": 127
+        "pr_count": 3,
+        "total_changes": 95
       },
       {
         "path": "src/Anthropic/Core/ModelBase.cs",
-        "pr_count": 4,
-        "total_changes": 224
-      },
-      {
-        "path": "src/Anthropic/Models/Beta/Agents/BetaManagedAgentsModel.cs",
         "pr_count": 3,
-        "total_changes": 22
-      },
-      {
-        "path": "src/Anthropic/Models/Messages/Model.cs",
-        "pr_count": 3,
-        "total_changes": 22
+        "total_changes": 223
       },
       {
         "path": ".stats.yml",
@@ -861,6 +851,11 @@
         "total_changes": 53
       },
       {
+        "path": "src/Anthropic/Models/Beta/Agents/BetaManagedAgentsModel.cs",
+        "pr_count": 2,
+        "total_changes": 13
+      },
+      {
         "path": "src/Anthropic/Models/Beta/AnthropicBeta.cs",
         "pr_count": 2,
         "total_changes": 6
@@ -876,6 +871,11 @@
         "total_changes": 263
       },
       {
+        "path": "src/Anthropic/Models/Messages/Model.cs",
+        "pr_count": 2,
+        "total_changes": 13
+      },
+      {
         "path": "src/Anthropic/Services/Beta/Organization/ISpendLimitService.cs",
         "pr_count": 2,
         "total_changes": 165
@@ -889,33 +889,18 @@
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 4,
+        "pr_count": 3,
         "file_count": 3
       },
       {
         "path": "scripts/",
-        "pr_count": 4,
-        "file_count": 3
-      },
-      {
-        "path": "src/Anthropic.Bedrock/",
-        "pr_count": 4,
+        "pr_count": 3,
         "file_count": 2
       },
       {
-        "path": "src/Anthropic/",
-        "pr_count": 4,
-        "file_count": 4
-      },
-      {
-        "path": "src/Anthropic/Core/",
-        "pr_count": 4,
-        "file_count": 6
-      },
-      {
-        "path": "src/Anthropic/Models/Beta/Agents/",
-        "pr_count": 4,
-        "file_count": 45
+        "path": "src/Anthropic.Bedrock/",
+        "pr_count": 3,
+        "file_count": 2
       },
       {
         "path": "src/Anthropic.Tests/Models/Beta/Organization/SpendLimits/",
@@ -928,14 +913,29 @@
         "file_count": 8
       },
       {
+        "path": "src/Anthropic/",
+        "pr_count": 3,
+        "file_count": 4
+      },
+      {
+        "path": "src/Anthropic/Core/",
+        "pr_count": 3,
+        "file_count": 5
+      },
+      {
+        "path": "src/Anthropic/Models/Beta/Agents/",
+        "pr_count": 3,
+        "file_count": 40
+      },
+      {
         "path": "src/Anthropic/Models/Beta/Organization/SpendLimits/",
         "pr_count": 3,
         "file_count": 18
       },
       {
-        "path": "src/Anthropic/Models/Messages/",
+        "path": "src/Anthropic/Services/Beta/Organization/",
         "pr_count": 3,
-        "file_count": 165
+        "file_count": 13
       }
     ],
     "top_n": 20
