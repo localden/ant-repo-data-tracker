@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T01:06:13.881Z",
+  "timestamp": "2026-12-27T07:57:38.341Z",
   "repository": {
     "stars": 4226,
     "forks": 981
@@ -36,7 +36,7 @@
         "title": "tools.0.web_search_20250305: Country code SG is not supported",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/995",
         "createdAt": "2025-07-17T07:35:24Z",
-        "daysOpen": 527,
+        "daysOpen": 528,
         "labels": [
           "api"
         ],
@@ -58,7 +58,7 @@
         "title": "Slow imports",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1211",
         "createdAt": "2026-02-27T06:05:18Z",
-        "daysOpen": 302,
+        "daysOpen": 303,
         "labels": [
           "sdk"
         ],
@@ -70,7 +70,7 @@
         "title": "Container File Mounting",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1439",
         "createdAt": "2026-04-24T04:12:00Z",
-        "daysOpen": 246,
+        "daysOpen": 247,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -80,7 +80,7 @@
         "title": "[Bug] append_messages() inside tool runner loop causes infinite loop (advanced usage docs example)",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1536",
         "createdAt": "2026-05-13T04:37:58Z",
-        "daysOpen": 227,
+        "daysOpen": 228,
         "labels": [],
         "commentCount": 4,
         "assignees": []
@@ -140,7 +140,7 @@
         "title": "x-stainless-timeout header is NOT_GIVEN on default requests",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1676",
         "createdAt": "2026-06-14T04:31:59Z",
-        "daysOpen": 195,
+        "daysOpen": 196,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -170,9 +170,19 @@
         "title": "Streaming accumulator crashes when message_start omits usage as shown in thinking docs",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1806",
         "createdAt": "2026-08-06T06:10:41Z",
-        "daysOpen": 142,
+        "daysOpen": 143,
         "labels": [],
         "commentCount": 4,
+        "assignees": []
+      },
+      {
+        "number": 1817,
+        "title": "transform_schema empties a patternProperties map: field can only ever be {}",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1817",
+        "createdAt": "2026-08-10T04:20:51Z",
+        "daysOpen": 139,
+        "labels": [],
+        "commentCount": 1,
         "assignees": []
       },
       {
@@ -183,16 +193,6 @@
         "daysOpen": 138,
         "labels": [],
         "commentCount": 2,
-        "assignees": []
-      },
-      {
-        "number": 1817,
-        "title": "transform_schema empties a patternProperties map: field can only ever be {}",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1817",
-        "createdAt": "2026-08-10T04:20:51Z",
-        "daysOpen": 138,
-        "labels": [],
-        "commentCount": 1,
         "assignees": []
       },
       {
@@ -210,7 +210,7 @@
         "title": "`setup_skills` re-downloads and `rmtree`s skills on every session, racing when workers share a workdir",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1871",
         "createdAt": "2026-08-22T06:56:14Z",
-        "daysOpen": 126,
+        "daysOpen": 127,
         "labels": [],
         "commentCount": 4,
         "assignees": []
@@ -230,7 +230,7 @@
         "title": "Asynchronous identity_token_provider to WorkloadIdentityCredentials",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/1901",
         "createdAt": "2026-09-01T02:55:31Z",
-        "daysOpen": 116,
+        "daysOpen": 117,
         "labels": [],
         "commentCount": 3,
         "assignees": []
@@ -330,7 +330,7 @@
         "title": "Bedrock: anthropic_beta body field keeps whitespace and empty entries from the anthropic-beta header",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2023",
         "createdAt": "2026-10-18T01:09:18Z",
-        "daysOpen": 69,
+        "daysOpen": 70,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -350,7 +350,7 @@
         "title": "`AnthropicBedrock` raises a bare `RuntimeError` when no AWS credentials resolve, instead of an `anthropic` error class (e.g. `CredentialsError`)",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2038",
         "createdAt": "2026-10-27T06:54:40Z",
-        "daysOpen": 60,
+        "daysOpen": 61,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -360,7 +360,7 @@
         "title": "Standard client: external bearer callbacks without OAuth beta coupling or placeholder credentials",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2044",
         "createdAt": "2026-10-29T07:37:17Z",
-        "daysOpen": 58,
+        "daysOpen": 59,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -406,6 +406,16 @@
         "assignees": []
       },
       {
+        "number": 2078,
+        "title": "FileStore: symlinked parent directories escape the store root",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2078",
+        "createdAt": "2026-11-25T07:27:23Z",
+        "daysOpen": 32,
+        "labels": [],
+        "commentCount": 2,
+        "assignees": []
+      },
+      {
         "number": 2080,
         "title": "Prompt cache: a mid-conversation system message that ends a request after a user message is not read back on the next turn",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2080",
@@ -416,16 +426,6 @@
         "assignees": []
       },
       {
-        "number": 2078,
-        "title": "FileStore: symlinked parent directories escape the store root",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2078",
-        "createdAt": "2026-11-25T07:27:23Z",
-        "daysOpen": 31,
-        "labels": [],
-        "commentCount": 2,
-        "assignees": []
-      },
-      {
         "number": 2085,
         "title": "Sonnet 5.5 / Opus 5.5: streamed text after a tool_result arrives in one burst at the end of the turn",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2085",
@@ -433,6 +433,26 @@
         "daysOpen": 30,
         "labels": [],
         "commentCount": 3,
+        "assignees": []
+      },
+      {
+        "number": 2096,
+        "title": "tool_runner drops the conversation after a tool call since 2.2.0: the next request holds only the tool_result",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2096",
+        "createdAt": "2026-12-01T06:44:27Z",
+        "daysOpen": 26,
+        "labels": [],
+        "commentCount": 1,
+        "assignees": []
+      },
+      {
+        "number": 2094,
+        "title": "Breaking out of SessionToolRunner async iteration can cancel the caller",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2094",
+        "createdAt": "2026-12-01T01:35:07Z",
+        "daysOpen": 26,
+        "labels": [],
+        "commentCount": 0,
         "assignees": []
       },
       {
@@ -456,30 +476,20 @@
         "assignees": []
       },
       {
-        "number": 2096,
-        "title": "tool_runner drops the conversation after a tool call since 2.2.0: the next request holds only the tool_result",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2096",
-        "createdAt": "2026-12-01T06:44:27Z",
-        "daysOpen": 25,
-        "labels": [],
-        "commentCount": 1,
-        "assignees": []
-      },
-      {
-        "number": 2094,
-        "title": "Breaking out of SessionToolRunner async iteration can cancel the caller",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2094",
-        "createdAt": "2026-12-01T01:35:07Z",
-        "daysOpen": 25,
-        "labels": [],
-        "commentCount": 0,
-        "assignees": []
-      },
-      {
         "number": 2110,
         "title": "Change to vertex default version behavior breaks compatibility",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2110",
         "createdAt": "2026-12-02T19:21:44Z",
+        "daysOpen": 24,
+        "labels": [],
+        "commentCount": 2,
+        "assignees": []
+      },
+      {
+        "number": 2114,
+        "title": "AnthropicBedrock ignores anthropic-beta from default_headers and ANTHROPIC_CUSTOM_HEADERS when building the anthropic_beta body field",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2114",
+        "createdAt": "2026-12-03T02:09:30Z",
         "daysOpen": 24,
         "labels": [],
         "commentCount": 2,
@@ -506,13 +516,13 @@
         "assignees": []
       },
       {
-        "number": 2114,
-        "title": "AnthropicBedrock ignores anthropic-beta from default_headers and ANTHROPIC_CUSTOM_HEADERS when building the anthropic_beta body field",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2114",
-        "createdAt": "2026-12-03T02:09:30Z",
+        "number": 2118,
+        "title": "Two parallel code_execution calls that each call web_search: one returns detection_timeout and its search never runs",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2118",
+        "createdAt": "2026-12-04T01:11:06Z",
         "daysOpen": 23,
         "labels": [],
-        "commentCount": 2,
+        "commentCount": 0,
         "assignees": []
       },
       {
@@ -526,21 +536,11 @@
         "assignees": []
       },
       {
-        "number": 2118,
-        "title": "Two parallel code_execution calls that each call web_search: one returns detection_timeout and its search never runs",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2118",
-        "createdAt": "2026-12-04T01:11:06Z",
-        "daysOpen": 22,
-        "labels": [],
-        "commentCount": 0,
-        "assignees": []
-      },
-      {
         "number": 2124,
         "title": "Structured outputs on claude-sonnet-5-5 return non-ASCII text as mis-decoded UTF-8 (mojibake) in the raw API response",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2124",
         "createdAt": "2026-12-06T02:29:35Z",
-        "daysOpen": 20,
+        "daysOpen": 21,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -600,7 +600,7 @@
         "title": "Speed up reads near the end of large files",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2146",
         "createdAt": "2026-12-12T02:29:48Z",
-        "daysOpen": 14,
+        "daysOpen": 15,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -620,7 +620,7 @@
         "title": "Cancelled message streams do not finish custom response cleanup under an AnyIO cancel scope",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2156",
         "createdAt": "2026-12-15T05:20:27Z",
-        "daysOpen": 11,
+        "daysOpen": 12,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -630,7 +630,7 @@
         "title": "perf(streaming): avoid O(N^2) bytes concatenation in SSEDecoder._iter_chunks and _aiter_chunks",
         "url": "https://github.com/anthropics/anthropic-sdk-python/issues/2158",
         "createdAt": "2026-12-16T02:35:06Z",
-        "daysOpen": 10,
+        "daysOpen": 11,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -756,7 +756,7 @@
     "merged_90d": 4,
     "opened_7d": 31,
     "opened_30d": 81,
-    "opened_90d": 179,
+    "opened_90d": 178,
     "closed_not_merged_90d": 66,
     "draft_count": 3,
     "assigned_count": 0,
@@ -828,7 +828,7 @@
         "title": "fix: resolve subscripted generics in _build_discriminated_union_meta (pydantic v1)",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1238",
         "createdAt": "2026-03-11T06:24:30Z",
-        "daysOpen": 290,
+        "daysOpen": 291,
         "labels": [],
         "isDraft": false,
         "additions": 5,
@@ -842,13 +842,41 @@
         "title": "fix: handle empty text and malformed JSON in parse_text for thinking+tools",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1240",
         "createdAt": "2026-03-12T05:20:00Z",
-        "daysOpen": 289,
+        "daysOpen": 290,
         "labels": [],
         "isDraft": false,
         "additions": 346,
         "deletions": 4,
         "reviewCount": 1,
         "author": "gn00295120",
+        "assignees": []
+      },
+      {
+        "number": 1255,
+        "title": "fix: remove spurious pass statement in signature_delta handler",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1255",
+        "createdAt": "2026-03-18T02:32:12Z",
+        "daysOpen": 284,
+        "labels": [],
+        "isDraft": false,
+        "additions": 0,
+        "deletions": 2,
+        "reviewCount": 0,
+        "author": "frankgoldfish",
+        "assignees": []
+      },
+      {
+        "number": 1253,
+        "title": "docs: remove outdated single-content-block note from get_final_text",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1253",
+        "createdAt": "2026-03-18T02:21:42Z",
+        "daysOpen": 284,
+        "labels": [],
+        "isDraft": false,
+        "additions": 0,
+        "deletions": 12,
+        "reviewCount": 0,
+        "author": "frankgoldfish",
         "assignees": []
       },
       {
@@ -863,34 +891,6 @@
         "deletions": 0,
         "reviewCount": 0,
         "author": "omid-ant",
-        "assignees": []
-      },
-      {
-        "number": 1255,
-        "title": "fix: remove spurious pass statement in signature_delta handler",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1255",
-        "createdAt": "2026-03-18T02:32:12Z",
-        "daysOpen": 283,
-        "labels": [],
-        "isDraft": false,
-        "additions": 0,
-        "deletions": 2,
-        "reviewCount": 0,
-        "author": "frankgoldfish",
-        "assignees": []
-      },
-      {
-        "number": 1253,
-        "title": "docs: remove outdated single-content-block note from get_final_text",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1253",
-        "createdAt": "2026-03-18T02:21:42Z",
-        "daysOpen": 283,
-        "labels": [],
-        "isDraft": false,
-        "additions": 0,
-        "deletions": 12,
-        "reviewCount": 0,
-        "author": "frankgoldfish",
         "assignees": []
       },
       {
@@ -954,7 +954,7 @@
         "title": "docs: add docstrings to MessageStream and AsyncMessageStream",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1321",
         "createdAt": "2026-04-01T04:56:09Z",
-        "daysOpen": 269,
+        "daysOpen": 270,
         "labels": [],
         "isDraft": false,
         "additions": 51,
@@ -1020,6 +1020,20 @@
         "assignees": []
       },
       {
+        "number": 1543,
+        "title": "fix(tools): percent-decode filename in mcp_resource_to_file",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1543",
+        "createdAt": "2026-05-14T07:55:39Z",
+        "daysOpen": 227,
+        "labels": [],
+        "isDraft": false,
+        "additions": 36,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "Zawwarsami16",
+        "assignees": []
+      },
+      {
         "number": 1538,
         "title": "fix(tools): append_messages() inside the tool runner loop no longer infinite-loops or drops the assistant turn",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1538",
@@ -1057,20 +1071,6 @@
         "isDraft": false,
         "additions": 85,
         "deletions": 0,
-        "reviewCount": 0,
-        "author": "Zawwarsami16",
-        "assignees": []
-      },
-      {
-        "number": 1543,
-        "title": "fix(tools): percent-decode filename in mcp_resource_to_file",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1543",
-        "createdAt": "2026-05-14T07:55:39Z",
-        "daysOpen": 226,
-        "labels": [],
-        "isDraft": false,
-        "additions": 36,
-        "deletions": 3,
         "reviewCount": 0,
         "author": "Zawwarsami16",
         "assignees": []
@@ -1118,6 +1118,20 @@
         "assignees": []
       },
       {
+        "number": 1594,
+        "title": "fix: allow both append_messages and generate_tool_call_response in tool runner loop",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1594",
+        "createdAt": "2026-05-23T06:30:45Z",
+        "daysOpen": 218,
+        "labels": [],
+        "isDraft": false,
+        "additions": 31,
+        "deletions": 11,
+        "reviewCount": 0,
+        "author": "AliSharjeell",
+        "assignees": []
+      },
+      {
         "number": 1595,
         "title": "ci: migrate claude.yml to Workload Identity Federation auth",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1595",
@@ -1132,25 +1146,11 @@
         "assignees": []
       },
       {
-        "number": 1594,
-        "title": "fix: allow both append_messages and generate_tool_call_response in tool runner loop",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1594",
-        "createdAt": "2026-05-23T06:30:45Z",
-        "daysOpen": 217,
-        "labels": [],
-        "isDraft": false,
-        "additions": 31,
-        "deletions": 11,
-        "reviewCount": 0,
-        "author": "AliSharjeell",
-        "assignees": []
-      },
-      {
         "number": 1625,
         "title": "test: cover indexed query array parameters",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1625",
         "createdAt": "2026-06-01T02:27:07Z",
-        "daysOpen": 208,
+        "daysOpen": 209,
         "labels": [],
         "isDraft": false,
         "additions": 12,
@@ -1178,7 +1178,7 @@
         "title": "fix(bedrock): tolerate a missing Connection header when signing",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1652",
         "createdAt": "2026-06-05T01:17:12Z",
-        "daysOpen": 204,
+        "daysOpen": 205,
         "labels": [],
         "isDraft": false,
         "additions": 67,
@@ -1202,6 +1202,20 @@
         "assignees": []
       },
       {
+        "number": 1665,
+        "title": "fix(streaming): accumulate compaction_delta content and add JSON parse error context",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1665",
+        "createdAt": "2026-06-09T02:35:00Z",
+        "daysOpen": 201,
+        "labels": [],
+        "isDraft": false,
+        "additions": 7,
+        "deletions": 2,
+        "reviewCount": 0,
+        "author": "yen0304",
+        "assignees": []
+      },
+      {
         "number": 1663,
         "title": "perf(streaming): skip build_events and use O(1) buffers on get_final_message drain path",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1663",
@@ -1216,25 +1230,11 @@
         "assignees": []
       },
       {
-        "number": 1665,
-        "title": "fix(streaming): accumulate compaction_delta content and add JSON parse error context",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1665",
-        "createdAt": "2026-06-09T02:35:00Z",
-        "daysOpen": 200,
-        "labels": [],
-        "isDraft": false,
-        "additions": 7,
-        "deletions": 2,
-        "reviewCount": 0,
-        "author": "yen0304",
-        "assignees": []
-      },
-      {
         "number": 1677,
         "title": "fix: resolve x-stainless-timeout when request timeout is NotGiven",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1677",
         "createdAt": "2026-06-14T04:32:06Z",
-        "daysOpen": 195,
+        "daysOpen": 196,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -1290,7 +1290,7 @@
         "title": "fix(bedrock): drop metrics-only invocation trailer from stream decoder",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1702",
         "createdAt": "2026-06-24T05:44:39Z",
-        "daysOpen": 185,
+        "daysOpen": 186,
         "labels": [],
         "isDraft": false,
         "additions": 32,
@@ -1360,7 +1360,7 @@
         "title": "fix(credentials): match parsed host in cleartext-HTTP guard",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1738",
         "createdAt": "2026-07-06T06:45:04Z",
-        "daysOpen": 173,
+        "daysOpen": 174,
         "labels": [],
         "isDraft": false,
         "additions": 53,
@@ -1374,7 +1374,7 @@
         "title": "fix(foundry): don't treat an env-derived resource as conflicting with base_url",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1743",
         "createdAt": "2026-07-07T05:00:33Z",
-        "daysOpen": 172,
+        "daysOpen": 173,
         "labels": [],
         "isDraft": false,
         "additions": 55,
@@ -1388,7 +1388,7 @@
         "title": "fix(vertex): resolve project_id from credentials before building request URL",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1742",
         "createdAt": "2026-07-07T04:47:56Z",
-        "daysOpen": 172,
+        "daysOpen": 173,
         "labels": [],
         "isDraft": false,
         "additions": 78,
@@ -1402,7 +1402,7 @@
         "title": "fix(bedrock): don't raise KeyError when signing requests lacking a connection header",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1741",
         "createdAt": "2026-07-07T04:09:56Z",
-        "daysOpen": 172,
+        "daysOpen": 173,
         "labels": [],
         "isDraft": false,
         "additions": 39,
@@ -1416,7 +1416,7 @@
         "title": "fix(runner): never re-execute an already-run tool call in SessionToolRunner",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1750",
         "createdAt": "2026-07-11T01:59:15Z",
-        "daysOpen": 168,
+        "daysOpen": 169,
         "labels": [],
         "isDraft": false,
         "additions": 89,
@@ -1430,7 +1430,7 @@
         "title": "feat(environments): add defer_ack to work poller to fix dispatch-mode strand (#1746)",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1751",
         "createdAt": "2026-07-11T02:36:08Z",
-        "daysOpen": 168,
+        "daysOpen": 169,
         "labels": [],
         "isDraft": false,
         "additions": 141,
@@ -1458,7 +1458,7 @@
         "title": "fix(jsonl): do not treat a lone CR as a line ending",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1778",
         "createdAt": "2026-07-24T05:29:32Z",
-        "daysOpen": 155,
+        "daysOpen": 156,
         "labels": [],
         "isDraft": false,
         "additions": 24,
@@ -1472,7 +1472,7 @@
         "title": "fix(client): remove unsafe `__del__` method from AsyncHttpxClientWrapper",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1798",
         "createdAt": "2026-08-04T07:26:07Z",
-        "daysOpen": 144,
+        "daysOpen": 145,
         "labels": [],
         "isDraft": false,
         "additions": 1,
@@ -1510,6 +1510,20 @@
         "assignees": []
       },
       {
+        "number": 1818,
+        "title": "fix(parse): reject unrepresentable dynamic object schemas",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1818",
+        "createdAt": "2026-08-10T05:18:39Z",
+        "daysOpen": 139,
+        "labels": [],
+        "isDraft": false,
+        "additions": 67,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "uuzzrm",
+        "assignees": []
+      },
+      {
         "number": 1821,
         "title": "Transform Pydantic output config formats",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1821",
@@ -1519,20 +1533,6 @@
         "isDraft": false,
         "additions": 427,
         "deletions": 11,
-        "reviewCount": 0,
-        "author": "uuzzrm",
-        "assignees": []
-      },
-      {
-        "number": 1818,
-        "title": "fix(parse): reject unrepresentable dynamic object schemas",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1818",
-        "createdAt": "2026-08-10T05:18:39Z",
-        "daysOpen": 138,
-        "labels": [],
-        "isDraft": false,
-        "additions": 67,
-        "deletions": 1,
         "reviewCount": 0,
         "author": "uuzzrm",
         "assignees": []
@@ -1552,6 +1552,20 @@
         "assignees": []
       },
       {
+        "number": 1827,
+        "title": "fix: ignore invalid Retry-After dates",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1827",
+        "createdAt": "2026-08-14T03:45:18Z",
+        "daysOpen": 135,
+        "labels": [],
+        "isDraft": false,
+        "additions": 9,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "jstar0",
+        "assignees": []
+      },
+      {
         "number": 1830,
         "title": "fix(streaming): accumulate compaction delta content",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1830",
@@ -1563,20 +1577,6 @@
         "deletions": 1,
         "reviewCount": 2,
         "author": "devXyi",
-        "assignees": []
-      },
-      {
-        "number": 1827,
-        "title": "fix: ignore invalid Retry-After dates",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1827",
-        "createdAt": "2026-08-14T03:45:18Z",
-        "daysOpen": 134,
-        "labels": [],
-        "isDraft": false,
-        "additions": 9,
-        "deletions": 3,
-        "reviewCount": 0,
-        "author": "jstar0",
         "assignees": []
       },
       {
@@ -1734,6 +1734,20 @@
         "assignees": []
       },
       {
+        "number": 1875,
+        "title": "fix(streaming): fire InputJsonEvent for server_tool_use blocks",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1875",
+        "createdAt": "2026-08-23T03:55:23Z",
+        "daysOpen": 126,
+        "labels": [],
+        "isDraft": false,
+        "additions": 2,
+        "deletions": 2,
+        "reviewCount": 0,
+        "author": "vjaudir8123-debug",
+        "assignees": []
+      },
+      {
         "number": 1874,
         "title": "fix(skills): download roster members' skills, not just the coordinator's",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1874",
@@ -1776,20 +1790,6 @@
         "assignees": []
       },
       {
-        "number": 1875,
-        "title": "fix(streaming): fire InputJsonEvent for server_tool_use blocks",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1875",
-        "createdAt": "2026-08-23T03:55:23Z",
-        "daysOpen": 125,
-        "labels": [],
-        "isDraft": false,
-        "additions": 2,
-        "deletions": 2,
-        "reviewCount": 0,
-        "author": "vjaudir8123-debug",
-        "assignees": []
-      },
-      {
         "number": 1881,
         "title": "fix: extract tuple file arrays in multipart uploads",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1881",
@@ -1822,7 +1822,7 @@
         "title": "fix(aws): stop ambient bearer credentials leaking under skip_auth",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1887",
         "createdAt": "2026-08-26T04:21:54Z",
-        "daysOpen": 122,
+        "daysOpen": 123,
         "labels": [],
         "isDraft": false,
         "additions": 20,
@@ -1864,7 +1864,7 @@
         "title": "feat(aws): add explicit auth_mode option to Bedrock and AWS clients",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1902",
         "createdAt": "2026-09-01T04:25:02Z",
-        "daysOpen": 116,
+        "daysOpen": 117,
         "labels": [],
         "isDraft": false,
         "additions": 139,
@@ -1878,7 +1878,7 @@
         "title": "test(memory): cover alias, symlink and rename cases for the root guards",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1906",
         "createdAt": "2026-09-02T04:13:46Z",
-        "daysOpen": 115,
+        "daysOpen": 116,
         "labels": [],
         "isDraft": false,
         "additions": 96,
@@ -1990,7 +1990,7 @@
         "title": "fix(streaming): support trailing-strings mode and error handling in non-beta messages",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1930",
         "createdAt": "2026-09-13T04:44:39Z",
-        "daysOpen": 104,
+        "daysOpen": 105,
         "labels": [],
         "isDraft": false,
         "additions": 117,
@@ -2032,13 +2032,27 @@
         "title": "fix(streaming): keep stop_* when a later message_delta omits them",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1941",
         "createdAt": "2026-09-19T01:54:14Z",
-        "daysOpen": 98,
+        "daysOpen": 99,
         "labels": [],
         "isDraft": false,
         "additions": 156,
         "deletions": 8,
         "reviewCount": 1,
         "author": "tsumon",
+        "assignees": []
+      },
+      {
+        "number": 1945,
+        "title": "fix(client): drop hyphen in re-using docstrings across 6 files",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1945",
+        "createdAt": "2026-09-22T06:48:12Z",
+        "daysOpen": 96,
+        "labels": [],
+        "isDraft": false,
+        "additions": 12,
+        "deletions": 12,
+        "reviewCount": 0,
+        "author": "haimingZZ",
         "assignees": []
       },
       {
@@ -2056,25 +2070,11 @@
         "assignees": []
       },
       {
-        "number": 1945,
-        "title": "fix(client): drop hyphen in re-using docstrings across 6 files",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1945",
-        "createdAt": "2026-09-22T06:48:12Z",
-        "daysOpen": 95,
-        "labels": [],
-        "isDraft": false,
-        "additions": 12,
-        "deletions": 12,
-        "reviewCount": 0,
-        "author": "haimingZZ",
-        "assignees": []
-      },
-      {
         "number": 1952,
         "title": "fix(streaming): keep accumulated stop_reason/stop_sequence when message_delta omits them",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1952",
         "createdAt": "2026-09-25T04:58:00Z",
-        "daysOpen": 92,
+        "daysOpen": 93,
         "labels": [],
         "isDraft": false,
         "additions": 7,
@@ -2112,6 +2112,20 @@
         "assignees": []
       },
       {
+        "number": 1956,
+        "title": "feat(tools): make managed-agent tool timeout configurable",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1956",
+        "createdAt": "2026-09-28T05:02:16Z",
+        "daysOpen": 90,
+        "labels": [],
+        "isDraft": false,
+        "additions": 132,
+        "deletions": 13,
+        "reviewCount": 2,
+        "author": "kunwar-vikrant",
+        "assignees": []
+      },
+      {
         "number": 1953,
         "title": "Preserve one-shot iterable content in ToolError",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1953",
@@ -2140,17 +2154,17 @@
         "assignees": []
       },
       {
-        "number": 1956,
-        "title": "feat(tools): make managed-agent tool timeout configurable",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1956",
-        "createdAt": "2026-09-28T05:02:16Z",
-        "daysOpen": 89,
+        "number": 1963,
+        "title": "fix(tools): propagate FileStore subtree deletion failures",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1963",
+        "createdAt": "2026-09-30T05:49:49Z",
+        "daysOpen": 88,
         "labels": [],
         "isDraft": false,
-        "additions": 132,
-        "deletions": 13,
-        "reviewCount": 2,
-        "author": "kunwar-vikrant",
+        "additions": 58,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "Afloat16",
         "assignees": []
       },
       {
@@ -2168,25 +2182,11 @@
         "assignees": []
       },
       {
-        "number": 1963,
-        "title": "fix(tools): propagate FileStore subtree deletion failures",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1963",
-        "createdAt": "2026-09-30T05:49:49Z",
-        "daysOpen": 87,
-        "labels": [],
-        "isDraft": false,
-        "additions": 58,
-        "deletions": 1,
-        "reviewCount": 0,
-        "author": "Afloat16",
-        "assignees": []
-      },
-      {
         "number": 1968,
         "title": "fix(tools): preserve exact newline bytes in memory tool writes on Windows",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1968",
         "createdAt": "2026-10-03T01:31:43Z",
-        "daysOpen": 84,
+        "daysOpen": 85,
         "labels": [],
         "isDraft": false,
         "additions": 22,
@@ -2200,13 +2200,41 @@
         "title": "fix(tools): wait for complete Bash completion frames",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1969",
         "createdAt": "2026-10-04T01:09:24Z",
-        "daysOpen": 83,
+        "daysOpen": 84,
         "labels": [],
         "isDraft": false,
         "additions": 43,
         "deletions": 1,
         "reviewCount": 1,
         "author": "runsonmypc",
+        "assignees": []
+      },
+      {
+        "number": 1974,
+        "title": "fix(streaming): wrap mid-stream transport errors as APIError subclasses",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1974",
+        "createdAt": "2026-10-05T05:51:13Z",
+        "daysOpen": 83,
+        "labels": [],
+        "isDraft": false,
+        "additions": 73,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "intertermux-code",
+        "assignees": []
+      },
+      {
+        "number": 1973,
+        "title": "fix(streaming): return None from parsed_snapshot() for non-JSON text",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1973",
+        "createdAt": "2026-10-05T05:50:50Z",
+        "daysOpen": 83,
+        "labels": [],
+        "isDraft": false,
+        "additions": 50,
+        "deletions": 7,
+        "reviewCount": 0,
+        "author": "intertermux-code",
         "assignees": []
       },
       {
@@ -2238,20 +2266,6 @@
         "assignees": []
       },
       {
-        "number": 1974,
-        "title": "fix(streaming): wrap mid-stream transport errors as APIError subclasses",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1974",
-        "createdAt": "2026-10-05T05:51:13Z",
-        "daysOpen": 82,
-        "labels": [],
-        "isDraft": false,
-        "additions": 73,
-        "deletions": 4,
-        "reviewCount": 0,
-        "author": "intertermux-code",
-        "assignees": []
-      },
-      {
         "number": 1976,
         "title": "fix(bedrock): guard _chunk_bytes_to_sse against None in stream decoder",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1976",
@@ -2266,17 +2280,17 @@
         "assignees": []
       },
       {
-        "number": 1973,
-        "title": "fix(streaming): return None from parsed_snapshot() for non-JSON text",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1973",
-        "createdAt": "2026-10-05T05:50:50Z",
+        "number": 1989,
+        "title": "Preserve explicit container settings across tool-runner turns",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1989",
+        "createdAt": "2026-10-06T07:38:17Z",
         "daysOpen": 82,
         "labels": [],
         "isDraft": false,
-        "additions": 50,
-        "deletions": 7,
-        "reviewCount": 0,
-        "author": "intertermux-code",
+        "additions": 92,
+        "deletions": 6,
+        "reviewCount": 1,
+        "author": "sylvesterkaczmarek",
         "assignees": []
       },
       {
@@ -2308,6 +2322,34 @@
         "assignees": []
       },
       {
+        "number": 2006,
+        "title": "feat(tools): make SessionToolRunner tool_timeout configurable on EnvironmentWorker (#1948)",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2006",
+        "createdAt": "2026-10-07T01:21:48Z",
+        "daysOpen": 81,
+        "labels": [],
+        "isDraft": false,
+        "additions": 79,
+        "deletions": 2,
+        "reviewCount": 1,
+        "author": "iosayin",
+        "assignees": []
+      },
+      {
+        "number": 2007,
+        "title": "fix(decoders): ensure JSONL decoders close response on parsing or transport errors (#1928)",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2007",
+        "createdAt": "2026-10-07T01:25:18Z",
+        "daysOpen": 81,
+        "labels": [],
+        "isDraft": false,
+        "additions": 97,
+        "deletions": 34,
+        "reviewCount": 1,
+        "author": "iosayin",
+        "assignees": []
+      },
+      {
         "number": 1991,
         "title": "Preserve iterable tool input examples across runner turns",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1991",
@@ -2322,17 +2364,31 @@
         "assignees": []
       },
       {
-        "number": 1989,
-        "title": "Preserve explicit container settings across tool-runner turns",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/1989",
-        "createdAt": "2026-10-06T07:38:17Z",
+        "number": 2008,
+        "title": "fix(credentials): guard os.fchmod on platforms where it is unavailable (#1868)",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2008",
+        "createdAt": "2026-10-07T01:32:18Z",
         "daysOpen": 81,
         "labels": [],
         "isDraft": false,
-        "additions": 92,
-        "deletions": 6,
-        "reviewCount": 1,
-        "author": "sylvesterkaczmarek",
+        "additions": 164,
+        "deletions": 37,
+        "reviewCount": 0,
+        "author": "iosayin",
+        "assignees": []
+      },
+      {
+        "number": 2005,
+        "title": "fix(runners): synchronize concurrent generate_tool_call_response calls (#1994)",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2005",
+        "createdAt": "2026-10-07T01:09:41Z",
+        "daysOpen": 81,
+        "labels": [],
+        "isDraft": false,
+        "additions": 64,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "iosayin",
         "assignees": []
       },
       {
@@ -2420,73 +2476,31 @@
         "assignees": []
       },
       {
-        "number": 2006,
-        "title": "feat(tools): make SessionToolRunner tool_timeout configurable on EnvironmentWorker (#1948)",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2006",
-        "createdAt": "2026-10-07T01:21:48Z",
-        "daysOpen": 80,
-        "labels": [],
-        "isDraft": false,
-        "additions": 79,
-        "deletions": 2,
-        "reviewCount": 1,
-        "author": "iosayin",
-        "assignees": []
-      },
-      {
-        "number": 2007,
-        "title": "fix(decoders): ensure JSONL decoders close response on parsing or transport errors (#1928)",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2007",
-        "createdAt": "2026-10-07T01:25:18Z",
-        "daysOpen": 80,
-        "labels": [],
-        "isDraft": false,
-        "additions": 97,
-        "deletions": 34,
-        "reviewCount": 1,
-        "author": "iosayin",
-        "assignees": []
-      },
-      {
-        "number": 2008,
-        "title": "fix(credentials): guard os.fchmod on platforms where it is unavailable (#1868)",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2008",
-        "createdAt": "2026-10-07T01:32:18Z",
-        "daysOpen": 80,
-        "labels": [],
-        "isDraft": false,
-        "additions": 164,
-        "deletions": 37,
-        "reviewCount": 0,
-        "author": "iosayin",
-        "assignees": []
-      },
-      {
-        "number": 2005,
-        "title": "fix(runners): synchronize concurrent generate_tool_call_response calls (#1994)",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2005",
-        "createdAt": "2026-10-07T01:09:41Z",
-        "daysOpen": 80,
-        "labels": [],
-        "isDraft": false,
-        "additions": 64,
-        "deletions": 3,
-        "reviewCount": 0,
-        "author": "iosayin",
-        "assignees": []
-      },
-      {
         "number": 2010,
         "title": "feat(credentials): add AsyncWorkloadIdentityCredentials for #1901",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2010",
         "createdAt": "2026-10-08T04:18:59Z",
-        "daysOpen": 79,
+        "daysOpen": 80,
         "labels": [],
         "isDraft": false,
         "additions": 728,
         "deletions": 6,
         "reviewCount": 0,
         "author": "sanjibani",
+        "assignees": []
+      },
+      {
+        "number": 2011,
+        "title": "feat: Add/update AGENTS.md for AI agent guidance",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2011",
+        "createdAt": "2026-10-09T05:43:56Z",
+        "daysOpen": 79,
+        "labels": [],
+        "isDraft": false,
+        "additions": 496,
+        "deletions": 353,
+        "reviewCount": 0,
+        "author": "jaykrishna316",
         "assignees": []
       },
       {
@@ -2501,20 +2515,6 @@
         "deletions": 2,
         "reviewCount": 4,
         "author": "Afloat16",
-        "assignees": []
-      },
-      {
-        "number": 2011,
-        "title": "feat: Add/update AGENTS.md for AI agent guidance",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2011",
-        "createdAt": "2026-10-09T05:43:56Z",
-        "daysOpen": 78,
-        "labels": [],
-        "isDraft": false,
-        "additions": 496,
-        "deletions": 353,
-        "reviewCount": 0,
-        "author": "jaykrishna316",
         "assignees": []
       },
       {
@@ -2606,7 +2606,7 @@
         "title": "fix(models): do not cache a discriminator mapping built from unbuilt schemas",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2025",
         "createdAt": "2026-10-18T03:06:42Z",
-        "daysOpen": 69,
+        "daysOpen": 70,
         "labels": [],
         "isDraft": false,
         "additions": 65,
@@ -2620,7 +2620,7 @@
         "title": "fix(bedrock): trim beta names when copying anthropic-beta into the body",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2024",
         "createdAt": "2026-10-18T01:09:20Z",
-        "daysOpen": 69,
+        "daysOpen": 70,
         "labels": [],
         "isDraft": false,
         "additions": 19,
@@ -2648,7 +2648,7 @@
         "title": "chore(tests): clear ambient AWS env vars in the Mantle and AWS client tests",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2030",
         "createdAt": "2026-10-22T03:29:11Z",
-        "daysOpen": 65,
+        "daysOpen": 66,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -2672,6 +2672,20 @@
         "assignees": []
       },
       {
+        "number": 2039,
+        "title": "fix(bedrock/aws/vertex): raise CredentialsError when credentials missing (#2038)",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2039",
+        "createdAt": "2026-10-27T07:19:18Z",
+        "daysOpen": 61,
+        "labels": [],
+        "isDraft": false,
+        "additions": 114,
+        "deletions": 5,
+        "reviewCount": 0,
+        "author": "mangeshraut712",
+        "assignees": []
+      },
+      {
         "number": 2037,
         "title": "fix(streaming): tolerate message_start without usage",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2037",
@@ -2686,25 +2700,11 @@
         "assignees": []
       },
       {
-        "number": 2039,
-        "title": "fix(bedrock/aws/vertex): raise CredentialsError when credentials missing (#2038)",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2039",
-        "createdAt": "2026-10-27T07:19:18Z",
-        "daysOpen": 60,
-        "labels": [],
-        "isDraft": false,
-        "additions": 114,
-        "deletions": 5,
-        "reviewCount": 0,
-        "author": "mangeshraut712",
-        "assignees": []
-      },
-      {
         "number": 2043,
         "title": "fix(vertex): move the region-derived base_url when copy() changes the region",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2043",
         "createdAt": "2026-10-28T01:42:58Z",
-        "daysOpen": 59,
+        "daysOpen": 60,
         "labels": [],
         "isDraft": false,
         "additions": 105,
@@ -2784,6 +2784,20 @@
         "assignees": []
       },
       {
+        "number": 2053,
+        "title": "test(environments): cover non-dict valid JSON secrets in _sessions_token_from_secret",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2053",
+        "createdAt": "2026-11-03T05:21:58Z",
+        "daysOpen": 54,
+        "labels": [],
+        "isDraft": false,
+        "additions": 4,
+        "deletions": 0,
+        "reviewCount": 2,
+        "author": "janmejai2002",
+        "assignees": []
+      },
+      {
         "number": 2052,
         "title": "streaming: optional content-idle timeout that keepalives cannot reset (reference implementation for #2051)",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2052",
@@ -2809,20 +2823,6 @@
         "deletions": 109,
         "reviewCount": 2,
         "author": "agustin18",
-        "assignees": []
-      },
-      {
-        "number": 2053,
-        "title": "test(environments): cover non-dict valid JSON secrets in _sessions_token_from_secret",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2053",
-        "createdAt": "2026-11-03T05:21:58Z",
-        "daysOpen": 53,
-        "labels": [],
-        "isDraft": false,
-        "additions": 4,
-        "deletions": 0,
-        "reviewCount": 2,
-        "author": "janmejai2002",
         "assignees": []
       },
       {
@@ -2868,6 +2868,20 @@
         "assignees": []
       },
       {
+        "number": 2061,
+        "title": "Avoid worker-pool waits for fresh async credential cache hits",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2061",
+        "createdAt": "2026-11-12T03:56:43Z",
+        "daysOpen": 45,
+        "labels": [],
+        "isDraft": false,
+        "additions": 89,
+        "deletions": 3,
+        "reviewCount": 0,
+        "author": "itsrayeedscodespace",
+        "assignees": []
+      },
+      {
         "number": 2060,
         "title": "Avoid quadratic copying when decoding large batch results",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2060",
@@ -2877,20 +2891,6 @@
         "isDraft": false,
         "additions": 25,
         "deletions": 6,
-        "reviewCount": 0,
-        "author": "itsrayeedscodespace",
-        "assignees": []
-      },
-      {
-        "number": 2061,
-        "title": "Avoid worker-pool waits for fresh async credential cache hits",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2061",
-        "createdAt": "2026-11-12T03:56:43Z",
-        "daysOpen": 44,
-        "labels": [],
-        "isDraft": false,
-        "additions": 89,
-        "deletions": 3,
         "reviewCount": 0,
         "author": "itsrayeedscodespace",
         "assignees": []
@@ -2924,6 +2924,20 @@
         "assignees": []
       },
       {
+        "number": 2066,
+        "title": "Support external bearer token callbacks",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2066",
+        "createdAt": "2026-11-15T02:19:49Z",
+        "daysOpen": 42,
+        "labels": [],
+        "isDraft": false,
+        "additions": 176,
+        "deletions": 28,
+        "reviewCount": 1,
+        "author": "naitik-ML-AI",
+        "assignees": []
+      },
+      {
         "number": 2065,
         "title": "fix(parse): handle tuple prefixItems and boolean items in transform_schema",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2065",
@@ -2935,20 +2949,6 @@
         "deletions": 4,
         "reviewCount": 1,
         "author": "xgbtxy",
-        "assignees": []
-      },
-      {
-        "number": 2066,
-        "title": "Support external bearer token callbacks",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2066",
-        "createdAt": "2026-11-15T02:19:49Z",
-        "daysOpen": 41,
-        "labels": [],
-        "isDraft": false,
-        "additions": 176,
-        "deletions": 28,
-        "reviewCount": 1,
-        "author": "naitik-ML-AI",
         "assignees": []
       },
       {
@@ -2984,13 +2984,55 @@
         "title": "fix: make removesuffix backport handle empty suffix",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2077",
         "createdAt": "2026-11-23T07:53:50Z",
-        "daysOpen": 33,
+        "daysOpen": 34,
         "labels": [],
         "isDraft": false,
         "additions": 34,
         "deletions": 1,
         "reviewCount": 0,
         "author": "feiiiiii5",
+        "assignees": []
+      },
+      {
+        "number": 2079,
+        "title": "fix(tools): refuse symlinked file store parents",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2079",
+        "createdAt": "2026-11-25T07:27:25Z",
+        "daysOpen": 32,
+        "labels": [],
+        "isDraft": false,
+        "additions": 77,
+        "deletions": 17,
+        "reviewCount": 0,
+        "author": "caiotheodoro",
+        "assignees": []
+      },
+      {
+        "number": 2083,
+        "title": "fix(tools): preserve skills when directory promotion fails",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2083",
+        "createdAt": "2026-11-26T03:10:41Z",
+        "daysOpen": 31,
+        "labels": [],
+        "isDraft": false,
+        "additions": 98,
+        "deletions": 7,
+        "reviewCount": 0,
+        "author": "Afloat16",
+        "assignees": []
+      },
+      {
+        "number": 2084,
+        "title": "fix(sessions): reject deltas addressed to another event",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2084",
+        "createdAt": "2026-11-26T06:03:26Z",
+        "daysOpen": 31,
+        "labels": [],
+        "isDraft": false,
+        "additions": 25,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "Afloat16",
         "assignees": []
       },
       {
@@ -3008,20 +3050,6 @@
         "assignees": []
       },
       {
-        "number": 2079,
-        "title": "fix(tools): refuse symlinked file store parents",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2079",
-        "createdAt": "2026-11-25T07:27:25Z",
-        "daysOpen": 31,
-        "labels": [],
-        "isDraft": false,
-        "additions": 77,
-        "deletions": 17,
-        "reviewCount": 0,
-        "author": "caiotheodoro",
-        "assignees": []
-      },
-      {
         "number": 2086,
         "title": "fix(threads): preserve iterator-backed message content during replay",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2086",
@@ -3036,20 +3064,6 @@
         "assignees": []
       },
       {
-        "number": 2083,
-        "title": "fix(tools): preserve skills when directory promotion fails",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2083",
-        "createdAt": "2026-11-26T03:10:41Z",
-        "daysOpen": 30,
-        "labels": [],
-        "isDraft": false,
-        "additions": 98,
-        "deletions": 7,
-        "reviewCount": 0,
-        "author": "Afloat16",
-        "assignees": []
-      },
-      {
         "number": 2087,
         "title": "fix(streaming): reject incomplete streams in final message helpers",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2087",
@@ -3061,20 +3075,6 @@
         "deletions": 29,
         "reviewCount": 0,
         "author": "bowenzhu21",
-        "assignees": []
-      },
-      {
-        "number": 2084,
-        "title": "fix(sessions): reject deltas addressed to another event",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2084",
-        "createdAt": "2026-11-26T06:03:26Z",
-        "daysOpen": 30,
-        "labels": [],
-        "isDraft": false,
-        "additions": 25,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "Afloat16",
         "assignees": []
       },
       {
@@ -3120,6 +3120,20 @@
         "assignees": []
       },
       {
+        "number": 2095,
+        "title": "fix(session tools): don't let breaking out of SessionToolRunner cancel the caller",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2095",
+        "createdAt": "2026-12-01T04:20:29Z",
+        "daysOpen": 26,
+        "labels": [],
+        "isDraft": false,
+        "additions": 277,
+        "deletions": 32,
+        "reviewCount": 0,
+        "author": "intertermux-code",
+        "assignees": []
+      },
+      {
         "number": 2100,
         "title": "fix(tools): include pydantic field errors in beta_tool invalid-args message",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2100",
@@ -3134,15 +3148,15 @@
         "assignees": []
       },
       {
-        "number": 2095,
-        "title": "fix(session tools): don't let breaking out of SessionToolRunner cancel the caller",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2095",
-        "createdAt": "2026-12-01T04:20:29Z",
+        "number": 2102,
+        "title": "fix(tools): send the full history on every tool_runner turn by default",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2102",
+        "createdAt": "2026-12-02T04:44:18Z",
         "daysOpen": 25,
         "labels": [],
         "isDraft": false,
-        "additions": 277,
-        "deletions": 32,
+        "additions": 188,
+        "deletions": 120,
         "reviewCount": 0,
         "author": "intertermux-code",
         "assignees": []
@@ -3218,6 +3232,20 @@
         "assignees": []
       },
       {
+        "number": 2115,
+        "title": "fix(bedrock): read anthropic-beta from client default headers",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2115",
+        "createdAt": "2026-12-03T05:41:30Z",
+        "daysOpen": 24,
+        "labels": [],
+        "isDraft": false,
+        "additions": 111,
+        "deletions": 6,
+        "reviewCount": 0,
+        "author": "ansh-rohilla",
+        "assignees": []
+      },
+      {
         "number": 2111,
         "title": "fix(tools): reject an empty old_string in the agent toolset edit tool",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2111",
@@ -3232,17 +3260,17 @@
         "assignees": []
       },
       {
-        "number": 2102,
-        "title": "fix(tools): send the full history on every tool_runner turn by default",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2102",
-        "createdAt": "2026-12-02T04:44:18Z",
-        "daysOpen": 24,
+        "number": 2119,
+        "title": "test(bedrock): preserve custom endpoints when copying across regions",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2119",
+        "createdAt": "2026-12-04T03:16:25Z",
+        "daysOpen": 23,
         "labels": [],
         "isDraft": false,
-        "additions": 188,
-        "deletions": 120,
-        "reviewCount": 0,
-        "author": "intertermux-code",
+        "additions": 3,
+        "deletions": 3,
+        "reviewCount": 2,
+        "author": "Vmnebula",
         "assignees": []
       },
       {
@@ -3257,34 +3285,6 @@
         "deletions": 5,
         "reviewCount": 0,
         "author": "ansh-rohilla",
-        "assignees": []
-      },
-      {
-        "number": 2115,
-        "title": "fix(bedrock): read anthropic-beta from client default headers",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2115",
-        "createdAt": "2026-12-03T05:41:30Z",
-        "daysOpen": 23,
-        "labels": [],
-        "isDraft": false,
-        "additions": 111,
-        "deletions": 6,
-        "reviewCount": 0,
-        "author": "ansh-rohilla",
-        "assignees": []
-      },
-      {
-        "number": 2119,
-        "title": "test(bedrock): preserve custom endpoints when copying across regions",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2119",
-        "createdAt": "2026-12-04T03:16:25Z",
-        "daysOpen": 22,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 3,
-        "reviewCount": 2,
-        "author": "Vmnebula",
         "assignees": []
       },
       {
@@ -3330,6 +3330,34 @@
         "assignees": []
       },
       {
+        "number": 2128,
+        "title": "fix(tools): count newlines once when listing memory str_replace matches",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2128",
+        "createdAt": "2026-12-08T04:45:58Z",
+        "daysOpen": 19,
+        "labels": [],
+        "isDraft": false,
+        "additions": 112,
+        "deletions": 16,
+        "reviewCount": 0,
+        "author": "izakali",
+        "assignees": []
+      },
+      {
+        "number": 2134,
+        "title": "fix(parse): reject UTC offset minutes above 59",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2134",
+        "createdAt": "2026-12-09T06:53:42Z",
+        "daysOpen": 18,
+        "labels": [],
+        "isDraft": false,
+        "additions": 10,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "devloper961-maker",
+        "assignees": []
+      },
+      {
         "number": 2132,
         "title": "fix(client): reject invalid timezone offsets in datetime parsing",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2132",
@@ -3355,34 +3383,6 @@
         "deletions": 4,
         "reviewCount": 0,
         "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 2128,
-        "title": "fix(tools): count newlines once when listing memory str_replace matches",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2128",
-        "createdAt": "2026-12-08T04:45:58Z",
-        "daysOpen": 18,
-        "labels": [],
-        "isDraft": false,
-        "additions": 112,
-        "deletions": 16,
-        "reviewCount": 0,
-        "author": "izakali",
-        "assignees": []
-      },
-      {
-        "number": 2134,
-        "title": "fix(parse): reject UTC offset minutes above 59",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2134",
-        "createdAt": "2026-12-09T06:53:42Z",
-        "daysOpen": 17,
-        "labels": [],
-        "isDraft": false,
-        "additions": 10,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "devloper961-maker",
         "assignees": []
       },
       {
@@ -3484,6 +3484,20 @@
         "assignees": []
       },
       {
+        "number": 2147,
+        "title": "perf(tools): skip lines in bulk before a requested range",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2147",
+        "createdAt": "2026-12-12T02:29:50Z",
+        "daysOpen": 15,
+        "labels": [],
+        "isDraft": false,
+        "additions": 26,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "Arnav66692",
+        "assignees": []
+      },
+      {
         "number": 2145,
         "title": "fix: reject invalid timezone offset minutes",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2145",
@@ -3495,20 +3509,6 @@
         "deletions": 0,
         "reviewCount": 0,
         "author": "viksoljr-wq",
-        "assignees": []
-      },
-      {
-        "number": 2147,
-        "title": "perf(tools): skip lines in bulk before a requested range",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2147",
-        "createdAt": "2026-12-12T02:29:50Z",
-        "daysOpen": 14,
-        "labels": [],
-        "isDraft": false,
-        "additions": 26,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "Arnav66692",
         "assignees": []
       },
       {
@@ -3572,13 +3572,27 @@
         "title": "feat(tools): make per-tool-call timeout configurable via tool_timeout",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2153",
         "createdAt": "2026-12-14T05:40:20Z",
-        "daysOpen": 12,
+        "daysOpen": 13,
         "labels": [],
         "isDraft": false,
         "additions": 54,
         "deletions": 3,
         "reviewCount": 0,
         "author": "okxint",
+        "assignees": []
+      },
+      {
+        "number": 2159,
+        "title": "perf(streaming): avoid O(N^2) bytes concatenation in SSEDecoder._iter_chunks and _aiter_chunks",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2159",
+        "createdAt": "2026-12-16T02:35:14Z",
+        "daysOpen": 11,
+        "labels": [],
+        "isDraft": false,
+        "additions": 154,
+        "deletions": 10,
+        "reviewCount": 0,
+        "author": "jonatasemidio",
         "assignees": []
       },
       {
@@ -3596,6 +3610,20 @@
         "assignees": []
       },
       {
+        "number": 2162,
+        "title": "fix(sessions): ignore late event_delta after final agent.message",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2162",
+        "createdAt": "2026-12-17T05:34:40Z",
+        "daysOpen": 10,
+        "labels": [],
+        "isDraft": false,
+        "additions": 17,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "rioyu123",
+        "assignees": []
+      },
+      {
         "number": 2160,
         "title": "fix(utils): reject timezone offsets with minutes >= 60 in parse_datetime (#2130)",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2160",
@@ -3607,20 +3635,6 @@
         "deletions": 0,
         "reviewCount": 0,
         "author": "ashishdhillon",
-        "assignees": []
-      },
-      {
-        "number": 2159,
-        "title": "perf(streaming): avoid O(N^2) bytes concatenation in SSEDecoder._iter_chunks and _aiter_chunks",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2159",
-        "createdAt": "2026-12-16T02:35:14Z",
-        "daysOpen": 10,
-        "labels": [],
-        "isDraft": false,
-        "additions": 154,
-        "deletions": 10,
-        "reviewCount": 0,
-        "author": "jonatasemidio",
         "assignees": []
       },
       {
@@ -3638,17 +3652,17 @@
         "assignees": []
       },
       {
-        "number": 2162,
-        "title": "fix(sessions): ignore late event_delta after final agent.message",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2162",
-        "createdAt": "2026-12-17T05:34:40Z",
+        "number": 2166,
+        "title": "Close the result stream in the message batch example",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2166",
+        "createdAt": "2026-12-18T06:14:55Z",
         "daysOpen": 9,
         "labels": [],
         "isDraft": false,
-        "additions": 17,
-        "deletions": 1,
+        "additions": 12,
+        "deletions": 11,
         "reviewCount": 0,
-        "author": "rioyu123",
+        "author": "Nsharma335",
         "assignees": []
       },
       {
@@ -3663,20 +3677,6 @@
         "deletions": 22,
         "reviewCount": 0,
         "author": "jeeth-kataria",
-        "assignees": []
-      },
-      {
-        "number": 2166,
-        "title": "Close the result stream in the message batch example",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2166",
-        "createdAt": "2026-12-18T06:14:55Z",
-        "daysOpen": 8,
-        "labels": [],
-        "isDraft": false,
-        "additions": 12,
-        "deletions": 11,
-        "reviewCount": 0,
-        "author": "Nsharma335",
         "assignees": []
       },
       {
@@ -3705,6 +3705,20 @@
         "deletions": 41,
         "reviewCount": 0,
         "author": "hydervali-yalamkur",
+        "assignees": []
+      },
+      {
+        "number": 2175,
+        "title": "perf(streaming): accumulate SSE chunks linearly",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2175",
+        "createdAt": "2026-12-21T07:18:54Z",
+        "daysOpen": 6,
+        "labels": [],
+        "isDraft": false,
+        "additions": 38,
+        "deletions": 14,
+        "reviewCount": 0,
+        "author": "Huligeshdh",
         "assignees": []
       },
       {
@@ -3747,20 +3761,6 @@
         "deletions": 2,
         "reviewCount": 0,
         "author": "stickno",
-        "assignees": []
-      },
-      {
-        "number": 2175,
-        "title": "perf(streaming): accumulate SSE chunks linearly",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2175",
-        "createdAt": "2026-12-21T07:18:54Z",
-        "daysOpen": 5,
-        "labels": [],
-        "isDraft": false,
-        "additions": 38,
-        "deletions": 14,
-        "reviewCount": 0,
-        "author": "Huligeshdh",
         "assignees": []
       },
       {
@@ -4044,6 +4044,20 @@
         "assignees": []
       },
       {
+        "number": 2209,
+        "title": "Support bounded concurrency for async function tool calls",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2209",
+        "createdAt": "2026-12-25T04:03:40Z",
+        "daysOpen": 2,
+        "labels": [],
+        "isDraft": false,
+        "additions": 323,
+        "deletions": 3,
+        "reviewCount": 1,
+        "author": "forsakenhug",
+        "assignees": []
+      },
+      {
         "number": 2208,
         "title": "fix(vertex): resolve the ADC project before building the request URL",
         "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2208",
@@ -4055,20 +4069,6 @@
         "deletions": 0,
         "reviewCount": 0,
         "author": "Anas-Rehman",
-        "assignees": []
-      },
-      {
-        "number": 2209,
-        "title": "Support bounded concurrency for async function tool calls",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/pull/2209",
-        "createdAt": "2026-12-25T04:03:40Z",
-        "daysOpen": 1,
-        "labels": [],
-        "isDraft": false,
-        "additions": 323,
-        "deletions": 3,
-        "reviewCount": 1,
-        "author": "forsakenhug",
         "assignees": []
       },
       {
@@ -4157,8 +4157,8 @@
     "total_known": 589,
     "active_30d": 73,
     "first_time_30d": 61,
-    "retention_rate_pct": 21.9,
-    "churned_30d": 25,
+    "retention_rate_pct": 22.6,
+    "churned_30d": 24,
     "commits_per_week_avg": 41.7,
     "commits_per_week_trend": [
       0,
@@ -4999,9 +4999,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 220293,
-    "last_week": 47130557,
-    "last_month": 219856284,
-    "total": 1982762439
+    "daily": 1630645,
+    "last_week": 48540909,
+    "last_month": 221266636,
+    "total": 1984172791
   }
 }
