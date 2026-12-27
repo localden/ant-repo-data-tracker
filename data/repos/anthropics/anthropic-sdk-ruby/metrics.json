@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T07:59:32.841Z",
+  "timestamp": "2026-12-27T15:01:29.415Z",
   "repository": {
     "stars": 384,
     "forks": 86
@@ -114,7 +114,7 @@
         "title": "fix(files): infer document upload content types",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/198",
         "createdAt": "2026-05-30T09:20:46Z",
-        "daysOpen": 210,
+        "daysOpen": 211,
         "labels": [],
         "isDraft": false,
         "additions": 37,
@@ -128,7 +128,7 @@
         "title": "fix(packaging): add gem changelog URI",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/239",
         "createdAt": "2026-09-23T12:28:44Z",
-        "daysOpen": 94,
+        "daysOpen": 95,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -264,25 +264,11 @@
         "assignees": []
       },
       {
-        "number": 287,
-        "title": "M3: Cross-Origin Redirect Leakage of `x-amz-security-token`, `anthropic-workspace-id`, `307`/`308` Bodies & Non-HTTP Scheme Pool Pollution [CVSS 4.0: 8.9 (High)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/287",
-        "createdAt": "2026-12-23T22:00:06Z",
-        "daysOpen": 3,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
         "number": 285,
         "title": "M2: Multipart MIME Header CRLF Injection via Unsanitized `FilePart#content_type` (`Anthropic::Mcp.resource_to_files`) & Unescaped Field `key` [CVSS 4.0: 5.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/285",
         "createdAt": "2026-12-23T08:46:05Z",
-        "daysOpen": 3,
+        "daysOpen": 4,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -296,7 +282,7 @@
         "title": "M1: Unported DNS-Label Validation Enables URL Authority Injection via `region` / `aws_region` in `Vertex::Client`, `AWS::Client`, `Bedrock::MantleClient`, and `Bedrock::Client` [CVSS 4.0: 7.1 (High)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/284",
         "createdAt": "2026-12-23T08:45:59Z",
-        "daysOpen": 3,
+        "daysOpen": 4,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -310,7 +296,7 @@
         "title": "L2: Missing `#inspect` Credential Redaction on `AccessToken`, `StaticToken`, and `TokenCache` Exposed on `Anthropic::Client` [CVSS 4.0: 2.0 (Low)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/283",
         "createdAt": "2026-12-23T08:45:53Z",
-        "daysOpen": 3,
+        "daysOpen": 4,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -324,6 +310,20 @@
         "title": "L1: `WorkloadIdentity` Token-Endpoint Unbounded Response Read (`chunks.to_a.join`) and Uncapped / Unescaped Error Output [CVSS 4.0: 6.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/282",
         "createdAt": "2026-12-23T08:45:48Z",
+        "daysOpen": 4,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 287,
+        "title": "M3: Cross-Origin Redirect Leakage of `x-amz-security-token`, `anthropic-workspace-id`, `307`/`308` Bodies & Non-HTTP Scheme Pool Pollution [CVSS 4.0: 8.9 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/287",
+        "createdAt": "2026-12-23T22:00:06Z",
         "daysOpen": 3,
         "labels": [],
         "isDraft": false,
@@ -352,7 +352,7 @@
         "title": "L4: Missing `#inspect` Redaction on Public `Anthropic::APIRequest` and `Anthropic::APIResponse` Exposes Auth Headers, Request/Response Secrets, and `Set-Cookie` [CVSS 4.0: 2.0 (Low)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/289",
         "createdAt": "2026-12-25T12:34:04Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -366,7 +366,7 @@
         "title": "L3: Empty HMAC-SHA256 Signing Key Accepted via `\"\"` and `\"whsec_\"` in `Webhooks#unwrap` [CVSS 4.0: 6.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/288",
         "createdAt": "2026-12-25T12:33:57Z",
-        "daysOpen": 1,
+        "daysOpen": 2,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -415,12 +415,12 @@
       32,
       71,
       48,
-      53,
-      22,
+      54,
+      21,
       62,
       93,
-      75,
-      21
+      76,
+      20
     ],
     "allContributors": [
       "0xsarawut",
@@ -644,9 +644,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 5730,
-    "total": 5834511,
-    "last_week": 159847,
-    "last_month": 737111
+    "daily": 9231,
+    "total": 5838012,
+    "last_week": 163348,
+    "last_month": 740612
   }
 }
