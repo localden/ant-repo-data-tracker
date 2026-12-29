@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T14:13:26.562Z",
+  "timestamp": "2026-12-29T22:00:38.897Z",
   "repository": {
     "stars": 208,
     "forks": 66
@@ -63,10 +63,10 @@
     "open_count": 17,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 2,
+    "merged_90d": 1,
     "opened_7d": 7,
     "opened_30d": 9,
-    "opened_90d": 27,
+    "opened_90d": 26,
     "closed_not_merged_90d": 11,
     "draft_count": 0,
     "assigned_count": 0,
@@ -108,13 +108,27 @@
         "title": "fix(client): serialize list query params with empty brackets",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/69",
         "createdAt": "2026-08-17T18:24:50Z",
-        "daysOpen": 133,
+        "daysOpen": 134,
         "labels": [],
         "isDraft": false,
         "additions": 161,
         "deletions": 5,
         "reviewCount": 2,
         "author": "pravinireri",
+        "assignees": []
+      },
+      {
+        "number": 88,
+        "title": "Count Unicode characters in structured-output length checks",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
+        "createdAt": "2026-10-04T20:19:38Z",
+        "daysOpen": 86,
+        "labels": [],
+        "isDraft": false,
+        "additions": 113,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "sylvesterkaczmarek",
         "assignees": []
       },
       {
@@ -127,20 +141,6 @@
         "isDraft": false,
         "additions": 83,
         "deletions": 6,
-        "reviewCount": 0,
-        "author": "sylvesterkaczmarek",
-        "assignees": []
-      },
-      {
-        "number": 88,
-        "title": "Count Unicode characters in structured-output length checks",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
-        "createdAt": "2026-10-04T20:19:38Z",
-        "daysOpen": 85,
-        "labels": [],
-        "isDraft": false,
-        "additions": 113,
-        "deletions": 4,
         "reviewCount": 0,
         "author": "sylvesterkaczmarek",
         "assignees": []
@@ -164,7 +164,7 @@
         "title": "perf(client): build services on first access instead of in the constructor",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/111",
         "createdAt": "2026-11-03T17:08:26Z",
-        "daysOpen": 55,
+        "daysOpen": 56,
         "labels": [],
         "isDraft": false,
         "additions": 89,
@@ -206,13 +206,27 @@
         "title": "fix(examples): mount files at absolute paths and open streams first",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/116",
         "createdAt": "2026-12-21T17:43:02Z",
-        "daysOpen": 7,
+        "daysOpen": 8,
         "labels": [],
         "isDraft": false,
         "additions": 21,
         "deletions": 26,
         "reviewCount": 0,
         "author": "efekamak",
+        "assignees": []
+      },
+      {
+        "number": 121,
+        "title": "L2: Unclosed Redirect Response Body Stream and Cross-Origin `HTTPS`→`HTTPS` `307`/`308` Body / `anthropic-workspace-id` Forwarding [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/121",
+        "createdAt": "2026-12-23T21:59:44Z",
+        "daysOpen": 6,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
         "assignees": []
       },
       {
@@ -272,20 +286,6 @@
         "assignees": []
       },
       {
-        "number": 121,
-        "title": "L2: Unclosed Redirect Response Body Stream and Cross-Origin `HTTPS`→`HTTPS` `307`/`308` Body / `anthropic-workspace-id` Forwarding [CVSS 4.0: 6.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/121",
-        "createdAt": "2026-12-23T21:59:44Z",
-        "daysOpen": 5,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
         "number": 123,
         "title": "L4: `WebhooksService::unwrap()` Accepts `\"whsec_\"` 0-Byte HMAC Key (on `standard-webhooks < 1.3.0`) and Leaks Uncaught `\\TypeError` / `EmptyWebhookSecretException` Outside `@throws WebhookException` [CVSS 4.0: 6.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/123",
@@ -315,10 +315,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 193.5,
-      "median_hours": 0.1,
-      "p90_hours": 556.3,
-      "p95_hours": 701.6
+      "avg_hours": 241.8,
+      "median_hours": 60.2,
+      "p90_hours": 628.9,
+      "p95_hours": 737.9
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -331,7 +331,7 @@
       "median_hours": 0.1
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 84.6,
+    "rejection_rate_pct": 91.7,
     "avg_reviews_per_pr": 1,
     "by_size": {
       "small": 13,
@@ -349,16 +349,16 @@
     "commits_per_week_trend": [
       0,
       0,
-      26,
-      42,
-      79,
+      28,
       44,
-      49,
-      21,
+      80,
+      44,
+      52,
+      20,
+      72,
+      91,
       69,
-      92,
-      75,
-      3
+      0
     ],
     "allContributors": [
       "808MiLkMaN",
@@ -423,68 +423,28 @@
     "by_file": [
       {
         "path": ".release-please-manifest.json",
-        "pr_count": 2,
-        "total_changes": 4
+        "pr_count": 1,
+        "total_changes": 2
       },
       {
         "path": ".stats.yml",
-        "pr_count": 2,
-        "total_changes": 4
+        "pr_count": 1,
+        "total_changes": 2
       },
       {
         "path": "CHANGELOG.md",
-        "pr_count": 2,
-        "total_changes": 48
+        "pr_count": 1,
+        "total_changes": 15
       },
       {
         "path": "README.md",
-        "pr_count": 2,
-        "total_changes": 4
+        "pr_count": 1,
+        "total_changes": 2
       },
       {
         "path": "scripts/mock-spec.json.gz",
-        "pr_count": 2,
+        "pr_count": 1,
         "total_changes": 0
-      },
-      {
-        "path": "src/Beta/AnthropicBeta.php",
-        "pr_count": 2,
-        "total_changes": 4
-      },
-      {
-        "path": "src/Beta/Organization/SpendLimits/SpendLimit.php",
-        "pr_count": 2,
-        "total_changes": 269
-      },
-      {
-        "path": "src/ServiceContracts/Beta/Organization/SpendLimitsContract.php",
-        "pr_count": 2,
-        "total_changes": 88
-      },
-      {
-        "path": "src/ServiceContracts/Beta/Organization/SpendLimitsRawContract.php",
-        "pr_count": 2,
-        "total_changes": 80
-      },
-      {
-        "path": "src/Services/Beta/Organization/SpendLimitsRawService.php",
-        "pr_count": 2,
-        "total_changes": 186
-      },
-      {
-        "path": "src/Services/Beta/Organization/SpendLimitsService.php",
-        "pr_count": 2,
-        "total_changes": 179
-      },
-      {
-        "path": "src/Version.php",
-        "pr_count": 2,
-        "total_changes": 4
-      },
-      {
-        "path": "tests/Services/Beta/Organization/SpendLimitsTest.php",
-        "pr_count": 2,
-        "total_changes": 93
       },
       {
         "path": "src/Beta/Agents/AgentCreateParams/Tool.php",
@@ -507,6 +467,11 @@
         "total_changes": 4
       },
       {
+        "path": "src/Beta/AnthropicBeta.php",
+        "pr_count": 1,
+        "total_changes": 2
+      },
+      {
         "path": "src/Beta/Deployments/BetaManagedAgentsDeploymentInitialEventParams.php",
         "pr_count": 1,
         "total_changes": 1
@@ -520,56 +485,91 @@
         "path": "src/Beta/Messages/BetaContentBlockParam.php",
         "pr_count": 1,
         "total_changes": 5
+      },
+      {
+        "path": "src/Beta/Messages/BetaContextManagementConfig/Edit.php",
+        "pr_count": 1,
+        "total_changes": 2
+      },
+      {
+        "path": "src/Beta/Messages/BetaFallbackParam/Thinking.php",
+        "pr_count": 1,
+        "total_changes": 1
+      },
+      {
+        "path": "src/Beta/Messages/BetaThinkingConfigParam.php",
+        "pr_count": 1,
+        "total_changes": 1
+      },
+      {
+        "path": "src/Beta/Messages/BetaToolResultBlockParam/Content/Content.php",
+        "pr_count": 1,
+        "total_changes": 2
+      },
+      {
+        "path": "src/Beta/Organization/SpendLimits/SpendLimit.php",
+        "pr_count": 1,
+        "total_changes": 22
+      },
+      {
+        "path": "src/Beta/Organization/SpendLimits/SpendLimitListParams.php",
+        "pr_count": 1,
+        "total_changes": 142
+      },
+      {
+        "path": "src/Beta/Organization/SpendLimits/SpendLimitListParams/ScopeType.php",
+        "pr_count": 1,
+        "total_changes": 20
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 2,
+        "pr_count": 1,
         "file_count": 4
       },
       {
         "path": "scripts/",
-        "pr_count": 2,
+        "pr_count": 1,
         "file_count": 1
-      },
-      {
-        "path": "src/Beta/",
-        "pr_count": 2,
-        "file_count": 1
-      },
-      {
-        "path": "src/Beta/Organization/SpendLimits/",
-        "pr_count": 2,
-        "file_count": 14
-      },
-      {
-        "path": "src/Beta/Sessions/Events/",
-        "pr_count": 2,
-        "file_count": 12
-      },
-      {
-        "path": "src/ServiceContracts/Beta/Organization/",
-        "pr_count": 2,
-        "file_count": 12
-      },
-      {
-        "path": "src/Services/Beta/Organization/",
-        "pr_count": 2,
-        "file_count": 12
-      },
-      {
-        "path": "src/",
-        "pr_count": 2,
-        "file_count": 4
-      },
-      {
-        "path": "tests/Services/Beta/Organization/",
-        "pr_count": 2,
-        "file_count": 5
       },
       {
         "path": "src/Beta/Agents/AgentCreateParams/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "src/Beta/Agents/AgentUpdateParams/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "src/Beta/Agents/",
+        "pr_count": 1,
+        "file_count": 2
+      },
+      {
+        "path": "src/Beta/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "src/Beta/Deployments/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "src/Beta/Messages/BetaCompactionBlockParam/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "src/Beta/Messages/",
+        "pr_count": 1,
+        "file_count": 2
+      },
+      {
+        "path": "src/Beta/Messages/BetaContextManagementConfig/",
         "pr_count": 1,
         "file_count": 1
       }
@@ -577,9 +577,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 132016,
-    "total": 9401437,
-    "last_week": 838106,
-    "last_month": 3433040
+    "daily": 144414,
+    "total": 9458836,
+    "last_week": 850504,
+    "last_month": 3445438
   }
 }
