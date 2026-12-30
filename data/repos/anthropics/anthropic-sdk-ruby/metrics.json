@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T11:28:18.217Z",
+  "timestamp": "2026-12-30T23:27:52.199Z",
   "repository": {
     "stars": 384,
     "forks": 86
@@ -24,7 +24,7 @@
         "title": "Unsupported document file format",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/128",
         "createdAt": "2025-09-08T15:45:16Z",
-        "daysOpen": 477,
+        "daysOpen": 478,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -34,7 +34,7 @@
         "title": "Add changelog uri to gemspec",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/237",
         "createdAt": "2026-09-19T17:31:39Z",
-        "daysOpen": 101,
+        "daysOpen": 102,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -44,7 +44,7 @@
         "title": "require \"anthropic\" adds 53 MB per process; 43% of its allocations are Sorbet bookkeeping that runs without sorbet-runtime",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/issues/270",
         "createdAt": "2026-10-22T16:30:48Z",
-        "daysOpen": 68,
+        "daysOpen": 69,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -84,7 +84,7 @@
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 1,
-    "opened_7d": 4,
+    "opened_7d": 2,
     "opened_30d": 10,
     "opened_90d": 30,
     "closed_not_merged_90d": 12,
@@ -92,7 +92,7 @@
     "assigned_count": 0,
     "unassigned_count": 20,
     "unassigned_24h": 20,
-    "unassigned_7d": 16,
+    "unassigned_7d": 18,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -128,7 +128,7 @@
         "title": "fix(packaging): add gem changelog URI",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/239",
         "createdAt": "2026-09-23T12:28:44Z",
-        "daysOpen": 97,
+        "daysOpen": 98,
         "labels": [],
         "isDraft": false,
         "additions": 16,
@@ -142,7 +142,7 @@
         "title": "fix(schema): escape nested definition references as JSON Pointer tokens",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/244",
         "createdAt": "2026-10-03T19:47:53Z",
-        "daysOpen": 87,
+        "daysOpen": 88,
         "labels": [],
         "isDraft": false,
         "additions": 167,
@@ -156,7 +156,7 @@
         "title": "fix(schema): keep field metadata local to each reference",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/252",
         "createdAt": "2026-10-04T21:19:14Z",
-        "daysOpen": 86,
+        "daysOpen": 87,
         "labels": [],
         "isDraft": false,
         "additions": 104,
@@ -170,7 +170,7 @@
         "title": "perf(client): defer Sorbet alias registration to cut require \"anthropic\" allocations by 43.6%",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/272",
         "createdAt": "2026-11-05T17:46:28Z",
-        "daysOpen": 54,
+        "daysOpen": 55,
         "labels": [],
         "isDraft": false,
         "additions": 264,
@@ -184,7 +184,7 @@
         "title": "fix(client): infer an uploaded file's Content-Type from its extension",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/273",
         "createdAt": "2026-11-05T21:08:09Z",
-        "daysOpen": 54,
+        "daysOpen": 55,
         "labels": [],
         "isDraft": false,
         "additions": 87,
@@ -254,13 +254,41 @@
         "title": "fix(examples): mount files at absolute paths and open streams first",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/281",
         "createdAt": "2026-12-21T17:43:00Z",
-        "daysOpen": 8,
+        "daysOpen": 9,
         "labels": [],
         "isDraft": false,
         "additions": 12,
         "deletions": 16,
         "reviewCount": 0,
         "author": "efekamak",
+        "assignees": []
+      },
+      {
+        "number": 286,
+        "title": "fix(streaming): preserve the last message delta when an auto-resume stream drops",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/286",
+        "createdAt": "2026-12-23T16:17:05Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 32,
+        "deletions": 4,
+        "reviewCount": 0,
+        "author": "Linxiushen",
+        "assignees": []
+      },
+      {
+        "number": 287,
+        "title": "M3: Cross-Origin Redirect Leakage of `x-amz-security-token`, `anthropic-workspace-id`, `307`/`308` Bodies & Non-HTTP Scheme Pool Pollution [CVSS 4.0: 8.9 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/287",
+        "createdAt": "2026-12-23T22:00:06Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
         "assignees": []
       },
       {
@@ -320,39 +348,11 @@
         "assignees": []
       },
       {
-        "number": 286,
-        "title": "fix(streaming): preserve the last message delta when an auto-resume stream drops",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/286",
-        "createdAt": "2026-12-23T16:17:05Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 32,
-        "deletions": 4,
-        "reviewCount": 0,
-        "author": "Linxiushen",
-        "assignees": []
-      },
-      {
-        "number": 287,
-        "title": "M3: Cross-Origin Redirect Leakage of `x-amz-security-token`, `anthropic-workspace-id`, `307`/`308` Bodies & Non-HTTP Scheme Pool Pollution [CVSS 4.0: 8.9 (High)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/287",
-        "createdAt": "2026-12-23T22:00:06Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
         "number": 289,
         "title": "L4: Missing `#inspect` Redaction on Public `Anthropic::APIRequest` and `Anthropic::APIResponse` Exposes Auth Headers, Request/Response Secrets, and `Set-Cookie` [CVSS 4.0: 2.0 (Low)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/289",
         "createdAt": "2026-12-25T12:34:04Z",
-        "daysOpen": 4,
+        "daysOpen": 5,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -366,7 +366,7 @@
         "title": "L3: Empty HMAC-SHA256 Signing Key Accepted via `\"\"` and `\"whsec_\"` in `Webhooks#unwrap` [CVSS 4.0: 6.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/288",
         "createdAt": "2026-12-25T12:33:57Z",
-        "daysOpen": 4,
+        "daysOpen": 5,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -411,15 +411,15 @@
     "commits_per_week_trend": [
       0,
       0,
-      33,
-      50,
-      71,
+      36,
+      62,
+      56,
       49,
       46,
-      24,
-      77,
+      30,
       87,
-      63,
+      89,
+      45,
       0
     ],
     "allContributors": [
@@ -644,9 +644,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 11800,
-    "total": 5908044,
-    "last_week": 134678,
-    "last_month": 773771
+    "daily": 27173,
+    "total": 5923417,
+    "last_week": 150051,
+    "last_month": 789144
   }
 }
