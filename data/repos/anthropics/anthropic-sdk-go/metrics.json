@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T21:59:22.976Z",
+  "timestamp": "2026-12-30T02:24:24.121Z",
   "repository": {
     "stars": 1285,
     "forks": 238
@@ -86,7 +86,7 @@
         "title": "Concurrent first marshal of a param type panics when one caller is inside a testing/synctest bubble",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/478",
         "createdAt": "2026-10-10T01:12:51Z",
-        "daysOpen": 80,
+        "daysOpen": 81,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -207,16 +207,16 @@
     "open_count": 62,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 2,
-    "opened_7d": 19,
+    "merged_90d": 1,
+    "opened_7d": 12,
     "opened_30d": 34,
-    "opened_90d": 57,
+    "opened_90d": 56,
     "closed_not_merged_90d": 21,
     "draft_count": 1,
     "assigned_count": 0,
     "unassigned_count": 62,
     "unassigned_24h": 57,
-    "unassigned_7d": 43,
+    "unassigned_7d": 50,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -224,7 +224,7 @@
         "title": "Fix JSON marshaling for custom content citations",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/225",
         "createdAt": "2025-08-21T22:00:17Z",
-        "daysOpen": 494,
+        "daysOpen": 495,
         "labels": [],
         "isDraft": false,
         "additions": 413,
@@ -378,7 +378,7 @@
         "title": "perf(json): encode nested param marshalers directly into a shared buffer",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/373",
         "createdAt": "2026-06-19T23:25:03Z",
-        "daysOpen": 192,
+        "daysOpen": 193,
         "labels": [],
         "isDraft": false,
         "additions": 473,
@@ -742,7 +742,7 @@
         "title": "Close managed agent event streams when the examples return",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/502",
         "createdAt": "2026-12-10T23:00:17Z",
-        "daysOpen": 18,
+        "daysOpen": 19,
         "labels": [],
         "isDraft": false,
         "additions": 4,
@@ -756,7 +756,7 @@
         "title": "fix(examples): keep Markdown fences from cutting off message output",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/503",
         "createdAt": "2026-12-11T22:47:00Z",
-        "daysOpen": 17,
+        "daysOpen": 18,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -780,6 +780,48 @@
         "assignees": []
       },
       {
+        "number": 510,
+        "title": "feat(environments): support explicit client authentication",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/510",
+        "createdAt": "2026-12-19T00:39:42Z",
+        "daysOpen": 11,
+        "labels": [],
+        "isDraft": false,
+        "additions": 287,
+        "deletions": 30,
+        "reviewCount": 0,
+        "author": "mhmtkcn",
+        "assignees": []
+      },
+      {
+        "number": 509,
+        "title": "fix(bedrock): honor AWS-configured HTTP client",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/509",
+        "createdAt": "2026-12-19T00:28:16Z",
+        "daysOpen": 11,
+        "labels": [],
+        "isDraft": false,
+        "additions": 106,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "mhmtkcn",
+        "assignees": []
+      },
+      {
+        "number": 508,
+        "title": "fix(config): hold a lock around credentials writes and removals",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/508",
+        "createdAt": "2026-12-18T23:18:26Z",
+        "daysOpen": 11,
+        "labels": [],
+        "isDraft": false,
+        "additions": 281,
+        "deletions": 11,
+        "reviewCount": 0,
+        "author": "devsoniclk",
+        "assignees": []
+      },
+      {
         "number": 507,
         "title": "fix(otel): copy span strings so queued spans don't pin bodies",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/507",
@@ -794,45 +836,101 @@
         "assignees": []
       },
       {
-        "number": 510,
-        "title": "feat(environments): support explicit client authentication",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/510",
-        "createdAt": "2026-12-19T00:39:42Z",
-        "daysOpen": 10,
+        "number": 517,
+        "title": "M3: Incomplete Environment Scrubbing in `agenttoolset` Bash Subprocess Leaks Cloud Credentials (`AWS_BEARER_TOKEN_BEDROCK`, AWS/GCP/Azure Secrets) [CVSS 4.0: 7.0 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/517",
+        "createdAt": "2026-12-23T01:00:47Z",
+        "daysOpen": 7,
         "labels": [],
         "isDraft": false,
-        "additions": 287,
-        "deletions": 30,
-        "reviewCount": 0,
-        "author": "mhmtkcn",
-        "assignees": []
-      },
-      {
-        "number": 509,
-        "title": "fix(bedrock): honor AWS-configured HTTP client",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/509",
-        "createdAt": "2026-12-19T00:28:16Z",
-        "daysOpen": 10,
-        "labels": [],
-        "isDraft": false,
-        "additions": 106,
+        "additions": 3,
         "deletions": 0,
         "reviewCount": 0,
-        "author": "mhmtkcn",
+        "author": "ThatRetiredDude",
         "assignees": []
       },
       {
-        "number": 508,
-        "title": "fix(config): hold a lock around credentials writes and removals",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/508",
-        "createdAt": "2026-12-18T23:18:26Z",
-        "daysOpen": 10,
+        "number": 516,
+        "title": "M2: Multipart MIME Part Header / CRLF Injection in `apiform` Reachable from Untrusted MCP Servers via `mcp.ResourceToFile` [CVSS 4.0: 5.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/516",
+        "createdAt": "2026-12-23T01:00:41Z",
+        "daysOpen": 7,
         "labels": [],
         "isDraft": false,
-        "additions": 281,
-        "deletions": 11,
+        "additions": 3,
+        "deletions": 0,
         "reviewCount": 0,
-        "author": "devsoniclk",
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 515,
+        "title": "M1: Unvalidated `Region` / `Resource` Hostname Interpolation Across Five Go Cloud Clients (SSRF & Credential Exfiltration) [CVSS 4.0: 7.1 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/515",
+        "createdAt": "2026-12-23T01:00:35Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 514,
+        "title": "L2: `OAuthTokenError.Error()` Bypasses `RedactOAuthErrorBody` Length Cap & Control-Character Escaping [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/514",
+        "createdAt": "2026-12-23T01:00:28Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 513,
+        "title": "L1: Unbounded `io.ReadAll` Skill Archive Pre-Buffering Before `skillMaxBytes` Enforcement [CVSS 4.0: 2.3 (Low)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/513",
+        "createdAt": "2026-12-23T01:00:23Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 512,
+        "title": "H2: Redirect Credential Leakage: Vertex `oauth2.Transport` Re-Attaches GCP Bearer Token Cross-Origin, Go `net/http` Leaks `Authorization` on HTTPS→HTTP Downgrade, and Custom Auth Headers Leak Cross-Origin [CVSS 4.0: 9.0 (Critical)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/512",
+        "createdAt": "2026-12-23T01:00:17Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 511,
+        "title": "H1: Path Traversal, `AllowedRoots` Confinement Escape & `Dispose()` Workdir Deletion in `SessionMemoryStores.storeRoot` [CVSS 4.0: 8.5 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/511",
+        "createdAt": "2026-12-23T01:00:11Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
         "assignees": []
       },
       {
@@ -864,94 +962,10 @@
         "assignees": []
       },
       {
-        "number": 517,
-        "title": "M3: Incomplete Environment Scrubbing in `agenttoolset` Bash Subprocess Leaks Cloud Credentials (`AWS_BEARER_TOKEN_BEDROCK`, AWS/GCP/Azure Secrets) [CVSS 4.0: 7.0 (High)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/517",
-        "createdAt": "2026-12-23T01:00:47Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 516,
-        "title": "M2: Multipart MIME Part Header / CRLF Injection in `apiform` Reachable from Untrusted MCP Servers via `mcp.ResourceToFile` [CVSS 4.0: 5.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/516",
-        "createdAt": "2026-12-23T01:00:41Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 515,
-        "title": "M1: Unvalidated `Region` / `Resource` Hostname Interpolation Across Five Go Cloud Clients (SSRF & Credential Exfiltration) [CVSS 4.0: 7.1 (High)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/515",
-        "createdAt": "2026-12-23T01:00:35Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 514,
-        "title": "L2: `OAuthTokenError.Error()` Bypasses `RedactOAuthErrorBody` Length Cap & Control-Character Escaping [CVSS 4.0: 6.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/514",
-        "createdAt": "2026-12-23T01:00:28Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 513,
-        "title": "L1: Unbounded `io.ReadAll` Skill Archive Pre-Buffering Before `skillMaxBytes` Enforcement [CVSS 4.0: 2.3 (Low)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/513",
-        "createdAt": "2026-12-23T01:00:23Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 512,
-        "title": "H2: Redirect Credential Leakage: Vertex `oauth2.Transport` Re-Attaches GCP Bearer Token Cross-Origin, Go `net/http` Leaks `Authorization` on HTTPS→HTTP Downgrade, and Custom Auth Headers Leak Cross-Origin [CVSS 4.0: 9.0 (Critical)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/512",
-        "createdAt": "2026-12-23T01:00:17Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 511,
-        "title": "H1: Path Traversal, `AllowedRoots` Confinement Escape & `Dispose()` Workdir Deletion in `SessionMemoryStores.storeRoot` [CVSS 4.0: 8.5 (High)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/511",
-        "createdAt": "2026-12-23T01:00:11Z",
+        "number": 520,
+        "title": "L3: Empty HMAC Key Accepted via `\"whsec_\"` Prefix in `BetaWebhookService.Unwrap()` [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/520",
+        "createdAt": "2026-12-23T21:59:30Z",
         "daysOpen": 6,
         "labels": [],
         "isDraft": false,
@@ -987,20 +1001,6 @@
         "deletions": 1,
         "reviewCount": 0,
         "author": "mangeshraut712",
-        "assignees": []
-      },
-      {
-        "number": 520,
-        "title": "L3: Empty HMAC Key Accepted via `\"whsec_\"` Prefix in `BetaWebhookService.Unwrap()` [CVSS 4.0: 6.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/520",
-        "createdAt": "2026-12-23T21:59:30Z",
-        "daysOpen": 5,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
         "assignees": []
       },
       {
@@ -1089,10 +1089,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 200.4,
-      "median_hours": 25.6,
-      "p90_hours": 268.5,
-      "p95_hours": 836.2
+      "avg_hours": 214.7,
+      "median_hours": 26.3,
+      "p90_hours": 275.8,
+      "p95_hours": 925.9
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -1105,7 +1105,7 @@
       "median_hours": 0.1
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 91.3,
+    "rejection_rate_pct": 95.5,
     "avg_reviews_per_pr": 1,
     "by_size": {
       "small": 36,
@@ -1124,14 +1124,14 @@
       0,
       0,
       0,
+      37,
+      84,
+      48,
+      48,
       30,
-      87,
-      50,
-      47,
-      27,
-      82,
-      95,
-      82,
+      81,
+      98,
+      74,
       0
     ],
     "allContributors": [
@@ -1321,53 +1321,13 @@
     "by_file": [
       {
         "path": ".release-please-manifest.json",
-        "pr_count": 2,
-        "total_changes": 4
+        "pr_count": 1,
+        "total_changes": 2
       },
       {
         "path": "CHANGELOG.md",
-        "pr_count": 2,
-        "total_changes": 67
-      },
-      {
-        "path": "README.md",
-        "pr_count": 2,
-        "total_changes": 4
-      },
-      {
-        "path": "api.md",
-        "pr_count": 2,
-        "total_changes": 248
-      },
-      {
-        "path": "betaagent.go",
-        "pr_count": 2,
-        "total_changes": 806
-      },
-      {
-        "path": "betaorganizationspendlimit.go",
-        "pr_count": 2,
-        "total_changes": 106
-      },
-      {
-        "path": "betaorganizationspendlimit_test.go",
-        "pr_count": 2,
-        "total_changes": 28
-      },
-      {
-        "path": "internal/version.go",
-        "pr_count": 2,
-        "total_changes": 4
-      },
-      {
-        "path": "message.go",
-        "pr_count": 2,
-        "total_changes": 4108
-      },
-      {
-        "path": "scripts/mock-spec.json.gz",
-        "pr_count": 2,
-        "total_changes": 0
+        "pr_count": 1,
+        "total_changes": 54
       },
       {
         "path": "CONTRIBUTING.md",
@@ -1375,9 +1335,24 @@
         "total_changes": 2
       },
       {
+        "path": "README.md",
+        "pr_count": 1,
+        "total_changes": 2
+      },
+      {
         "path": "REVIEW.md",
         "pr_count": 1,
         "total_changes": 24
+      },
+      {
+        "path": "api.md",
+        "pr_count": 1,
+        "total_changes": 247
+      },
+      {
+        "path": "betaagent.go",
+        "pr_count": 1,
+        "total_changes": 796
       },
       {
         "path": "betaagent_test.go",
@@ -1418,23 +1393,38 @@
         "path": "betadream.go",
         "pr_count": 1,
         "total_changes": 62
+      },
+      {
+        "path": "betaenvironment.go",
+        "pr_count": 1,
+        "total_changes": 75
+      },
+      {
+        "path": "betaenvironmentwork.go",
+        "pr_count": 1,
+        "total_changes": 105
+      },
+      {
+        "path": "betaenvironmentwork_test.go",
+        "pr_count": 1,
+        "total_changes": 2
+      },
+      {
+        "path": "betafile.go",
+        "pr_count": 1,
+        "total_changes": 62
+      },
+      {
+        "path": "betamemorystore.go",
+        "pr_count": 1,
+        "total_changes": 75
       }
     ],
     "by_directory": [
       {
         "path": "/",
-        "pr_count": 2,
-        "file_count": 111
-      },
-      {
-        "path": "internal/",
-        "pr_count": 2,
-        "file_count": 1
-      },
-      {
-        "path": "scripts/",
-        "pr_count": 2,
-        "file_count": 1
+        "pr_count": 1,
+        "file_count": 109
       },
       {
         "path": "config/",
@@ -1470,6 +1460,16 @@
         "path": "internal/requestconfig/",
         "pr_count": 1,
         "file_count": 2
+      },
+      {
+        "path": "internal/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "lib/environments/",
+        "pr_count": 1,
+        "file_count": 3
       }
     ],
     "top_n": 20

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T22:00:38.897Z",
+  "timestamp": "2026-12-30T02:25:24.791Z",
   "repository": {
     "stars": 208,
     "forks": 66
@@ -63,10 +63,10 @@
     "open_count": 17,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 1,
+    "merged_90d": 0,
     "opened_7d": 7,
     "opened_30d": 9,
-    "opened_90d": 26,
+    "opened_90d": 25,
     "closed_not_merged_90d": 11,
     "draft_count": 0,
     "assigned_count": 0,
@@ -150,7 +150,7 @@
         "title": "Hydrate PHPDoc-declared arrays as structured models",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/108",
         "createdAt": "2026-10-06T23:54:19Z",
-        "daysOpen": 83,
+        "daysOpen": 84,
         "labels": [],
         "isDraft": false,
         "additions": 421,
@@ -315,10 +315,10 @@
       }
     ],
     "review_time": {
-      "avg_hours": 241.8,
-      "median_hours": 60.2,
-      "p90_hours": 628.9,
-      "p95_hours": 737.9
+      "avg_hours": 322.4,
+      "median_hours": 120.3,
+      "p90_hours": 701.6,
+      "p95_hours": 774.2
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -327,12 +327,12 @@
       "p95_hours": 0
     },
     "merge_time": {
-      "avg_hours": 0.1,
-      "median_hours": 0.1
+      "avg_hours": 0,
+      "median_hours": 0
     },
-    "code_review_rate_pct": 100,
-    "rejection_rate_pct": 91.7,
-    "avg_reviews_per_pr": 1,
+    "code_review_rate_pct": 0,
+    "rejection_rate_pct": 100,
+    "avg_reviews_per_pr": 0,
     "by_size": {
       "small": 13,
       "medium": 4,
@@ -349,15 +349,15 @@
     "commits_per_week_trend": [
       0,
       0,
-      28,
-      44,
-      80,
-      44,
-      52,
-      20,
-      72,
-      91,
-      69,
+      29,
+      54,
+      73,
+      42,
+      53,
+      21,
+      73,
+      89,
+      66,
       0
     ],
     "allContributors": [
@@ -420,166 +420,14 @@
     ]
   },
   "hotspots": {
-    "by_file": [
-      {
-        "path": ".release-please-manifest.json",
-        "pr_count": 1,
-        "total_changes": 2
-      },
-      {
-        "path": ".stats.yml",
-        "pr_count": 1,
-        "total_changes": 2
-      },
-      {
-        "path": "CHANGELOG.md",
-        "pr_count": 1,
-        "total_changes": 15
-      },
-      {
-        "path": "README.md",
-        "pr_count": 1,
-        "total_changes": 2
-      },
-      {
-        "path": "scripts/mock-spec.json.gz",
-        "pr_count": 1,
-        "total_changes": 0
-      },
-      {
-        "path": "src/Beta/Agents/AgentCreateParams/Tool.php",
-        "pr_count": 1,
-        "total_changes": 2
-      },
-      {
-        "path": "src/Beta/Agents/AgentUpdateParams/Tool.php",
-        "pr_count": 1,
-        "total_changes": 2
-      },
-      {
-        "path": "src/Beta/Agents/BetaManagedAgentsAgentToolConfigParams.php",
-        "pr_count": 1,
-        "total_changes": 3
-      },
-      {
-        "path": "src/Beta/Agents/BetaManagedAgentsModel.php",
-        "pr_count": 1,
-        "total_changes": 4
-      },
-      {
-        "path": "src/Beta/AnthropicBeta.php",
-        "pr_count": 1,
-        "total_changes": 2
-      },
-      {
-        "path": "src/Beta/Deployments/BetaManagedAgentsDeploymentInitialEventParams.php",
-        "pr_count": 1,
-        "total_changes": 1
-      },
-      {
-        "path": "src/Beta/Messages/BetaCompactionBlockParam/ToolChange.php",
-        "pr_count": 1,
-        "total_changes": 3
-      },
-      {
-        "path": "src/Beta/Messages/BetaContentBlockParam.php",
-        "pr_count": 1,
-        "total_changes": 5
-      },
-      {
-        "path": "src/Beta/Messages/BetaContextManagementConfig/Edit.php",
-        "pr_count": 1,
-        "total_changes": 2
-      },
-      {
-        "path": "src/Beta/Messages/BetaFallbackParam/Thinking.php",
-        "pr_count": 1,
-        "total_changes": 1
-      },
-      {
-        "path": "src/Beta/Messages/BetaThinkingConfigParam.php",
-        "pr_count": 1,
-        "total_changes": 1
-      },
-      {
-        "path": "src/Beta/Messages/BetaToolResultBlockParam/Content/Content.php",
-        "pr_count": 1,
-        "total_changes": 2
-      },
-      {
-        "path": "src/Beta/Organization/SpendLimits/SpendLimit.php",
-        "pr_count": 1,
-        "total_changes": 22
-      },
-      {
-        "path": "src/Beta/Organization/SpendLimits/SpendLimitListParams.php",
-        "pr_count": 1,
-        "total_changes": 142
-      },
-      {
-        "path": "src/Beta/Organization/SpendLimits/SpendLimitListParams/ScopeType.php",
-        "pr_count": 1,
-        "total_changes": 20
-      }
-    ],
-    "by_directory": [
-      {
-        "path": "/",
-        "pr_count": 1,
-        "file_count": 4
-      },
-      {
-        "path": "scripts/",
-        "pr_count": 1,
-        "file_count": 1
-      },
-      {
-        "path": "src/Beta/Agents/AgentCreateParams/",
-        "pr_count": 1,
-        "file_count": 1
-      },
-      {
-        "path": "src/Beta/Agents/AgentUpdateParams/",
-        "pr_count": 1,
-        "file_count": 1
-      },
-      {
-        "path": "src/Beta/Agents/",
-        "pr_count": 1,
-        "file_count": 2
-      },
-      {
-        "path": "src/Beta/",
-        "pr_count": 1,
-        "file_count": 1
-      },
-      {
-        "path": "src/Beta/Deployments/",
-        "pr_count": 1,
-        "file_count": 1
-      },
-      {
-        "path": "src/Beta/Messages/BetaCompactionBlockParam/",
-        "pr_count": 1,
-        "file_count": 1
-      },
-      {
-        "path": "src/Beta/Messages/",
-        "pr_count": 1,
-        "file_count": 2
-      },
-      {
-        "path": "src/Beta/Messages/BetaContextManagementConfig/",
-        "pr_count": 1,
-        "file_count": 1
-      }
-    ],
+    "by_file": [],
+    "by_directory": [],
     "top_n": 20
   },
   "downloads": {
-    "daily": 144414,
-    "total": 9458836,
-    "last_week": 850504,
-    "last_month": 3445438
+    "daily": 135830,
+    "total": 9477741,
+    "last_week": 819831,
+    "last_month": 3483884
   }
 }

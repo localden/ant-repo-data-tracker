@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T22:00:24.119Z",
+  "timestamp": "2026-12-30T02:25:12.224Z",
   "repository": {
     "stars": 384,
     "forks": 86
@@ -83,10 +83,10 @@
     "open_count": 20,
     "merged_7d": 0,
     "merged_30d": 0,
-    "merged_90d": 2,
+    "merged_90d": 1,
     "opened_7d": 8,
     "opened_30d": 10,
-    "opened_90d": 31,
+    "opened_90d": 30,
     "closed_not_merged_90d": 12,
     "draft_count": 0,
     "assigned_count": 0,
@@ -226,7 +226,7 @@
         "title": "fix(credentials): recheck expiry after advisory refresh failure",
         "url": "https://github.com/anthropics/anthropic-sdk-ruby/pull/276",
         "createdAt": "2026-11-08T00:45:23Z",
-        "daysOpen": 51,
+        "daysOpen": 52,
         "labels": [],
         "isDraft": false,
         "additions": 104,
@@ -393,7 +393,7 @@
       "median_hours": 0.1
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 85.7,
+    "rejection_rate_pct": 92.3,
     "avg_reviews_per_pr": 1,
     "by_size": {
       "small": 16,
@@ -411,15 +411,15 @@
     "commits_per_week_trend": [
       0,
       0,
-      31,
-      41,
-      78,
-      51,
-      45,
-      22,
-      76,
-      86,
-      70,
+      32,
+      47,
+      75,
+      48,
+      47,
+      24,
+      77,
+      83,
+      67,
       0
     ],
     "allContributors": [
@@ -489,71 +489,6 @@
   "hotspots": {
     "by_file": [
       {
-        "path": ".release-please-manifest.json",
-        "pr_count": 2,
-        "total_changes": 4
-      },
-      {
-        "path": "CHANGELOG.md",
-        "pr_count": 2,
-        "total_changes": 62
-      },
-      {
-        "path": "Gemfile.lock",
-        "pr_count": 2,
-        "total_changes": 4
-      },
-      {
-        "path": "README.md",
-        "pr_count": 2,
-        "total_changes": 4
-      },
-      {
-        "path": "lib/anthropic.rb",
-        "pr_count": 2,
-        "total_changes": 231
-      },
-      {
-        "path": "lib/anthropic/models/beta/beta_managed_agents_model.rb",
-        "pr_count": 2,
-        "total_changes": 13
-      },
-      {
-        "path": "lib/anthropic/models/model.rb",
-        "pr_count": 2,
-        "total_changes": 13
-      },
-      {
-        "path": "lib/anthropic/resources/beta/messages.rb",
-        "pr_count": 2,
-        "total_changes": 10
-      },
-      {
-        "path": "lib/anthropic/resources/beta/organization/spend_limits.rb",
-        "pr_count": 2,
-        "total_changes": 56
-      },
-      {
-        "path": "lib/anthropic/version.rb",
-        "pr_count": 2,
-        "total_changes": 4
-      },
-      {
-        "path": "rbi/anthropic/resources/beta/organization/spend_limits.rbi",
-        "pr_count": 2,
-        "total_changes": 65
-      },
-      {
-        "path": "scripts/mock-spec.json.gz",
-        "pr_count": 2,
-        "total_changes": 0
-      },
-      {
-        "path": "sig/anthropic/resources/beta/organization/spend_limits.rbs",
-        "pr_count": 2,
-        "total_changes": 9
-      },
-      {
         "path": ".github/workflows/ci.yml",
         "pr_count": 1,
         "total_changes": 25
@@ -569,9 +504,29 @@
         "total_changes": 1
       },
       {
+        "path": ".release-please-manifest.json",
+        "pr_count": 1,
+        "total_changes": 2
+      },
+      {
+        "path": "CHANGELOG.md",
+        "pr_count": 1,
+        "total_changes": 43
+      },
+      {
         "path": "CONTRIBUTING.md",
         "pr_count": 1,
         "total_changes": 4
+      },
+      {
+        "path": "Gemfile.lock",
+        "pr_count": 1,
+        "total_changes": 2
+      },
+      {
+        "path": "README.md",
+        "pr_count": 1,
+        "total_changes": 2
       },
       {
         "path": "REVIEW.md",
@@ -587,66 +542,111 @@
         "path": "Steepfile",
         "pr_count": 1,
         "total_changes": 3
+      },
+      {
+        "path": "lib/anthropic.rb",
+        "pr_count": 1,
+        "total_changes": 230
+      },
+      {
+        "path": "lib/anthropic/internal/util.rb",
+        "pr_count": 1,
+        "total_changes": 9
+      },
+      {
+        "path": "lib/anthropic/models.rb",
+        "pr_count": 1,
+        "total_changes": 218
+      },
+      {
+        "path": "lib/anthropic/models/beta/agent_create_params.rb",
+        "pr_count": 1,
+        "total_changes": 9
+      },
+      {
+        "path": "lib/anthropic/models/beta/agent_update_params.rb",
+        "pr_count": 1,
+        "total_changes": 2
+      },
+      {
+        "path": "lib/anthropic/models/beta/beta_browser_click_target.rb",
+        "pr_count": 1,
+        "total_changes": 67
+      },
+      {
+        "path": "lib/anthropic/models/beta/beta_browser_close_tab_input.rb",
+        "pr_count": 1,
+        "total_changes": 22
+      },
+      {
+        "path": "lib/anthropic/models/beta/beta_browser_close_tab_tool_use_block.rb",
+        "pr_count": 1,
+        "total_changes": 60
+      },
+      {
+        "path": "lib/anthropic/models/beta/beta_browser_coordinate_target.rb",
+        "pr_count": 1,
+        "total_changes": 38
       }
     ],
     "by_directory": [
       {
+        "path": ".github/workflows/",
+        "pr_count": 1,
+        "file_count": 2
+      },
+      {
         "path": "/",
-        "pr_count": 2,
-        "file_count": 10
+        "pr_count": 1,
+        "file_count": 9
       },
       {
         "path": "lib/",
-        "pr_count": 2,
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "lib/anthropic/internal/",
+        "pr_count": 1,
         "file_count": 1
       },
       {
         "path": "lib/anthropic/",
-        "pr_count": 2,
+        "pr_count": 1,
         "file_count": 2
       },
       {
         "path": "lib/anthropic/models/beta/",
-        "pr_count": 2,
+        "pr_count": 1,
         "file_count": 134
       },
       {
         "path": "lib/anthropic/models/beta/organization/",
-        "pr_count": 2,
+        "pr_count": 1,
+        "file_count": 3
+      },
+      {
+        "path": "lib/anthropic/models/beta/organization/federation/",
+        "pr_count": 1,
+        "file_count": 1
+      },
+      {
+        "path": "lib/anthropic/models/beta/sessions/",
+        "pr_count": 1,
         "file_count": 5
       },
       {
         "path": "lib/anthropic/models/",
-        "pr_count": 2,
-        "file_count": 115
-      },
-      {
-        "path": "lib/anthropic/resources/beta/",
-        "pr_count": 2,
-        "file_count": 3
-      },
-      {
-        "path": "lib/anthropic/resources/beta/organization/",
-        "pr_count": 2,
-        "file_count": 3
-      },
-      {
-        "path": "lib/anthropic/resources/",
-        "pr_count": 2,
-        "file_count": 3
-      },
-      {
-        "path": "rbi/anthropic/models/beta/organization/",
-        "pr_count": 2,
-        "file_count": 5
+        "pr_count": 1,
+        "file_count": 114
       }
     ],
     "top_n": 20
   },
   "downloads": {
-    "daily": 29768,
-    "total": 5896244,
-    "last_week": 160845,
-    "last_month": 780318
+    "daily": 4574,
+    "total": 5900818,
+    "last_week": 127452,
+    "last_month": 766545
   }
 }
