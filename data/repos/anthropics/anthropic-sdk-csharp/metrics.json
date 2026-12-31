@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-31T00:46:06.219Z",
+  "timestamp": "2026-12-31T08:48:09.053Z",
   "repository": {
     "stars": 356,
-    "forks": 127
+    "forks": 128
   },
   "issues": {
     "open_count": 10,
@@ -24,7 +24,7 @@
         "title": "Support AOT",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/79",
         "createdAt": "2025-12-21T01:39:45Z",
-        "daysOpen": 374,
+        "daysOpen": 375,
         "labels": [
           "enhancement",
           "sdk"
@@ -37,7 +37,7 @@
         "title": "AsIChatClient: consecutive same-role messages aren't merged, so identical histories serialize differently across turns (undocumented prompt-cache reliance)",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/256",
         "createdAt": "2026-09-04T06:40:37Z",
-        "daysOpen": 117,
+        "daysOpen": 118,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -57,7 +57,7 @@
         "title": "Concurrent 401s can surface Unauthorized after the token is refreshed",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/305",
         "createdAt": "2026-10-09T08:42:45Z",
-        "daysOpen": 82,
+        "daysOpen": 83,
         "labels": [],
         "commentCount": 2,
         "assignees": []
@@ -87,7 +87,7 @@
         "title": "Standard client: OAuth-neutral external bearer credentials and explicit authentication policy",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/issues/321",
         "createdAt": "2026-10-29T07:37:21Z",
-        "daysOpen": 62,
+        "daysOpen": 63,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -150,15 +150,15 @@
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 1,
-    "opened_7d": 0,
-    "opened_30d": 12,
-    "opened_90d": 44,
-    "closed_not_merged_90d": 21,
+    "opened_7d": 1,
+    "opened_30d": 13,
+    "opened_90d": 45,
+    "closed_not_merged_90d": 22,
     "draft_count": 0,
     "assigned_count": 0,
     "unassigned_count": 32,
-    "unassigned_24h": 32,
-    "unassigned_7d": 32,
+    "unassigned_24h": 31,
+    "unassigned_7d": 31,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -166,7 +166,7 @@
         "title": "fix(bedrock): skip null-content events in streaming instead of crashing",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/252",
         "createdAt": "2026-08-27T00:48:25Z",
-        "daysOpen": 125,
+        "daysOpen": 126,
         "labels": [],
         "isDraft": false,
         "additions": 169,
@@ -176,25 +176,11 @@
         "assignees": []
       },
       {
-        "number": 261,
-        "title": "fix(meai): populate UsageDetails.ReasoningTokenCount from output_tokens_details.thinking_tokens",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/261",
-        "createdAt": "2026-09-12T08:44:08Z",
-        "daysOpen": 109,
-        "labels": [],
-        "isDraft": false,
-        "additions": 206,
-        "deletions": 6,
-        "reviewCount": 1,
-        "author": "serhiy-bzhezytskyy",
-        "assignees": []
-      },
-      {
         "number": 267,
         "title": "fix(meai): map HostedMcpServerTool to MCP toolsets",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/267",
         "createdAt": "2026-09-17T05:45:57Z",
-        "daysOpen": 104,
+        "daysOpen": 105,
         "labels": [],
         "isDraft": false,
         "additions": 81,
@@ -334,7 +320,7 @@
         "title": "fix(vertex): route count_tokens requests to the count-tokens endpoint",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/320",
         "createdAt": "2026-10-28T01:56:19Z",
-        "daysOpen": 63,
+        "daysOpen": 64,
         "labels": [],
         "isDraft": false,
         "additions": 88,
@@ -348,7 +334,7 @@
         "title": "fix(bedrock): escape the model ID in the invoke URL path",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/319",
         "createdAt": "2026-10-28T01:56:09Z",
-        "daysOpen": 63,
+        "daysOpen": 64,
         "labels": [],
         "isDraft": false,
         "additions": 79,
@@ -512,6 +498,62 @@
         "assignees": []
       },
       {
+        "number": 340,
+        "title": "M2: Unvalidated `ResourceName` / `Region` / `AwsRegion` URL Authority Interpolation Across All Five Regional Cloud Clients [CVSS 4.0: 7.1 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/340",
+        "createdAt": "2026-12-23T08:44:48Z",
+        "daysOpen": 8,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 339,
+        "title": "M1: Cross-Origin Redirect Credential Leakage (`x-api-key`, `x-amz-security-token`, `anthropic-workspace-id`) via Default `AllowAutoRedirect = true` [CVSS 4.0: 8.9 (High)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/339",
+        "createdAt": "2026-12-23T08:44:42Z",
+        "daysOpen": 8,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 338,
+        "title": "L2: Bedrock EventStream 12-Byte Prelude 2 GiB Heap Pre-Allocation & Missing Frame-Length Bounds Check in `AwsEventStreamHelpers.ReadFrame` [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/338",
+        "createdAt": "2026-12-23T08:44:37Z",
+        "daysOpen": 8,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 337,
+        "title": "L1: OAuth / WIF Token-Endpoint `307`/`308` POST Body Replay on Caller `HttpClient`, Unbounded `ReadAsStringAsync`, and Unescaped Error Output [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/337",
+        "createdAt": "2026-12-23T08:44:31Z",
+        "daysOpen": 8,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
         "number": 336,
         "title": "fix(meai): preserve historical assistant text",
         "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/336",
@@ -554,67 +596,25 @@
         "assignees": []
       },
       {
-        "number": 340,
-        "title": "M2: Unvalidated `ResourceName` / `Region` / `AwsRegion` URL Authority Interpolation Across All Five Regional Cloud Clients [CVSS 4.0: 7.1 (High)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/340",
-        "createdAt": "2026-12-23T08:44:48Z",
-        "daysOpen": 7,
+        "number": 343,
+        "title": "perf(helpers): skip rebuilding finalized managed agent history",
+        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/343",
+        "createdAt": "2026-12-31T02:40:15Z",
+        "daysOpen": 0,
         "labels": [],
         "isDraft": false,
-        "additions": 3,
+        "additions": 22,
         "deletions": 0,
         "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 339,
-        "title": "M1: Cross-Origin Redirect Credential Leakage (`x-api-key`, `x-amz-security-token`, `anthropic-workspace-id`) via Default `AllowAutoRedirect = true` [CVSS 4.0: 8.9 (High)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/339",
-        "createdAt": "2026-12-23T08:44:42Z",
-        "daysOpen": 7,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 338,
-        "title": "L2: Bedrock EventStream 12-Byte Prelude 2 GiB Heap Pre-Allocation & Missing Frame-Length Bounds Check in `AwsEventStreamHelpers.ReadFrame` [CVSS 4.0: 6.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/338",
-        "createdAt": "2026-12-23T08:44:37Z",
-        "daysOpen": 7,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 337,
-        "title": "L1: OAuth / WIF Token-Endpoint `307`/`308` POST Body Replay on Caller `HttpClient`, Unbounded `ReadAsStringAsync`, and Unescaped Error Output [CVSS 4.0: 6.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-csharp/pull/337",
-        "createdAt": "2026-12-23T08:44:31Z",
-        "daysOpen": 7,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
+        "author": "Golden007-prog",
         "assignees": []
       }
     ],
     "review_time": {
-      "avg_hours": 147.4,
-      "median_hours": 35.2,
-      "p90_hours": 390.2,
-      "p95_hours": 468.7
+      "avg_hours": 145.6,
+      "median_hours": 17.6,
+      "p90_hours": 393.6,
+      "p95_hours": 470.4
     },
     "assignment_time": {
       "avg_hours": 0,
@@ -627,18 +627,18 @@
       "median_hours": 0.1
     },
     "code_review_rate_pct": 100,
-    "rejection_rate_pct": 95.5,
+    "rejection_rate_pct": 95.7,
     "avg_reviews_per_pr": 1,
     "by_size": {
-      "small": 17,
-      "medium": 14,
+      "small": 18,
+      "medium": 13,
       "large": 1
     }
   },
   "contributors": {
-    "total_known": 109,
-    "active_30d": 13,
-    "first_time_30d": 9,
+    "total_known": 110,
+    "active_30d": 14,
+    "first_time_30d": 10,
     "retention_rate_pct": 50,
     "churned_30d": 4,
     "commits_per_week_avg": 41.7,
@@ -646,14 +646,14 @@
       0,
       0,
       0,
-      58,
-      60,
+      61,
+      57,
       52,
       52,
-      37,
-      91,
+      39,
+      93,
       101,
-      49,
+      45,
       0
     ],
     "allContributors": [
@@ -665,6 +665,7 @@
       "Cozmopolit",
       "EugeneRacc",
       "Ewoofcoding",
+      "Golden007-prog",
       "Har1sh-k",
       "InboraStudio",
       "JPVenson",
@@ -768,6 +769,7 @@
       "ziv690922"
     ],
     "previousPeriodContributors": [
+      "Golden007-prog",
       "Linxiushen",
       "PederHP",
       "ThatRetiredDude",
