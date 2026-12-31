@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T17:37:41.743Z",
+  "timestamp": "2026-12-31T22:57:27.651Z",
   "repository": {
     "stars": 1286,
     "forks": 239
@@ -76,7 +76,7 @@
         "title": "bedrock.WithLoadDefaultConfig panics on ordinary AWS config failures (unknown profile, no SSO cache), so a CLI answers a login prompt with a stack trace",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/416",
         "createdAt": "2026-08-18T20:37:20Z",
-        "daysOpen": 134,
+        "daysOpen": 135,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -116,7 +116,7 @@
         "title": "EnvironmentWorker: a work item's sessions token expires after an hour and is never renewed",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/486",
         "createdAt": "2026-11-09T20:30:41Z",
-        "daysOpen": 51,
+        "daysOpen": 52,
         "labels": [],
         "commentCount": 1,
         "assignees": []
@@ -146,7 +146,7 @@
         "title": "option.Join drops WithRequestTimeout and WithWebhookKey",
         "url": "https://github.com/anthropics/anthropic-sdk-go/issues/492",
         "createdAt": "2026-12-04T21:34:17Z",
-        "daysOpen": 26,
+        "daysOpen": 27,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -208,7 +208,7 @@
     "merged_7d": 0,
     "merged_30d": 0,
     "merged_90d": 1,
-    "opened_7d": 11,
+    "opened_7d": 10,
     "opened_30d": 38,
     "opened_90d": 60,
     "closed_not_merged_90d": 21,
@@ -216,7 +216,7 @@
     "assigned_count": 0,
     "unassigned_count": 66,
     "unassigned_24h": 64,
-    "unassigned_7d": 54,
+    "unassigned_7d": 55,
     "assigned_prs": [],
     "unassigned_prs": [
       {
@@ -224,7 +224,7 @@
         "title": "Fix JSON marshaling for custom content citations",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/225",
         "createdAt": "2025-08-21T22:00:17Z",
-        "daysOpen": 496,
+        "daysOpen": 497,
         "labels": [],
         "isDraft": false,
         "additions": 413,
@@ -420,7 +420,7 @@
         "title": "fix(sessions): settle interrupted tool calls",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/395",
         "createdAt": "2026-07-15T20:03:52Z",
-        "daysOpen": 168,
+        "daysOpen": 169,
         "labels": [],
         "isDraft": false,
         "additions": 862,
@@ -738,6 +738,20 @@
         "assignees": []
       },
       {
+        "number": 503,
+        "title": "fix(examples): keep Markdown fences from cutting off message output",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/503",
+        "createdAt": "2026-12-11T22:47:00Z",
+        "daysOpen": 20,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 7,
+        "reviewCount": 0,
+        "author": "stevef24",
+        "assignees": []
+      },
+      {
         "number": 502,
         "title": "Close managed agent event streams when the examples return",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/502",
@@ -747,20 +761,6 @@
         "isDraft": false,
         "additions": 4,
         "deletions": 0,
-        "reviewCount": 0,
-        "author": "stevef24",
-        "assignees": []
-      },
-      {
-        "number": 503,
-        "title": "fix(examples): keep Markdown fences from cutting off message output",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/503",
-        "createdAt": "2026-12-11T22:47:00Z",
-        "daysOpen": 19,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 7,
         "reviewCount": 0,
         "author": "stevef24",
         "assignees": []
@@ -864,6 +864,20 @@
         "assignees": []
       },
       {
+        "number": 520,
+        "title": "L3: Empty HMAC Key Accepted via `\"whsec_\"` Prefix in `BetaWebhookService.Unwrap()` [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/520",
+        "createdAt": "2026-12-23T21:59:30Z",
+        "daysOpen": 8,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
         "number": 517,
         "title": "M3: Incomplete Environment Scrubbing in `agenttoolset` Bash Subprocess Leaks Cloud Credentials (`AWS_BEARER_TOKEN_BEDROCK`, AWS/GCP/Azure Secrets) [CVSS 4.0: 7.0 (High)]",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/517",
@@ -962,6 +976,20 @@
         "assignees": []
       },
       {
+        "number": 524,
+        "title": "perf(streaming): append streamed text in amortized constant time",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/524",
+        "createdAt": "2026-12-24T17:57:51Z",
+        "daysOpen": 7,
+        "labels": [],
+        "isDraft": false,
+        "additions": 286,
+        "deletions": 5,
+        "reviewCount": 1,
+        "author": "ti",
+        "assignees": []
+      },
+      {
         "number": 522,
         "title": "Preserve distinct integer enum and const values in schema helpers",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/522",
@@ -973,34 +1001,6 @@
         "deletions": 1,
         "reviewCount": 0,
         "author": "mangeshraut712",
-        "assignees": []
-      },
-      {
-        "number": 520,
-        "title": "L3: Empty HMAC Key Accepted via `\"whsec_\"` Prefix in `BetaWebhookService.Unwrap()` [CVSS 4.0: 6.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/520",
-        "createdAt": "2026-12-23T21:59:30Z",
-        "daysOpen": 7,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
-        "number": 524,
-        "title": "perf(streaming): append streamed text in amortized constant time",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/524",
-        "createdAt": "2026-12-24T17:57:51Z",
-        "daysOpen": 6,
-        "labels": [],
-        "isDraft": false,
-        "additions": 286,
-        "deletions": 5,
-        "reviewCount": 1,
-        "author": "ti",
         "assignees": []
       },
       {
@@ -1029,6 +1029,20 @@
         "deletions": 0,
         "reviewCount": 0,
         "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 530,
+        "title": "fix(betaresumption): preserve metadata from resumed streams",
+        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/530",
+        "createdAt": "2026-12-29T18:55:18Z",
+        "daysOpen": 2,
+        "labels": [],
+        "isDraft": false,
+        "additions": 51,
+        "deletions": 1,
+        "reviewCount": 0,
+        "author": "Linxiushen",
         "assignees": []
       },
       {
@@ -1116,20 +1130,6 @@
         "assignees": []
       },
       {
-        "number": 530,
-        "title": "fix(betaresumption): preserve metadata from resumed streams",
-        "url": "https://github.com/anthropics/anthropic-sdk-go/pull/530",
-        "createdAt": "2026-12-29T18:55:18Z",
-        "daysOpen": 1,
-        "labels": [],
-        "isDraft": false,
-        "additions": 51,
-        "deletions": 1,
-        "reviewCount": 0,
-        "author": "Linxiushen",
-        "assignees": []
-      },
-      {
         "number": 534,
         "title": "fix(streaming): keep accumulated usage JSON in sync",
         "url": "https://github.com/anthropics/anthropic-sdk-go/pull/534",
@@ -1180,14 +1180,14 @@
       0,
       0,
       0,
-      69,
-      58,
-      48,
-      42,
-      41,
-      99,
-      100,
-      43,
+      80,
+      50,
+      50,
+      37,
+      52,
+      101,
+      92,
+      38,
       0
     ],
     "allContributors": [
