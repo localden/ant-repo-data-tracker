@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:21:49.020Z",
+  "timestamp": "2027-01-02T11:00:21.875Z",
   "repository": {
     "stars": 210,
     "forks": 67
@@ -24,7 +24,7 @@
         "title": "Standard client: neutral external bearer providers without native OAuth assumptions",
         "url": "https://github.com/anthropics/anthropic-sdk-php/issues/110",
         "createdAt": "2026-10-29T07:37:27Z",
-        "daysOpen": 64,
+        "daysOpen": 65,
         "labels": [],
         "commentCount": 0,
         "assignees": []
@@ -71,7 +71,7 @@
     "draft_count": 0,
     "assigned_count": 0,
     "unassigned_count": 20,
-    "unassigned_24h": 18,
+    "unassigned_24h": 19,
     "unassigned_7d": 17,
     "assigned_prs": [],
     "unassigned_prs": [
@@ -80,7 +80,7 @@
         "title": "examples: add tool use, multi-turn, thinking, and vision examples",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/22",
         "createdAt": "2026-03-25T07:02:13Z",
-        "daysOpen": 282,
+        "daysOpen": 283,
         "labels": [],
         "isDraft": false,
         "additions": 442,
@@ -118,6 +118,20 @@
         "assignees": []
       },
       {
+        "number": 94,
+        "title": "Preserve descriptions on nested structured-output fields",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/94",
+        "createdAt": "2026-10-05T08:34:02Z",
+        "daysOpen": 89,
+        "labels": [],
+        "isDraft": false,
+        "additions": 83,
+        "deletions": 6,
+        "reviewCount": 0,
+        "author": "sylvesterkaczmarek",
+        "assignees": []
+      },
+      {
         "number": 88,
         "title": "Count Unicode characters in structured-output length checks",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/88",
@@ -127,20 +141,6 @@
         "isDraft": false,
         "additions": 113,
         "deletions": 4,
-        "reviewCount": 0,
-        "author": "sylvesterkaczmarek",
-        "assignees": []
-      },
-      {
-        "number": 94,
-        "title": "Preserve descriptions on nested structured-output fields",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/94",
-        "createdAt": "2026-10-05T08:34:02Z",
-        "daysOpen": 88,
-        "labels": [],
-        "isDraft": false,
-        "additions": 83,
-        "deletions": 6,
         "reviewCount": 0,
         "author": "sylvesterkaczmarek",
         "assignees": []
@@ -178,7 +178,7 @@
         "title": "fix: accept structured output model classes in PHPStan types",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/114",
         "createdAt": "2026-11-23T06:57:30Z",
-        "daysOpen": 39,
+        "daysOpen": 40,
         "labels": [],
         "isDraft": false,
         "additions": 62,
@@ -192,7 +192,7 @@
         "title": "Preserve empty tool input in streamed PHP messages",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/115",
         "createdAt": "2026-12-06T10:17:10Z",
-        "daysOpen": 26,
+        "daysOpen": 27,
         "labels": [],
         "isDraft": false,
         "additions": 44,
@@ -216,25 +216,11 @@
         "assignees": []
       },
       {
-        "number": 121,
-        "title": "L2: Unclosed Redirect Response Body Stream and Cross-Origin `HTTPS`→`HTTPS` `307`/`308` Body / `anthropic-workspace-id` Forwarding [CVSS 4.0: 6.3 (Medium)]",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/121",
-        "createdAt": "2026-12-23T21:59:44Z",
-        "daysOpen": 9,
-        "labels": [],
-        "isDraft": false,
-        "additions": 3,
-        "deletions": 0,
-        "reviewCount": 0,
-        "author": "ThatRetiredDude",
-        "assignees": []
-      },
-      {
         "number": 120,
         "title": "M3: Multipart MIME Header CRLF Injection via `FileParam::$contentType` (`BetaMcp::resourceToFile`) & Backslash Quote-Breakout in `Content-Disposition` [CVSS 4.0: 5.3 (Medium)]",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/120",
         "createdAt": "2026-12-23T08:45:42Z",
-        "daysOpen": 9,
+        "daysOpen": 10,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -248,7 +234,7 @@
         "title": "M2: Permissive `HTTPS`→`HTTP` Cleartext Redirect Downgrade (`307`/`308` Secret Body Replay) & Preserved Redirect URI Userinfo in `BaseClient::followRedirect` [CVSS 4.0: 8.3 (High)]",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/119",
         "createdAt": "2026-12-23T08:45:37Z",
-        "daysOpen": 9,
+        "daysOpen": 10,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -262,7 +248,7 @@
         "title": "M1: Unvalidated `$resource` / `$region` / `$awsRegion` URL Authority Interpolation Across All Five Regional Cloud Clients (`Foundry`, `Vertex`, `Aws`, `Bedrock\\MantleClient`, `Bedrock\\Client`) [CVSS 4.0: 7.1 (High)]",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/118",
         "createdAt": "2026-12-23T08:45:31Z",
-        "daysOpen": 9,
+        "daysOpen": 10,
         "labels": [],
         "isDraft": false,
         "additions": 3,
@@ -276,6 +262,20 @@
         "title": "L1: Plaintext Credential Exposure via Missing `__debugInfo()` and `#[\\SensitiveParameter]` Across Client/Credential Classes, Incomplete `APIException::__debugInfo()`, and OAuth Token-Endpoint Hardening Gaps [CVSS 4.0: 2.0 (Low)]",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/117",
         "createdAt": "2026-12-23T08:45:25Z",
+        "daysOpen": 10,
+        "labels": [],
+        "isDraft": false,
+        "additions": 3,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "ThatRetiredDude",
+        "assignees": []
+      },
+      {
+        "number": 121,
+        "title": "L2: Unclosed Redirect Response Body Stream and Cross-Origin `HTTPS`→`HTTPS` `307`/`308` Body / `anthropic-workspace-id` Forwarding [CVSS 4.0: 6.3 (Medium)]",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/121",
+        "createdAt": "2026-12-23T21:59:44Z",
         "daysOpen": 9,
         "labels": [],
         "isDraft": false,
@@ -314,6 +314,20 @@
         "assignees": []
       },
       {
+        "number": 125,
+        "title": "fix(streaming): keep input transformations and context edits on resumed messages",
+        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/125",
+        "createdAt": "2027-01-01T03:07:23Z",
+        "daysOpen": 1,
+        "labels": [],
+        "isDraft": false,
+        "additions": 69,
+        "deletions": 0,
+        "reviewCount": 0,
+        "author": "Linxiushen",
+        "assignees": []
+      },
+      {
         "number": 124,
         "title": "fix(streaming): keep the last delta and total usage when an auto-resume stream drops",
         "url": "https://github.com/anthropics/anthropic-sdk-php/pull/124",
@@ -337,20 +351,6 @@
         "isDraft": false,
         "additions": 40,
         "deletions": 10,
-        "reviewCount": 0,
-        "author": "Linxiushen",
-        "assignees": []
-      },
-      {
-        "number": 125,
-        "title": "fix(streaming): keep input transformations and context edits on resumed messages",
-        "url": "https://github.com/anthropics/anthropic-sdk-php/pull/125",
-        "createdAt": "2027-01-01T03:07:23Z",
-        "daysOpen": 0,
-        "labels": [],
-        "isDraft": false,
-        "additions": 69,
-        "deletions": 0,
         "reviewCount": 0,
         "author": "Linxiushen",
         "assignees": []
@@ -392,14 +392,14 @@
       0,
       21,
       33,
-      73,
+      74,
       40,
-      61,
+      60,
       23,
       58,
       96,
-      68,
-      27,
+      70,
+      25,
       0
     ],
     "allContributors": [
@@ -468,9 +468,9 @@
     "top_n": 20
   },
   "downloads": {
-    "daily": 105848,
-    "total": 9824285,
-    "last_week": 832105,
-    "last_month": 3477763
+    "daily": 98942,
+    "total": 9854775,
+    "last_week": 825199,
+    "last_month": 3470857
   }
 }
